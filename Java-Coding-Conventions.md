@@ -2,8 +2,6 @@
 
 The core developers on the DITA Open Toolkit generally try to keep several coding practices and design patterns in mind when adding to the toolkit's Java code. If you are interested in digging around in the DITA Open Toolkit, or in contributing Java patches back to the core toolkit, you may want to keep these practices in mind.
 
-Note that this page is currently under development.
-
 ## General Code Conventions
 
 * Always use the specialized form to refer to elements. That is - do not write code that uses the `indexterm` element name; instead, code should depend upon the class attribute token, such as " topic/indexterm ".
