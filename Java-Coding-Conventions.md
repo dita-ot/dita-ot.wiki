@@ -31,9 +31,6 @@ As with other coding modules, each Java file should contain a statement at the t
      * Sourceforge.net. See the accompanying license.txt file for
      * applicable licenses.
      */
-    /*
-     * (c) Copyright IBM Corp. ''YEAR'' All Rights Reserved.
-     */
 
 ## Imports
 
