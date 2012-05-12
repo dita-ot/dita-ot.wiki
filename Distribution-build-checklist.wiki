@@ -7,13 +7,11 @@ Step by step instructions for releasing OT distribution package.
 In examples, release is 1.5.3, commit d3877c148436a5d651b81917fd117c61f6c7c06d.
 
 <ol>
-<li>''TODO''</li>
-<li>Get latest code from SF <pre>git fetch origin</pre></li>
+<li>Get latest code from GitHub <pre>git fetch origin</pre></li>
 <li>Create local branch for old release <pre>git checkout -b B_MT1-5-3 origin/B_MT1-5-3</pre></li>
-<li>Push to SF <pre>git push origin</pre></li>
-<li>Tag release commit and push to SF <pre>git tag -a T_B_MT1-5-3-M4 d3877c148436a5d651b81917fd117c61f6c7c06d</pre>
-<li>Push tags to SF <pre>git push --tags origin</pre></li>
-<li>''TODO''</li>
+<li>Push to GitHub <pre>git push origin</pre></li>
+<li>Tag release commit and push to GitHub <pre>git tag -a T_B_MT1-5-3-M4 d3877c148436a5d651b81917fd117c61f6c7c06d</pre>
+<li>Push tags to GitHub <pre>git push --tags origin</pre></li>
 </ol>
 
 == Moving from one version to next ==
@@ -21,11 +19,11 @@ In examples, release is 1.5.3, commit d3877c148436a5d651b81917fd117c61f6c7c06d.
 Moving from release 1.5.4 to release 1.6 developement branch
 
 <ol>
-<li>Get latest code from SF <pre>git fetch origin</pre></li>
+<li>Get latest code from GitHub <pre>git fetch origin</pre></li>
 <li>Create local branch for old release <pre>git checkout -b B_MT1-5-4 origin/B_MT1-5-4</pre></li>
 <li>Switch to master <pre>git branch master</pre></li>
 <li>Merge release branch to master <pre>git merge --no-ff B_MT1-5-4</pre></li>
-<li>Push to new branch to SF <pre>git push origin master:refs/heads/B_MT1-6</pre></li>
+<li>Push to new branch to GitHub <pre>git push origin master:refs/heads/B_MT1-6</pre></li>
 </ol>
 
 == Update SourceForge.net website ==
