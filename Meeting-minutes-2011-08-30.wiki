@@ -1,0 +1,28 @@
+Attendance: Robert, Jason, Eric, Reuven, Jarno
+
+'''Item 1:''' Milestone 3 status
+
+Included many minor fixes and one more significant update to TocJS. Suggest others try it out - now get nice output "out of the box", no need to customize or create sample Ant script.
+
+'''Item 2:''' Documentation
+
+Several updates to documentation, primarily developer documentation. Jarno also implemented a new landing page for the project's main page: http://dita-ot.sourceforge.net/
+
+The landing page links to old and current versions of the documentation. Would like to update the built documentation with CSS similar to the landing page, but had trouble doing this. Maybe TocJS can help now. Would like the next version of the docs to have a consistent look/feel with the landing page.
+
+'''Item 3:''' Milestone 4 plans
+
+Code freeze will be September 9.
+
+* Jarno plans several PDF items.
+** Eliot has submitted several bugs / patches; Jarno plans to help integrate these.
+** In previous milestone, started a revamp of the PDF page layout. Would like to improve way page sequences are generated, so attribute sets / XSLT code is cleaner. Would like to support mirrored pages out of the box. When pages are left blank, we should be able to generate the classic "this page left blank" message. For that, need to change headers / footers - may be too much. Reuven has concerns about complicating code for people who do not want the "blank" message. Jarno will put code into github for testing / evaluation before integrating anything, and will implement things incrementally.
+** Have been working on PDF style generator, noticed variables are not configurable in the catalog; most other PDF items are. Currently paths to variable files are hard-coded in XSLT. Would like to use the same approach as other catalog items. Reuven would like to test.
+* Suite Solutions has a few items, but has not finalized which will make it into this iteration.
+* Robert will continue cleaning up developer documentation; Jarno to send some ideas.
+* IBM to continue focus on the bug tracker.
+
+'''Item 4:''' Other issues / comments
+
+* Jarno wonders if it is possible to improve the user experience on a Mac with the OSX automation feature - has not been able to get anywhere. Similarly - could add something to the right-click menu on Windows (right click on a map, build to PDF, XHTML, etc). Robert notes this would complicate the install process, at least for Windows, because something would need to be copied outside of the OT directory.
+* Jason got a query about HTML to DITA. Robert to respond; would also like to add some information about it into the documentation set.

@@ -1,0 +1,26 @@
+= February 22, 2011 (Start of 1.5.3 Milestone 3) =
+
+Attendance: Robert Anderson, Rob Justice, Jason Shen, Reuven Weiser, Jarno Elovirta
+
+'''Item #1: Milestone 2'''
+
+New items for documentation:
+* plug-in extension updates
+* improvements to plugin.xml format - instead of using value/type attributes together, can just use single attribute (file). Also - if define two extension points in a single plugin.xml, they are combined (instead of the last one being used).
+
+'''Item #3: Milestone 3'''
+* Jarno wants to integrate some PDF2 updates - inconsistent use of import/include for example. If switch includes to imports, could get more freedom with overrides.
+* Jarno would also fix one bug that was made by Oxygen team (about Saxon warnings). Could also move FOP / XEP extensions into unique files; have samples in GIT.
+* Jarno: if plug-in depends on another plug-in, it needs to know where install folder is for other. Some guess. Some use build file to act as proxy. This feature should be built in - that plug-ins can easily find out where a plug-in is installed. Can update platform code to add new build properties, which provide the location; property for every plug-in to define base dir. Feature request "Plug-in location should be available as Ant property". Suggest integration code should generate dita.plugin.[pluginid].dir. 
+* Reuven: Hoping to work on PDF flagging.
+
+'''Other discussion'''
+* Discussion of wikis for developer info. Robert to investigate.
+* From Jarno: for OT Development in the future: OT has concept of plug-ins, which is good, but support is pretty simple compared to something like OSGI (Eclipse). Would like to develop it further. Either - in long run, replace it with OSGI -- just means changing config files -- or: right now, plug-ins reside in plug-ins or demo. Also have a bunch of XSL in xsl folder. Question is - why are these more important than others? Rather than adding to XSL folder and building there, should make transforms into plug-ins of their own. This would more easily allow a small install package. Problematic change because people have hard coded paths to stylesheets; should wait until a 2.0 package in order to migrate. But would be a good idea for newly developed transforms or projects -- 1.5.4 or 1.6. XSL importing would require some thought - may need a new extension.
+* Another issue for the future - would like to make many Java classes private, so that they are easier for us to change. For example - can change some variables from String type to File or URI.
+* Many other potential future-looking changes coming from Jarno and his company; would like to add things to make plug-in development easier.
+* For bug tracker - we should remove automatic assignment. If a report is unassigned, that means nobody is working on it.
+* Documentation items: Rob has a list of likely impacts so far. As these meetings progress - we should identify doc changes during planning, so features and doc updates can go in together.
+
+[[Category:1.5.3]]
+[[Category:Meeting_minutes]]

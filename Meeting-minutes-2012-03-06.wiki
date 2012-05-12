@@ -1,0 +1,25 @@
+Attendance: Robert, Jason, Jarno
+
+'''Item 1:''' 1.6 Milestone 2
+
+Released last week. 
+
+Xalan didn't work correctly in merging code of PDF2 - couldn't solve that. It is a Xalan bug. Uncertain how to address it; do not know what change caused it to appear. May be stuck with it. Only impacted one of the unit test cases.
+
+PICS Metadata tag - plan to remove it. Old tag that is no longer needed / valid.
+
+'''Item 2:''' 1.6 Milestone 3 plans
+
+Bug report about PLUGINS_ROOT. Specialized processing for Eclipse Help - but users will expect it to work. Difficult to come up with workaround. Want to keep pre-process free of special handling for specific output types, as much as we can. 
+
+Robert: Doc items; message improvements. Want to get messages into the guide. May want to use conref or conref push.
+
+For further doc improvements, could clean up Getting Started section to remove much of the opinion-related text.
+
+Jarno: PDF2 - faced with Xalan issues. Saxon fails unless we use doc-available. Xalan fails with this for forward-compatible processing. Cannot find a way yet to get this to work for both; would like to resolve in order to avoid forking the processing. Have cleaned up code to remove all the old deprecated items; do not want to move back to have one stylesheet for Xalan and another for Saxon. One idea ... create a list of available files so that we never try to open variable files that do not exist. Precedent exists already with the XHTML use of strings file. Will try it out; only difficulty is combining the shipped variable files with those in the customization folder.
+
+Also thinking ... full easy install has startcmd that creates a new shell. Could create a batch file that sets everything up and calls Ant for you -- similar to how calling "ant" actually calls "ant.bat". But wary of creating yet another interface (Ant direct, Java command line, new tool). 
+
+'''Item 3:''' Other topics
+
+Jarno did some work on parallel processing but doesn't improve performance much. IO is the bottleneck. Won't be putting that into the core for now, not worth maintaining for minimal benefit. Primary way to improve performance would be to cut down on the writing of so many XML files.

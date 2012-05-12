@@ -1,0 +1,24 @@
+== Warning: XML resolver not found; external catalogs will be ignored ==
+
+Encountered at least during PDF processing.
+
+=== Cause ===
+
+The <code>org.apache.tools.ant.types.resolver.ApacheCatalogResolver</code> class is not available in Ant claspath.
+
+=== Solution ===
+
+# Check that <code>ANT_HOME</code> system variable is correctly set.
+# Check that <code>$ANT_HOME/lib/ant-apache-resolver.jar</code> exists.
+
+== Failed to run pipeline: Exception doing debug and filter module processing: List file dita.xml.properties or dita.list not found ==
+
+Encountered during preprocessing.
+
+=== Cause ===
+
+''TODO: List generation failed for some reason.''
+
+=== Solution ===
+
+# Check that classpath contains <code>$DITA_HOME/lib/dost.jar</code>.

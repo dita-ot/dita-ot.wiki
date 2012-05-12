@@ -1,0 +1,37 @@
+= March 15, 2011  (Start of 1.5.3 Milestone 4) =
+
+Attendance: Robert Anderson, Jarno Elovirta, Aryeh Sanders, Eric Sirois, Jason Shen
+
+'''Item #1: Documentation'''
+
+* Active discussion on 3 fronts: audience for docs, where to store docs, what to add to docs. Robert's suggestion - determine audiences, from there determine best location to reach those audiences, go from there.
+* Jarno: it's quite important to recognize what is a living doc, vs locked to a specific release. Fairly simple to make that distinction. The docs that come with dita-ot should be those locked to the release. Other items could go to a wiki. 
+* Aryeh: would like a goal to make sure it's very low effort to contribute - easy to add a few sentences.
+* Robert: that's one reason I started keeping info at dita.xml.org -- very low barrier to contribute. However, we want to ship actual documentation with the OT, which means they need to be in Git, which limits editor access.
+* Discussion to continue in email.
+
+'''Item #2: Milestone 3'''
+
+Shipped Friday. Wiki with release notes updated. Included Jarno's extension for merge code in PDF.
+
+'''Item #3: Milestone 4'''
+
+* IBM focus (Jason, Robert, Eric): maintenance and testing
+* Suite Solutions: work towards contribution of PDF flagging
+* Rob Justice: doc updates
+* Jarno: want to improve PDF2 so you can use plug-ins for index configuration files or variable text files. 
+** Difficulty - need dedicated Java class to work with some of the paths. Still considering easiest way to implement; would like to keep it simple, reusable.  May not be able to complete this in the current milestone.
+** Problem today: if want to use en-GB, have to make copy of en-US file in the config directory. String updates have to be kept in the PDF2 directory, rather than in the plug-in. If get this working, could get rid of catalogs, allowing PDF code to run inside the same virtual machine as the rest of the OT. 
+
+'''Discussion'''
+
+* PDF overrides: original design was Customization directory - change customization at run-time by flipping parameter. Confusing to have two plug-in mechanisms, but don't want to discard working method.
+* Goal: would like to be able to use the primary plug-in mechanism for PDF. Not immediate transition. Today, Robert and Jarno swap styles with different "transtype" values; that sets the customization layer to use; all are installed / available.
+
+* Jarno created RFE for cleaning up PDF2 build files. Also want to clean up some of the build / integration scripts. For example: echo messages for PDF are currently at Warning level, but should be info.
+
+* PDF code contains some RenderX extensions. Should separate all formatter-specific extensions. May be difficult to pull out RenderX code for index. Note that there is a potential backwards compatibility issue, if people have modified build code to directly call the conversion script.
+
+
+[[Category:1.5.3]]
+[[Category:Meeting_minutes]]

@@ -1,0 +1,11 @@
+Attendance: Robert, Jason, Eric
+
+'''Item 1:''' Milestone 2 status
+
+Released last Friday. 
+
+'''Item 2:''' Milestone 3 plans
+
+IBM plans to continue work on bug tracker. Robert hopes again to get Git working and address some old TocJS bugs. 
+
+Other committers unavailable due to holiday / vacation.

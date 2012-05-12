@@ -1,0 +1,17 @@
+Attendance: Robert, Reuven
+
+'''Item 1:''' Release 1.5.4
+
+Released last week. Waiting for Jason to refresh the package; some files were corrupted. Lessons learned for the future - packaging process should be documented so that others can fill in.
+
+'''Item 2:''' 1.6 Release plans
+
+First milestone for 1.6. Longer iteration (really two iterations) due to holidays and vacation schedules. Expected release in early February.
+
+Suite solutions - hoping to focus on bug fixes. Also hoping to run through list of larger items that could be contributed, to help make this worthy of a "1.6" release name.
+
+Jarno doing design work around RFE 3455512 for greater control of which links are generated.
+
+'''Item 3:''' Other topics
+
+...
