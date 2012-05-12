@@ -17,17 +17,17 @@ Some care is needed in this step to ensure the code is from the proper branch so
 * Type ''ssh://dita-ot.git.sourceforge.net/gitroot/dita-ot/dita-ot'' in the '''URI''' text field in the new wizard. 
 * Enter you user id to connect to the repository, then click 'Next'.
 
-[[File:Snap10.jpg]]
+[[Snap10.jpg]]
 
 * Enter you password to connect to the repository
 * Select branch you for the project.
 
-[[File:Snap13.jpg]]
+[[Snap13.jpg]]
 
 * Select 'Next'
 * Select a local destination directory for the code.
 
-[[File:Snap1.jpg]]
+[[Snap1.jpg]]
 
 * Select 'Finish'.
 
@@ -39,22 +39,22 @@ Now we want to create the base Java project in Eclipse for the code in the repos
 * Type the location of the workspace in the 'Location' text to be the same location as the repository on your local file system.
 * Click 'Next'
 
-[[File:Snap2.jpg]]
+[[Snap2.jpg]]
 
 * Remove excessive source folders from the build path.  Only the 'src' folder should be listed.
 
-[[File:Snap3.jpg]]
+[[Snap3.jpg]]
 
 == Share the repository content with your project ==
 In order to get all of the pop-up menu items for Git to appear in the context menu, the Git repository needs to be associated with the newly created Java project.
 
 * Right-click the project folder, then select 'Team' --> 'Share Project...'
 
-[[File:Snap4.jpg]]
+[[Snap4.jpg]]
 
 * Select the appropriate configured repository that's associated with the Eclipse workbench
 
-[[File:Snap5.jpg]]
+[[Snap5.jpg]]
 
 == Checking in code ==
 This is a little different process if you were used to committing content in CVS.  Committing content in CVS meant that the updated code was delivered to the source repository on sourceforge.
@@ -62,22 +62,22 @@ With Git, you need to commit content to your local repository before pushing thi
 
 Once you completed the updates to the code (say for a defect or feature) you can commit the code to your local repository. You can keep any number of updates in your local repository until you're ready to push the updates to sourceforge.
 
-[[File:Snap16.jpg]]
+[[Snap16.jpg]]
 
 == Pushing content to the remote repository. ==
 The first time you want to push updated code to remote Git repository for DITA OT you will need to setup a few things.
 
 * To push content you need to right-click the main project folder, the select 'Team' --> 'Push..'
 
-[[File:Snap6.jpg]]
+[[Snap6.jpg]]
 
 * Select the push destination using the already configure remote repository.
 
-[[File:Snap7.jpg]]
+[[Snap7.jpg]]
 
 * Select the source and destination branches.  The press the 'Add Spec' button.
 
-[[File:Snap8.jpg]]
+[[Snap8.jpg]]
 
 * Then click 'Finish'
 
