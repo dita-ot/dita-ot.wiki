@@ -47,6 +47,8 @@ Now we want to create the base Java project in Eclipse for the code in the repos
 
 [[Snap3.jpg]]
 
+* The 'Default output folder' should be 'dita-ot1.5.4/target/classes'.
+
 == Share the repository content with your project ==
 In order to get all of the pop-up menu items for Git to appear in the context menu, the Git repository needs to be associated with the newly created Java project.
 
