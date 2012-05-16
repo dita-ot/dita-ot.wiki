@@ -81,6 +81,6 @@ The first time you want to push updated code to remote Git repository for DITA O
 
 * Then click 'Finish'
 
-[[File:Snap9.jpg]]
+[[Snap9.jpg]]
 
 * Then it should ask you for your sourceforge user Id and password.  If everything is okay, then your code should be visible in the build.  You can verify your updates made it into the repository [http://dita-ot.git.sourceforge.net/git/gitweb.cgi?p=dita-ot/dita-ot;a=summary here].
