@@ -8,17 +8,17 @@ Install Git from [http://git-scm.com/download git-scm.com]. Before committing yo
 To clone OT Git repository:
 
  # clone OT
- $ git clone ssh://<var>username</var>@dita-ot.git.sourceforge.net/gitroot/dita-ot/dita-ot 
+ $ git clone git@github.com:dita-ot/dita-ot.git
  $ cd dita-ot
 
-By default, SourceForge repository will become <code>origin</code> remote and the <code>master</code> branch is checked out. To work on current development branch:
+By default, GitHub repository will become <code>origin</code> remote and the <code>master</code> branch is checked out. To work on current development branch:
 
  # check out development branch
  $ git checkout -b B_MT1-5-3 origin/B_MT1-5-3
 
 == Pulling updates ==
 
-To pull the latest code from SourceForge:
+To pull the latest code from GitHub:
 
  # update source
  $ git pull origin
@@ -40,7 +40,7 @@ Where the trailing number is the SF tracker ID.
 
 == Pushing commits to SF ==
 
-To push updates to SourceForge respository:
+To push updates to GitHub repository:
 
  # make sure you're in sync with SF
  $ git pull origin
