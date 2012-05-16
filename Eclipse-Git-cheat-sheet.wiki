@@ -1,12 +1,14 @@
 Building and delivering DITA Open Toolkit code into the new GIT version control system integrates a few extra steps in order to retrieve and deliver content compared to CVS and SVN integration in Eclipse Workbench. Hopefully, this doc will shed some light on the process and make it easier for developers using Eclipse to build and fix content for DITA OT and share that code with the rest of the community.
 
 == Tool Requirements ==
-  - [http://eclipse.org Eclipse IDE (v3.6 or later)]
-  - [http://download.eclipse.org/egit/updates  EGit project update site]
+
+* [http://eclipse.org Eclipse IDE (v3.6 or later)]
+* [http://download.eclipse.org/egit/updates  EGit project update site]
 
 == Related Information ==
-  - [http://help.eclipse.org/helios/index.jsp?topic=/org.eclipse.platform.doc.user/tasks/tasks-124.htm Installing software in Eclipse]
-  - [http://wiki.eclipse.org/EGit/User_Guide EGit user guide]
+
+* [http://help.eclipse.org/helios/index.jsp?topic=/org.eclipse.platform.doc.user/tasks/tasks-124.htm Installing software in Eclipse]
+* [http://wiki.eclipse.org/EGit/User_Guide EGit user guide]
 
 == Cloning the repository ==
 Some care is needed in this step to ensure the code is from the proper branch so the updated code can be delivered to the proper branch.  For DITA OT one should not be retrieving or delivering code to the '''master''' branch.
@@ -14,7 +16,7 @@ Some care is needed in this step to ensure the code is from the proper branch so
 * Select 'File' --> 'Import...'.
 * Select 'Git' --> 'Projects from Git' from the wizard, then click 'Next'.
 * Select the 'Clone...' button.
-* Type ''ssh://dita-ot.git.sourceforge.net/gitroot/dita-ot/dita-ot'' in the '''URI''' text field in the new wizard. 
+* Type ''git@github.com:dita-ot/dita-ot.git'' in the '''URI''' text field in the new wizard. 
 * Enter you user id to connect to the repository, then click 'Next'.
 
 [[Snap10.jpg]]
@@ -83,4 +85,4 @@ The first time you want to push updated code to remote Git repository for DITA O
 
 [[Snap9.jpg]]
 
-* Then it should ask you for your sourceforge user Id and password.  If everything is okay, then your code should be visible in the build.  You can verify your updates made it into the repository [http://dita-ot.git.sourceforge.net/git/gitweb.cgi?p=dita-ot/dita-ot;a=summary here].
+* Then it should ask you for your sourceforge user Id and password.  If everything is okay, then your code should be visible in the build.  You can verify your updates made it into the repository [https://github.com/dita-ot/dita-ot/commits/ here].
