@@ -26,3 +26,11 @@ Find under "User guide" -> "Error messages"
 George: In future - can tie this meeting in with gotomeeting, have an existing subscription.
 
 Jarno: other items for 1.6: would like to remove deprecated items. The ditatargets.xml file includes some working code (generalization), but also re-implements some code, so cannot remove until the single-use code exists elsewhere. Will remove conductor.xml, which has been deprecated many years.
+
+**Item 3**: Discussion of upcoming changes
+
+Discussion of PDF refactoring - Jarno has removed the *1.0 stylesheets for PDF, which should really simplify working with some of the PDF code.
+
+Another common user problem is memory usage; Jarno has added a toggle to stop generating @xtrf/@xtrc. Plus side: better memory management, because with large amounts of content it will end up using a lot of DOM space. Down side: harder to track down error messages. George points out that some people have hooked into these to do additional processing; DITA for Publishers makes use of it when working with images. Default is still to generate these values.
+
+General discussion of the WORKDIR PI and related - Jarno updating with goal to get away from hard-coded system filepath. Move to system to make it possible to pass the DOM straight through (eliminate I/O on hard drive), or grab from elsewhere, etc.
