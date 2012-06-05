@@ -1,13 +1,13 @@
 Attendance: Robert, Jarno, George, Radu, Eric, 
 Regrets: Eliot
 
-'''Item 1:''' 1.6 Milestone 5 status
+**Item 1**: 1.6 Milestone 5 status
 
 Packages created; doc updates completed yesterday. Just before build, updated to the latest version of Ant from 1.7.1 to 1.8.4, and ICU4J. Ant no longer bundles Xerces, so that is also added (version updated from 2.9 to 2.11). First time we have built without Jason - so need to verify that everything is included. Jason previously built on a local machine rather than building out of Git. Only thing missing from Git right now is a copy of Ant. Packages uploaded, doc updated. 
 
 Robert uploaded all remaining internal tests from IBM; no more tests hidden inside the firewall. All include a readme with the purpose of the test, to help integrate later.
 
-'''Item 2:''' Milestone 6 plans
+**Item 2**: Milestone 6 plans
 
 Final milestone, so limit any major updates. Need to ensure release notes, migration notes, etc are all up to date. Suggestion: add a section with highlights related to new documentation (error messages).
 
