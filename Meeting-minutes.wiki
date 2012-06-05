@@ -4,6 +4,7 @@ Major developers with Commit access on the DITA-OT project meet at the start of 
 
 == DITA-OT 1.6 Development ==
 
+* [[Meeting-minutes-2012-06-05]]
 * [[Meeting-minutes-2012-05-08]]
 * [[Meeting-minutes-2012-03-27]]
 * [[Meeting-minutes-2012-03-06]]
