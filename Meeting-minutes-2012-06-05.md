@@ -1,4 +1,4 @@
-Attendance: Robert, Jarno, George, Radu, Eric, 
+Attendance: Robert, Jarno, George, Radu, Eric;
 Regrets: Eliot
 
 **Item 1**: 1.6 Milestone 5 status
