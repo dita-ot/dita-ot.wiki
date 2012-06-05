@@ -1,5 +1,5 @@
-Attendance: Robert, Jarno, George, Radu, Eric;
-Regrets: Eliot
+Attendance: Robert Anderson, Jarno Elovirta, George Bina, Radu Coravu, Eric Sirois;
+Regrets: Eliot Kimber
 
 **Item 1**: 1.6 Milestone 5 status
 
@@ -35,4 +35,6 @@ Another common user problem is memory usage; Jarno has added a toggle to stop ge
 
 General discussion of the WORKDIR PI and related - Jarno updating with goal to get away from hard-coded system filepath. Move to system to make it possible to pass the DOM straight through (eliminate I/O on hard drive), or grab from elsewhere, etc.
 
-General discussion of documentation, contributor involvement. Many thanks to George and Radu from Oxygen for opening user-reported defects, often including fixes.
+Transform types: which get the most attention? See the latest documentation - now includes description of each transform type, along with some indication of status. Generally encounter the most issues with RTF, which was created with a limited scope and has not been expanded much. The lesser-used ODT output generally seems more reliable; may be able to reuse that logic to get to Word XML?
+
+General discussion of documentation, contributor involvement. Many thanks to George and Radu from Oxygen for regularly passing along user-reported defects, often including fixes.
