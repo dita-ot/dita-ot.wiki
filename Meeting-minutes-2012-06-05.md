@@ -5,7 +5,7 @@ Regrets: Eliot Kimber
 
 Packages created; doc updates completed yesterday. Just before build, updated to the latest version of Ant from 1.7.1 to 1.8.4, and ICU4J. Ant no longer bundles Xerces, so that is also added (version updated from 2.9 to 2.11). First time we have built without Jason - so need to verify that everything is included. Jason previously built on a local machine rather than building out of Git. Only thing missing from Git right now is a copy of Ant. Packages uploaded, doc updated. 
 
-Robert uploaded all remaining internal tests from IBM; no more tests hidden inside the firewall. All include a readme with the purpose of the test, to help integrate later.
+Robert uploaded all remaining internal tests from IBM; no more tests hidden inside the firewall. All include a readme with the purpose of the test, to help with integration into the automated test suite.
 
 **Item 2**: Milestone 6 plans
 
@@ -19,7 +19,7 @@ George: what we found very useful is when the error code is used as anchor in th
 
 Radu: right now we try to catch the console messages, and give those to the user in another view.
 
-To find the message topic (new in 1.6), go to:
+For those unaware: one of the earlier test builds of 1.6 added a new topic that lists all DITA-OT error messages, usually with new and additional explanations. To find the message topic in the latest "development" copy of the documentation, go to:
 http://dita-ot.sourceforge.net/dev/
 Find under "User guide" -> "Error messages"
 
