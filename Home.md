@@ -4,7 +4,7 @@ This wiki is intended for use by developers working with the DITA Open Toolkit. 
 * Conventions for Java, Ant, and XSLT coding in the toolkit
 * Design discussion for major new features
 * Plans for upcoming development
-* [[Meeting minutes]] from committer meetings
+* [[Meeting minutes]] from committee meetings
 * [[Distribution build checklist]]
 
 ## Other toolkit resources
