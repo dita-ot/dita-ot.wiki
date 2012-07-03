@@ -2,6 +2,10 @@
 
 Major developers with Commit access on the DITA-OT project meet at the start of each build iteration to plan upcoming development. Minutes from those meetings are stored here.
 
+== DITA-OT 1.7 Development ==
+
+* [[Meeting-minutes-2012-07-03]]
+
 == DITA-OT 1.6 Development ==
 
 * [[Meeting-minutes-2012-06-05]]
