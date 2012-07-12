@@ -1,5 +1,15 @@
 Step by step instructions for releasing OT distribution package.
 
+== Version number increment ==
+
+DITA-OT has the version number in three different locations:
+
+* build.properties
+* src/main/lib/configuration.properties
+* src/main/doc/keyrefs.ditamap
+
+These should be update for each release, except for maintenance releases where the documentation should still reference the main release number.
+
 == Build distribution packages ==
 
 '''DO NOT USE THESE YET, NOT FINISHED'''
