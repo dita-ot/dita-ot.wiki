@@ -3,7 +3,7 @@ The abbreviation for DITA Open Toolkit is _DITA-OT_, not DITA OT
 The options for the DITA-OT transformations are called _parameters_, not properties or arguments.
 ## Tagging
 ### DITA-OT parameters
-Use parmname for the name of the parameter. Use option for the permissable values for the parameter.
+Use \<parmname\> for the name of the parameter. Use \<option\> for the permissable values for the parameter.
 ## Style guidelines
 Use the _IBM Style Guide_.
 ## Strategy
