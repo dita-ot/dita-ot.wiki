@@ -1,5 +1,5 @@
 ## Terminology
-The abbreviation for DITA Open Toolkit is _DITA-OT_, not DITA OT
+The abbreviation for DITA Open Toolkit is _DITA-OT_, not DITA OT.  
 The options for the DITA-OT transformations are called _parameters_, not properties or arguments.
 ## Tagging
 ### DITA-OT parameters
