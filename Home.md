@@ -6,6 +6,7 @@ This wiki is intended for use by developers working with the DITA Open Toolkit. 
 * Plans for upcoming development
 * [[Meeting minutes]] from committee meetings
 * [[Distribution build checklist]]
+* [[Guidelines for the DITA-OT documentation]]
 
 ## Other toolkit resources
 
