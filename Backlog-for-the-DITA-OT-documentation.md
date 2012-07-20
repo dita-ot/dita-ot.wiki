@@ -1,0 +1,3 @@
+* Topic that discusses the DITA and DITA-OT features that are used in the DITA-OT documentation (filtering, subjectScheme classification for controlling available attributes, etc.)
+* Add discussion of chunking to the _User Guide_
+* Add topic that lists books about DITA and the DITA-OT to the "DITA and DITA-OT" Resources section
