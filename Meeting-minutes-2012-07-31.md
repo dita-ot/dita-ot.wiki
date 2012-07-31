@@ -8,3 +8,6 @@ Fixed several defects. Not urgent to upgrade for everybody. Have several more fi
 
 **Item 3:** 1.7 Milestone 2
 
+**Item 4:** Post-M2 plans for 1.7
+
+**Item 5:** Other discussion
