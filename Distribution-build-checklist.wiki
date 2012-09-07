@@ -10,7 +10,7 @@ DITA-OT has the version number in three different locations:
 
 These should be update for each release, except for maintenance releases where the documentation should still reference the main release number.
 
-== Build distribution packages ==
+== Build milestone distribution packages ==
 
 '''DO NOT USE THESE YET, NOT FINISHED'''
 
@@ -19,7 +19,9 @@ In examples, release is 1.5.3, commit d3877c148436a5d651b81917fd117c61f6c7c06d.
 <ol>
 <li>Get latest code from GitHub <pre>git fetch origin</pre></li>
 <li>Create local branch for old release <pre>git checkout -b B_MT1-5-3 origin/B_MT1-5-3</pre></li>
-<li>Push to GitHub <pre>git push origin</pre></li>
+<!-- JE: Why should we push here? -->
+<!--li>Push to GitHub <pre>git push origin</pre></li-->
+<li>Get list of commits <pre>git log --pretty=oneline &lt;previous-release>..HEAD</pre>Check that release notes list all issues.
 <li>Tag release commit and push to GitHub <pre>git tag -a T_B_MT1-5-3-M4 d3877c148436a5d651b81917fd117c61f6c7c06d</pre>
 <li>Push tags to GitHub <pre>git push --tags origin</pre></li>
 </ol>
