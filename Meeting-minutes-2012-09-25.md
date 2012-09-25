@@ -1,4 +1,4 @@
-**Attendance: **
+**Attendance:**
 
 **Item 1: DITA-OT 1.7 Milestone 3**
 
