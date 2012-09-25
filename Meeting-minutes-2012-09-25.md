@@ -1,4 +1,4 @@
-**Attendance:** Robert, Eliot, Jarno, Kris, George, Radu, 
+**Attendance:** Robert, Eliot, Jarno, Kris, George, Radu
 
 **Item 1: DITA-OT 1.7 Milestone 3**
 
@@ -27,7 +27,13 @@ Call for assistance from Jarno: in DITA there is a duplicates attribute in linkl
 
 Jarno: changed names of branches in Git. Old names were based on IBM China branch names in SourceForge. New system is simpler and more in line with other projects; uses "gitflow" branching model, which is supported in many tools. Now the latest code is in the branch "develop", which should also make it easier to continue working with the branch as each release finishes. Bug fixes will be developed in branches that have a prefix of "hotfix/" but those are deleted after merged back to master. This means we will be relying more on tags, removing old branches names that no longer have meaning.
 
-Other note: our XSL for a while has had the ability to reference other XSL files using plug-in IDs. Jarno making use of this to move troff/ code into a plug-in, makes it easier to drop that entire plug-in, as well as to more easily locate files (all troff code encapsulated in one spot). Moved TROFF and RTF because they are much less used; core items like preprocess and XHTML are staying put for now.
+Other note: our XSL for a while has had the ability to reference other XSL files using plug-in IDs. Jarno making use of this to move troff/ code into a plug-in, makes it easier to drop that entire plug-in, as well as to more easily locate files (all troff code encapsulated in one spot). Moved TROFF and RTF because they are much less used; core items like preprocess and XHTML are staying put for now. Will likely move eclipsecontent as well - Robert expects that is not used much.
+
+Eliot: Ran in to item recently: output of mappull process, expected topicref's that use a keyref would get the effective href derived from the keyref onto the reference. Challenge - in XSLT, can resolve a keyref, but haven't checked if resolved map has keys from submaps in way that precedence is preserved. 
+
+DITA for Publishers: trying to get latest version out, with new HTML5 transform, updates to PDF/HTML processing, more complete map driven framework. Doubt will be solid enough to contribute to 1.7. Don't want to dump a bunch of half tested code into the toolkit. Also have to update for 1.6 and 1.7, so more testing there.
+
+Radu encountered issue with issue tracker from SourceForge - looking at the older bug - UI of sourceforge has changed. XML code that was listed in the bug is now missing, only there if you view the source of the comment. Jarno points out - we have trackers in github for every SF item. Only reason to keep SF visible to public is that many items have attachments, which could not be copied over to github.
 
 **Item 5: Next contributor meeting**
 
