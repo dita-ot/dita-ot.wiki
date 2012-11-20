@@ -19,3 +19,4 @@ Kris suggests - would really like to turn on task labels for building our own do
 Planned release date Dec 17; release candidate. No major updates during this milestone development: focus on fixes, code quality. Pause for 2 weeks - nothing but fixes - final release at end of month.
 
 Problem with Xerces caching - Eric and Radu worked on it - may be able to get that submitted as patch. Xerces itself is in maintenance mode. Not sure if we want to issue a patched version? They seem unlikely to release new version. Oxygen already has several patches on top of Xerces - added to classpath in front of Xerces. Could ship XercesUpdate.jar or similar, and put it in front in the classpath. 
+
