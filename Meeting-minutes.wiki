@@ -4,12 +4,12 @@ Major developers with Commit access on the DITA-OT project meet at the start of 
 
 == DITA-OT 1.8 Development ==
 
-* [[Meeting_minutes_2013-02-26]]
+* [[Meeting-minutes-2013-02-26]]
 
 == DITA-OT 1.7 Development ==
 
-* [[Meeting_minutes_2012-11-20]]
-* [[Meeting_minutes_2012-09-25]]
+* [[Meeting-minutes-2012-11-20]]
+* [[Meeting-minutes-2012-09-25]]
 * [[Meeting-minutes-2012-09-04]]
 * [[Meeting-minutes-2012-07-31]]
 * [[Meeting-minutes-2012-07-03]]
