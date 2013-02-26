@@ -1,9 +1,23 @@
 DITA-OT Contributor meeting, Feb 26 2013
 
-Attendance: 
+Attendance: Robert Anderson, Jarno Elovirta, George Bina, Radu Corvu, Julio Vasquez, Jim Tivy, Eric Sirois (Regrets: Eliot Kimber)
 
 **Item 1:** Milestone 1 update
 
+Jarno removed a lot of deprecated code. Robert noted that Ant was not included in the "full easy install" package - should have been there. Problem in the updated build script; Jarno will fix for M2.
+
+Note that this was originally planned to be the M2 release date, but M1 on original date not released due to lack of time and lack of new content.
+
 **Item 2:** Plans for next milestone
 
+Robert: new doc item just opened for developers, to list non-DITA changes made during preprocess.
+
+Jarno: moved "generate list" function from Java code to Ant code. Seems cleaner. Other items for this milestone: no plans yet. 
+
+Julio: encountered spacing issue with nested lists in PDF, seems to have shown up in 1.7. Didn't check ordered lists, but used to be in unordered that the list marker changed (bullets, dashes, etc). Not sure what changed in that area; Robert did not touch that code, Jarno does not remember updates to list code. Ideally would be configurable (what markers to use) but likely out of scope for now. For now - check previous behavior. Spacing should be fixed. For now, Julio added attribute to correct spacing; will double check old behavior. Jarno: one problem with nested lists - if you have list items with paragraphs, with lists inside, that may throw it off. But cleaner list in list item should be straightforward.
+
 **Item 3:** Other topics
+
+Robert and Jarno discussed some future thoughts (2.0 branch to break backwards compatibility). Did not come to conclusion. Maybe have 2.0 and 1.8 out together? With backwards-incompatible, could switch to XSLT 2.0, may break some plug-ins with that, could move files around to better locations. Comments from Oxygen? They would probably have to support both, because would have people on both. Would 2.0 version be new plug-in, maybe? (Jarno: probably not). George: if primarily a transform change, schemas the same, then probably OK to support. For plug-ins, would be nice if they can identify "works from OT version X"; Jarno has wanted to add this for some years but not enabled yet; if used OSGI to configure plug-ins, it could be done. This could be part of a change to 2.0.
+
+Jarno: part of me would like to make OT a proper OSGI Eclipse style plug-in. But that may be overkill. OT should be module you can use to create command line tool for DITA; should be usable in (for example) Oxygen; should be installable on server for use in background. Would welcome ideas for restructuring at architectural level to make this easier.
