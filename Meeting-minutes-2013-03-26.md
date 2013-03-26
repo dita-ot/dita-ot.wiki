@@ -12,7 +12,7 @@ Released March 25.
 
 * Website improvements: Kris has suggested several usability improvements to main DITA-OT page and docs. Some already included in M2 build (new CSS). Other changes include updated page on who contributes, easier access from main page to "who is contributing / how to contribute" info. Also, pages on contributing should link to minutes from these contributor meetings.
 * DITA 1.3: Just a note that design work is picking up at OASIS, but little solid to work on yet, unless we want to incorporate minor fix items early.
-* Robert: new doc page on changes to content during build; begin work on PDF flagging
+* Robert: new doc page on changes to content during build; begin work on PDF flagging. Checked in minor feature this morning for flagging, which continues use of exsl:node-set, but would like to remove that.
 * Kris: 
 * Jarno:
 
