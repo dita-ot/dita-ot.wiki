@@ -1,6 +1,6 @@
 # Subject Scheme Discussion
 
-Attendees: Robert, Eliot, George, Radu, Kris
+Attendees: Robert, Eliot, George, Radu, Kris, Eric
 
 ## Fixing up our code (cleanup of inefficient / poorly written sections)
 1. Jarno working to separate Subject Scheme processing from current gen-list and debug-filter processing so that SS processing is an additional processing step that can be switched off. This way people who don't use SS don't have pay for the extra processing time that's required for SS. Also, a separate step is easier to write tests for.
