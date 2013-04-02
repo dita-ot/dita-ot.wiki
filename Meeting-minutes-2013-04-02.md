@@ -3,7 +3,7 @@
 Attendees: Robert, Eliot, George, Radu, Kris
 
 ## Fixing up our code (cleanup of inefficient / poorly written sections)
-1. Jarno splitting off gen-list and debug-filter from scheme code. Should make things easier to test because the code is separated; also makes the build more efficient for teams that do not use scheme.
+1. Jarno working to separate Subject Scheme processing from current gen-list and debug-filter processing so that SS processing is an additional processing step that can be switched off. This way people who don't use SS don't have pay for the extra processing time that's required for SS. Also, a separate step is easier to write tests for.
 
 ## Specification-defined items that are missing in our implementation, and/or bugs
 1. Kris opened bug: we currently require type="subjectScheme" to process schemes
