@@ -2,19 +2,19 @@
 
 Attendees: Robert, Eliot, George, Radu, Kris
 
-* Fixing up our code (cleanup of inefficient / poorly written sections)
-    1. Jarno splitting off gen-list and debug-filter from scheme code. Should make things easier to test because the code is separated; also makes the build more efficient for teams that do not use scheme.
+## Fixing up our code (cleanup of inefficient / poorly written sections)
+1. Jarno splitting off gen-list and debug-filter from scheme code. Should make things easier to test because the code is separated; also makes the build more efficient for teams that do not use scheme.
 
-* Specification-defined items that are missing in our implementation, and/or bugs
-    1. Kris opened bug: we currently require type="subjectScheme" to process schemes
-    1. Kris opened bug: not processing schemeref element
+## Specification-defined items that are missing in our implementation, and/or bugs
+1. Kris opened bug: we currently require type="subjectScheme" to process schemes
+1. Kris opened bug: not processing schemeref element
 
-* Need clarification from specification (OASIS input before we implement)
-    1. George points out: specification does not give a lot of information on maps that specify multiple schemes. Current language says top-level map "MUST" refer to controlled value scheme. What if scheme is specified on sub-map, and there is a conflict? Scheme in top-level map says values X/Y are valid, scheme in sub-map says Y/Z are valid, what values are valid in a topic in that sub-map?
-    1. Kris adds: but what happens if root map references two incompatible schemes?
-    1. What happens if a topic is in 2 maps, with different active schemes in each map?
-    1. Maybe higher level question to ask: can you specify different schemes with one set of information? Can you have a primary input map, with 3 maps, and each sub-map has its own scoped scheme?
-    1. What happens if you use a value "linux" -- that could mean one thing in one scheme / sub-map, and another thing in another scheme / sub-map
+## Need clarification from specification (OASIS input before we implement)
+1. George points out: specification does not give a lot of information on maps that specify multiple schemes. Current language says top-level map "MUST" refer to controlled value scheme. What if scheme is specified on sub-map, and there is a conflict? Scheme in top-level map says values X/Y are valid, scheme in sub-map says Y/Z are valid, what values are valid in a topic in that sub-map?
+1. Kris adds: but what happens if root map references two incompatible schemes?
+1. What happens if a topic is in 2 maps, with different active schemes in each map?
+1. Maybe higher level question to ask: can you specify different schemes with one set of information? Can you have a primary input map, with 3 maps, and each sub-map has its own scoped scheme?
+1. What happens if you use a value "linux" -- that could mean one thing in one scheme / sub-map, and another thing in another scheme / sub-map
 
-* New features unrelated to specification 
-    1. Add support for schemes that can be specified with a plug-in, and possibly with a command line option
+## New features unrelated to specification 
+1. Jarno plans to add support for schemes that can be specified with a plug-in, and possibly for schemes specified with a command line option. Need to document priority order, such as command-line first, then plug-in, then scheme in map; also, what happens if 2 specified as plug-ins?
