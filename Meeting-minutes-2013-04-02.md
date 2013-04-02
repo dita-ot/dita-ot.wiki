@@ -21,5 +21,7 @@ Each of these items we consider to be unspecified or underspecified in the speci
 
 George has some ideas related to RelaxNG that could help enable scheme scoping; maybe some concepts to consider for DITA 1.3. Would like to discuss further (planned to discuss with Eliot at recent conference but had no time). Eliot finds this similar to the scoped keys discussion already under discussion (using keys from another map, combining maps with their own key spaces into one deliverable).
 
+Consensus on this call - would be best to keep things simple. To that end we generally favor a global SS scope, and first (highest priority, as with other keys) definition wins when it comes to enumerations. Kris will send a note to the TC to continue discussion on this item.
+
 ## New features unrelated to specification 
 1. Jarno plans to add support for schemes that can be specified with a plug-in, and possibly for schemes specified with a command line option. Need to document priority order, such as command-line first, then plug-in, then scheme in map; also, what happens if 2 specified as plug-ins?
