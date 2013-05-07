@@ -1,4 +1,4 @@
-Attendance: Robert, George, Julio, Matt, Kris,
+Attendance: Robert, George, Julio, Matt, Kris, Eric
 
 **Item 1: Milestone 3 status**
 
