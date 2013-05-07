@@ -4,7 +4,7 @@ Major developers with Commit access on the DITA-OT project meet at the start of 
 
 == DITA-OT 1.8 Development ==
 
-* [[Meeting-minutes-2013-04-30]]
+* [[Meeting-minutes-2013-05-07]]
 * [[Meeting-minutes-2013-04-02]] (Special follow-up meeting to discuss Subject Scheme processing)
 * [[Meeting-minutes-2013-03-26]]
 * [[Meeting-minutes-2013-02-26]]
