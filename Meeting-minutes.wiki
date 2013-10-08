@@ -2,6 +2,12 @@
 
 Major contributors to the DITA-OT project meet at the start of each build iteration to plan upcoming development. Minutes from those meetings are stored here.
 
+== DITA-OT 2.0 Development ==
+
+* [[Meeting-minutes-2013-12-03]]
+* [[Meeting-minutes-2013-11-05]]
+* [[Meeting-minutes-2013-10-08]]
+
 == DITA-OT 1.8 Development ==
 
 * [[Meeting-minutes-2013-06-04]]
