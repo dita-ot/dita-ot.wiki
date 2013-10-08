@@ -14,6 +14,11 @@ Attendance:
 * Expect to give more info about sample plug-ins
 * ...
 
-**DITA-OT User list**
+**Item 4: DITA-OT User list**
 
 Attempting to move some traffic from dita-users over to Google Group. Please join if you have not already.
+
+**Other topics**
+
+
+**Next meeting: November 5. Meeting invite already sent.**
