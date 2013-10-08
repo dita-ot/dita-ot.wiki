@@ -1,4 +1,4 @@
-Attendance: George, Radu, Eliot, Robert, Julio, Frank, Jarno,
+Attendance: George, Radu, Eliot, Robert, Julio, Frank, Jarno
 
 **Item 1: Recent development status status**
 
@@ -34,5 +34,6 @@ Attempting to move some traffic from dita-users over to Google Group. Please joi
 **Other topics**
 
 * Discussion of going to Apache Foundation - Jarno comments, probably would not qualify as project there - not enough developers. We have a lot of users, but few dedicated developers. Using Apache probably would not automatically bring in companies to give developers (just skeptical). Big plus would be improving the license agreement, but otherwise uncertain. Eliot: started the thread because there seems to be a barrier to contributions. Most users are from companies; so needs to be way for companies to contribute. Something like Apache - org with governance, and clearly established legal organization. Can you take advantage of Apache to take that money, or do you need to create something new.
+* Any DITA 1.3 features we can start implementing? Pre-release or PoC? Probably. Eliot has been implementing at least HTML plug-ins for his new features. Those could be collected and used. Biggest feature will be scoped keys. That's now solid enough that we could look at implementation - figure out what it would mean in OT. Jarno has been cleaning up key processing, hoping that makes scopes easier. Other big change: cross deliverable linking.
 
 **Next meeting: November 5. Meeting invite already sent.**
