@@ -12,6 +12,8 @@ Eliot and Jarno have been discussing DITA 1.3 - particularly branch filtering, k
 
 Discussion about OASIS 1.3 stuff with DITA-OT 1.8* releases -- don't want to integrate big new features into completed release, but could implement plug-ins for markup support and basic formatting support. Could release as "DITA 1.3 (partial) add-on for 1.8* releases".
 
+Eric: for one pull request to fix schemas, need to make updates to docs. Is there a what's new topic? Don't think so, release notes do have migration info, for really big items in there we can have a "what's new or noteworthy" type section. Big thing here is a requirement on the order of libraries in classpath - that probably has doc hits elsewhere.
+
 **Doc items to track**
 
 Have new doc for "dita" command line. Other features missing from doc, or needing review?
