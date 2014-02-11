@@ -6,7 +6,7 @@ Attendance:
 **DITA-OT 2.0**
 
 
-** Doc updates needed / edits needed? **
+**Doc updates needed / edits needed?**
 
 
-** Other items **
+**Other items**
