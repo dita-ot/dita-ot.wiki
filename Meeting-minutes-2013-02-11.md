@@ -22,5 +22,8 @@ Discussion of "dita" vs "dita-ot" vs "ditaot" as command name for the 2.0 build;
 
 **Doc updates needed / edits needed?**
 
+Change topic "what's new in 1.2" so that it describes upcoming work on 1.3. Release notes are a bigger deal, will have bigger description of features. Big fear of backwards compatibility - need to address that in release notes, likely have pointer to topic on that. Biggest hit will be to deep customizations of preprocess code, at this point very few items that would hit PDF or XHTML customizations. 
 
 **Other items**
+
+Graham has spent last month looking at ODT transform, figuring out mechanics, in preparation for doing something constructive. Suggestion from Jarno: two pass model, to help restructure into a more format-centric presentation (disallow para in para, etc), then convert to ODT -- or WordXML, or something else similar.
