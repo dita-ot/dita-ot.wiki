@@ -20,5 +20,7 @@ Reminder: particularly for 1.3 features, the goal of DITA-OT 2.0 is to get it ri
 
 Jarno asks: are there any features that are redundant and should be thrown away? For example, the Framemaker syntax in index entries? Eliot wonders about docbook plug-in, legacy PDF transform... how many plug-ins are sufficiently maintained to be worth shipping. Jarno: already moved most of the (mostly) unsupported plug-ins into a separate repository. In 1.8 we ship legacy PDF, but it is not in 2.0 - has no owner and don't expect one.
 
+Another example: RTF code. Frank made a lot of updates, and validating them with Word. Output is improved for Word, but now cannot be used by some other RTF readers. May need to break it into two plug-ins (rtf, and wordrtf).
+
 **Doc updates?**
 
