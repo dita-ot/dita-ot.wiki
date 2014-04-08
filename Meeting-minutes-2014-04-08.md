@@ -22,5 +22,6 @@ Jarno asks: are there any features that are redundant and should be thrown away?
 
 Another example: RTF code. Frank made a lot of updates, and validating them with Word. Output is improved for Word, but now cannot be used by some other RTF readers. May need to break it into two plug-ins (rtf, and wordrtf).
 
-**Doc updates?**
+Eliot thinking about a place to store lightly-supported or use-at-your-own-risk plug-ins. A single place people can go to get such things. Haven't had time to pursue. Jarno points out: new client tool now supports installing plug-ins when given a URL. Could be updated to say "install PDF", toolkit gets list of supported plug-ins from someplace, and fetch the PDF plug-in. But, requires maintenance, somebody to update.
 
+Similar discussion around eclipsecontent transform type. Lots of people using today and want the function, but no reason to tie it to Eclipse - would prefer a normalized DITA transtype, and if you really want the Eclipse function, go get it from ext-plugins or similar.
