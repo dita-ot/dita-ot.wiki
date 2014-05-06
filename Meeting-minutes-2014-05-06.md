@@ -22,6 +22,7 @@ CMS/DITA meeting last week had a panel discussion on DITA-OT (project status, 2.
 Need to have a list of doc impacts from 2.0 so far (this milestone and previous).
 
 https://github.com/dita-ot/dita-ot/wiki/Backlog-for-the-DITA-OT-documentation
+
 **Other topics?**
 
 ...
