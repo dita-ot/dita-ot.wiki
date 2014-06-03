@@ -1,4 +1,4 @@
-Attendance: George, Radu, Kris, Frank, Robert, Eliot, Jarno, Eric
+Attendance: 
 
 **Item 1: 1.8 release status**
 
