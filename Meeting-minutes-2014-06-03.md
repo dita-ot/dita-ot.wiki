@@ -6,6 +6,8 @@ Attendance: George, Radu, Kris, Frank, Robert, Eliot, Jarno, Eric
 
 **DITA-OT 2.0 status and updates**
 
+...
+
 **DITA-OT day in Munich**
 
 http://www.oxygenxml.com/events/2014/dita-ot_day.html
