@@ -38,12 +38,18 @@ Moving from release 1.5.4 to release 1.6 developement branch
 <li>Push to new branch to GitHub <pre>git push origin master:refs/heads/B_MT1-6</pre></li>
 </ol>
 
+== Upload distribution packages ==
+
+# Build the latest documentation: <code>ant dist</code>
+# Connect with sftp to <code>stfp://frs.sourceforge.net</code>, directory <code>/home/pfs/project/d/di/dita-ot</code>
+# Upload distribution packages
+
 == Update SourceForge.net website ==
 
 # Add a news item to [https://sourceforge.net/news/?group_id=132728 Project News for DITA Open Toolkit] for the new release.
 # Rebuild documentation for SourceForge website and upload
 ## Build the latest documentation: <code>ant -f buildSourceForge.xml</code>
-## Connect with sftp to <code>frs.sourceforge.net</code>, directory <code>/home/project-web/d/di/dita-ot/htdocs</code>
+## Connect with sftp to <code>stfp://frs.sourceforge.net</code>, directory <code>/home/project-web/d/di/dita-ot/htdocs</code>
 ## Copy existing documentation to release-specific directory
 ## Upload new documentation
 
