@@ -28,8 +28,14 @@ Robert asks about Jarno's deep dive talk: from registrations, lots of people see
 
 Currently have 55 people registered. Expect a few more last-minute. If we get 65 or 70, we will be at max capacity.
 
+Graham asks about recordings: will there be any? Not sure of logistics. George will check into this.
+
+Roger notes that for lightning talks - need to let people know what we like their ideas / plan to have them talk. 
+
 **Doc updates and plans**
 
 See above for 2.0
 
 **Other topics**
+
+George and Radu looking at changes to plugin.xml to allow automatic integration of transform types. Having DITA-OT available, how do we understand what transform types are available. Perhaps having additional information about what parameters are available, how is the transform described? Jarno thinking about this as well. Want to have enough information that it is useful, but if you need to document all of your arguments, may end up with a lot of maintenance. George: maybe could say "I inherit from transform X" so that you pick up those arguments. Jarno is now thinking about this more.
