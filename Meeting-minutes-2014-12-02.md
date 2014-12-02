@@ -37,3 +37,7 @@ Would like to set up meeting just for doc subgroup to go into really detailed in
 **Other topics**
 
 New URL for project: http://www.dita-ot.org (all content still hosted same way at github, just gives easier-to-remember URL)
+
+**Minutes from all contributor calls**
+
+https://github.com/dita-ot/dita-ot/wiki/Meeting-minutes
