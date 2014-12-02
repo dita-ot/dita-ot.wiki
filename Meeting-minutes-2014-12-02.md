@@ -16,4 +16,6 @@ So, how did that go?
 
 **Doc updates and plans**
 
+Docs moved out of main source repository to https://github.com/dita-ot/docs/
+
 **Other topics**
