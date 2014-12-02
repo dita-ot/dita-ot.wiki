@@ -19,3 +19,5 @@ So, how did that go?
 Docs moved out of main source repository to https://github.com/dita-ot/docs/
 
 **Other topics**
+
+New URL for project: http://www.dita-ot.org (all content still hosted same way at github, just gives easier-to-remember URL)
