@@ -1,17 +1,19 @@
 Attendance: a, b, c
 
-**Item 1: 1.8 release status**
+**Item 1: 1.8.x release status**
 
-Latest release status, plans for any fix version?
+Plans for any fix version...
 
 **DITA-OT 2.0 status and updates**
 
-Next major release update
+Plans for any fix version...
 
-**DITA-OT day in Munich**
+**DITA-OT 2.1 development**
 
-Regular agenda item through 2014 
+Latest thoughts on next major release
 
 **Doc updates and plans**
+
+If not covered above...
 
 **Other topics**
