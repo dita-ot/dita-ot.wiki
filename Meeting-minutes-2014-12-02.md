@@ -16,7 +16,7 @@ Went well. Everybody seemed happy - in room and online. Kris had clients on the 
 
 Recordings are now available and being checked, expect to upload soon, likely overnight tonight.
 
-Jarno: When announcing videos, should we set up questionnaire? What would they like to see from a future event? George will try to set something up and run it by the group. 
+Jarno: When announcing videos, should we set up questionnaire? What would they like to see from a future event? George will try to set something up and run it by the group. Robert notes: if we have a future in-person event, it can't just be the same presentations - those will already be on youtube - so will need a new focus.
 
 Kris: did hear people asking about hands-on, or workshops. Eliot agrees, would probably be no problem filling those up, maybe a second day of workshops.
 
