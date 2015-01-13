@@ -12,11 +12,11 @@ No branch yet for 2.0.2.
 
 **DITA-OT 2.1 development**
 
-OASIS really pushing towards final spec in March - should have "final" language then, at least as reviewed by TC itself before public review.
+OASIS really pushing towards final spec in March - should have "final" language then, at least as reviewed by TC itself before public review. Easier to move forward on remaining DITA 1.3 items at that point.
 
 Robert opened new issue about removing keyref processing from final XHTML code, adding `@dita-ot:href` to non-linking elements like phrases that get links from keyref. Should not be too complex. Jarno may grab this issue but if somebody gets there first. Changes should be in the Java code for keyref resolution. Haven't thought about keyword part - resolving text - may not want to do it for empty elements like abbreviated-form? Haven't fully thought out, if later rendition step expects empty element. 
 
-Side effect: could have a doc topic about "output of preprocess". Document the changes made, but more specifically the PIs and namespaced attributes/elements. Should at least open an issue with stuff we already know about.
+Side effect: could have a doc topic about "output of preprocess". Document the changes made, but more specifically the PIs and namespaced attributes/elements. Should at least open an issue with stuff we already know about. Update: Robert has opened https://github.com/dita-ot/docs/issues/17 
 
 Other 2.1 issue: Jarno has been working on Markdown parser integration, to use it as DITA input file (looking ahead to lightweight DITA / markdown integration). Reads in markdown, converts to DITA, remainder of processing goes as usual. Don't want it in core OT - doing it as plugin. While working on this, noticed that the way we let plugins integrate Java JAR code is rather broken. It's used by PDF2 - we give Ant a list of JAR files - when new tasks are created, you can use that list. Problem: Ant uses multiple class loaders, not always easy to get access to them, making this sort of a broken system. Docs currently say: configure your plugin like this to find the jar, but it doesn't really work in all situations. We currently have the "dita" command and the traditional batch calling-of-ant approach. OK with forcing those using the traditional approach to keep working as-is but "dita" command line should Just Work. Could fork ant launcher, but don't really want to do that. Could have dita.bat shell file become a template file - rewrite to insert list of JAR files from plugins. All other templates are XML so this would be new. Also considering - setting local environment variable that is used as local classpath. Haven't come up with any more elegant solutions.
 
