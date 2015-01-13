@@ -1,4 +1,4 @@
-Attendance: a, b, c
+Attendance: Robert, Roger, Jarno, George, Eliot, Shane
 
 **Item 1: 1.8.x release status**
 
