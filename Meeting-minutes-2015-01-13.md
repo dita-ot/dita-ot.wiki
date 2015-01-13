@@ -30,6 +30,17 @@ Other question: have a plugin that generates Microsoft Word XML output - output 
 
 **Doc updates and plans**
 
-If not covered above...
+Questions:
+
+* Jarno and Roger worked together in Helsinki recently. Jarno updated website output to use latest bootstrap; makes page more responsive.
+* Also fixed some things with the moved docs (moving to subrepository).
+* Roger's focus now on refactoring, getting head around code for docs, cleaning up old docs / removing unreferenced files / removing outdated things. Want opinion on some things.
+  * Have some content that is outdated, unreferenced, not published. For example, old DeveloperWorks articles and quick-start-guide. Should we keep them, since we're not maintaining them? Robert votes for removing. Roger thinking the same - if anybody wants them, check out old tag (hard to discover, but...)
+  * Thinking about refactoring to make some things more transparent: simplify root level so that you just have root maps; move submaps into folders with their content; edit folder names to reflect content. For example, most of user guide is in "readme" folder, which no longer makes sense. But ... those links have been posted (for example, "readme" path shared on dita-users as part of announce note). Robert's preference: leave the paths alone for 2.0.x fixpacks, no churn for fix updates, but do all the renaming we want for 2.1.
+* Roger noticed that "dita-ot.org" wasn't redirecting to "www.dita-ot.org". It was working in December. Robert needs to follow up.
 
 **Other topics**
+
+Eliot: been doing some migration of plugins from 1.8 to 2.0. Is there a list of code changes that would affect migration? Answer: Don't have dedicated topic about it. Would still like to see it. Release notes have some minimal info. If Eliot can keep a list of changes then we may be able to use that as a basis for the topic. Most things found so far are removed old (deprecated) templates. Updating PDF was more complex at times.
+
+Eliot: can also report so far, haven't run into any cases with D4P where couldn't make the XSLT code work in both 1.8 and 2.0. For preprocess, that's not the case, some targets from 1.8 are not in 2.0.
