@@ -1,8 +1,8 @@
-= Meeting minutes from older releases =
+# Meeting minutes from older releases
 
 Archived minutes from DITA-OT Contributor calls are grouped by the release under development.
 
-== DITA-OT 2.0 Development ==
+## DITA-OT 2.0 Development
 
 * [[Meeting-minutes-2014-11-04]]
 * [[Meeting-minutes-2014-10-07]]
@@ -18,7 +18,7 @@ Archived minutes from DITA-OT Contributor calls are grouped by the release under
 * [[Meeting-minutes-2013-11-05]]
 * [[Meeting-minutes-2013-10-08]]
 
-== DITA-OT 1.8 Development ==
+## DITA-OT 1.8 Development
 
 * [[Meeting-minutes-2013-06-04]]
 * [[Meeting-minutes-2013-05-07]]
@@ -26,7 +26,7 @@ Archived minutes from DITA-OT Contributor calls are grouped by the release under
 * [[Meeting-minutes-2013-03-26]]
 * [[Meeting-minutes-2013-02-26]]
 
-== DITA-OT 1.7 Development ==
+## DITA-OT 1.7 Development
 
 * [[Meeting-minutes-2012-11-20]]
 * [[Meeting-minutes-2012-09-25]]
@@ -34,7 +34,7 @@ Archived minutes from DITA-OT Contributor calls are grouped by the release under
 * [[Meeting-minutes-2012-07-31]]
 * [[Meeting-minutes-2012-07-03]]
 
-== DITA-OT 1.6 Development ==
+## DITA-OT 1.6 Development
 
 * [[Meeting-minutes-2012-06-05]]
 * [[Meeting-minutes-2012-05-08]]
@@ -43,7 +43,7 @@ Archived minutes from DITA-OT Contributor calls are grouped by the release under
 * [[Meeting-minutes-2012-02-14]]
 * [[Meeting-minutes-2011-12-20]]
 
-== DITA-OT 1.5.4 Development ==
+## DITA-OT 1.5.4 Development
 
 * [[Meeting-minutes-2011-11-29]]
 * [[Meeting-minutes-2011-11-08]]
@@ -54,7 +54,7 @@ Archived minutes from DITA-OT Contributor calls are grouped by the release under
 * [[Meeting-minutes-2011-07-19]]
 * [[Meeting-minutes-2011-06-28]]
 
-== DITA-OT 1.5.3 Development ==
+## DITA-OT 1.5.3 Development
 
 * [[Meeting-minutes-2011-06-02]]
 * [[Meeting-minutes-2011-05-12]]
