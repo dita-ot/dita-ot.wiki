@@ -31,4 +31,10 @@ Radu has pull request for plugin parameter info. Once that is done, work on the 
 
 Roger following up on question that came up in issue 1839, submitter trying to embed DITA-OT in his code. Jarno asked if we should doc how to do it, Roger following up - is that something we want to doc? Idea of taking DITA-OT, embedding in Java code? Is this something helpful to a lot of users? For Jarno it's normal. Problem is - a lot of people trying this do it wrong and get stuck, so would be at least as helpful to say how *NOT* to do it. Maybe some sort of small tutorial would be helpful, but we don't have tutorial section. Seems likely anybody doing this is already a developer, putting it in the developer section will probably be a good default.
 
+Minor item: agreed at last call that we wouldn't reference the old devworks articles, but PDF version of user guide still has link. Topic: "Other DITA-OT resources" that links to external HTML items, and those IBM URI's are no longer valid. Will remove the links.
+
 **Item 4: Other topics**
+
+Question about configuration. We have conventions but also rules. Convention - anything with _template is a template to be processed; but we also make people list them. If we rely on convention - everything with that is processed, and you don't need to list it. But if we rely on convention, we really need to do a good job documenting it. Preference? Radu: could do both. Jarno: sort of like, if we have `lib/` subdirectory, do we pick everything up? Today we have to list everything that gets added. So general question, when we add new features like these, have to decide whether to implement with configuration (update plugin.xml) or convention - which is preferred?
+
+Right now almost everything is configuration. Don't even have a convention for naming Ant variables. [Discussed back in 1.6 timeframe, but didn't go forward]. Robert likes conventions - harder to mess up, easier to follow. But if we change to convention for (for example) _template files, probably need that to go in DITA-OT 3.0, as it's a pretty big shift - existing plugins that have unreferenced _template files would suddenly have them edited.
