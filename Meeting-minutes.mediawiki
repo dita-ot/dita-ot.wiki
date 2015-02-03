@@ -1,6 +1,12 @@
 = Meeting minutes for DITA-OT contributor meetings =
 
-Major contributors to the DITA-OT project meet at the start of each build iteration to plan upcoming development. Minutes from those meetings are stored here.
+Major contributors to the DITA-OT project meet at the start of each build iteration (usually at the start of each month) to plan upcoming development. Minutes from those meetings are stored here.
+
+== DITA-OT 2.1 Development ==
+
+* [[Meeting-minutes-2015-02-03]]
+* [[Meeting-minutes-2015-01-13]]
+* [[Meeting-minutes-2014-12-02]]
 
 == Meeting Minutes template ==
 Attendance: a, b, c
@@ -19,11 +25,9 @@ If not covered above...
 
 **Item 4: Other topics**
 
-== DITA-OT 2.1 Development ==
+== Archived minutes from prior releases ==
 
-* [[Meeting-minutes-2015-02-03]]
-* [[Meeting-minutes-2015-01-13]]
-* [[Meeting-minutes-2014-12-02]]
+For minutes from past calls and past releases (beginning with DITA-OT 1.5.3 in February 2011), see [[Meeting-minutes-archive]]
 
 == DITA-OT 2.0 Development ==
 
