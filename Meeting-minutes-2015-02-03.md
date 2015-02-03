@@ -6,7 +6,7 @@ Any concerns about 1.x, 2.0?
 
 **Item 2: DITA-OT 2.1 status and updates**
 
-Next major release...
+Robert unable to build fixpack 2.0.1, due to failures during doc build (jar and jar-plugins built fine). Jarno thinks Roger had similar errors.
 
 **Item 3: Doc updates and plans**
 
