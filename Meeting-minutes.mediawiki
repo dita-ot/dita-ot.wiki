@@ -4,6 +4,7 @@ Major contributors to the DITA-OT project meet at the start of each build iterat
 
 == DITA-OT 2.1 Development ==
 
+* [[Meeting-minutes-2015-04-02]]
 * [[Meeting-minutes-2015-03-05]]
 * [[Meeting-minutes-2015-02-03]]
 * [[Meeting-minutes-2015-01-13]]
