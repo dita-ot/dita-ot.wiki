@@ -6,7 +6,7 @@ Any concerns about 1.x, 2.0?
 
 **Item 2: DITA-OT 2.1 status and updates**
 
-Next major release...
+Next major release - milestone posted that enables Jarno's Markdown-as-input plugin. Markdown as output plugin also now available for testing.
 
 **Item 3: Update on Slack as team communication tool**
 
@@ -24,4 +24,4 @@ If not covered above...
 
 Robert may be dropping off for a bit soon. Baby due in mid-April but looking like she wants to make an early appearance. If I'm out by next meeting, hopefully somebody else can take minutes at the April call.
 
-RE: Calls. A few regular attendees have trouble with the Tuesday meeting time. Considering moving to Thursday at same time (the meeting time is not perfect but seems to be the best fit to allow calling in from Finland and Romania).
+RE: Monthly contributor calls. A few regular attendees have trouble with the Tuesday meeting time. Considering moving to Thursday at same time (the meeting time is not perfect but seems to be the best fit to allow calling in from Finland and Romania).
