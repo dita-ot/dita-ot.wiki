@@ -1,4 +1,4 @@
-Attendance: Eliot, Roger, George, Jarno, 
+Attendance: Eliot, Roger, George, Jarno, Eric
 
 **Item 1: Any updates about prior releases?**
 
