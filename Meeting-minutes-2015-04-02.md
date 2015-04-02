@@ -25,3 +25,5 @@ Lots of notes flying this week about extension points, Kris found old topics tha
 Moved SourceForge HTML plugin to new github repository this week, for publishing our help. Also removed the "build site" task from the normal build.xml, so it's only in that plugin.
 
 **Item 5: Other topics**
+
+Next meeting is same time and day of week: May 7. Speak to y'all then...
