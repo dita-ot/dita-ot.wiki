@@ -18,4 +18,4 @@ Munich bound, George (SyncRO Soft) is throwing us a conference again.
 
 **Item 5: Other items**
 
-Kris tried to build DITA 1.3 Specification yesterday with DITA-OT2.0 and got lots of failures - may be following up. Late-night message from her indicated a need for some doc fixes, but no further details available now.
+Will be shifting over to 2.0 for building the DITA 1.3 specification (have been using 1.8.5 for a while) - will see how the OASIS style plugins work with 2.0.
