@@ -14,7 +14,7 @@ If not covered above...
 
 **Item 4: DITA-OT Day 2015**
 
-Munich bound...
+Munich bound, George (SyncRO Soft) is throwing us a conference again. 
 
 **Item 5: Other items**
 
