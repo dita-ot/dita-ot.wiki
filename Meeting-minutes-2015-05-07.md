@@ -15,3 +15,7 @@ If not covered above...
 **Item 4: DITA-OT Day 2015**
 
 Munich bound...
+
+**Item 5: Other items**
+
+Kris tried to build DITA 1.3 Specification yesterday with DITA-OT2.0 and got lots of failures - may be following up. Late-night message from her indicated a need for some doc fixes, but no further details available now.
