@@ -22,4 +22,6 @@ Munich bound...
 
 **Item 5: OASIS DITA 1.3 status**
 
+Voted this week to move to public review; should begin next week.
+
 **Item 6: Other topics**
