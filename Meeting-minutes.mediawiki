@@ -23,7 +23,7 @@ Attendance: a, b, c
 
 Any concerns about 1.x, 2.x?
 
-**Item 2: DITA-OT 2.1 status and updates**
+**Item 2: DITA-OT 2.2 status and updates**
 
 Next major release...
 
