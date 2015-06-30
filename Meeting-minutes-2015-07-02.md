@@ -20,4 +20,6 @@ If not covered above...
 
 Munich bound...
 
-**Item 5: Other topics**
+**Item 5: OASIS DITA 1.3 status**
+
+**Item 6: Other topics**
