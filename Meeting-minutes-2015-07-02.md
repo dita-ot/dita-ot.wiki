@@ -48,3 +48,5 @@ http://www.oxygenxml.com/events/2015/dita-ot_day.html
 Voted this week to move to public review; should begin next week.
 
 **Item 6: Other topics**
+
+Next meeting - August 6, same time (10 AM US Eastern).
