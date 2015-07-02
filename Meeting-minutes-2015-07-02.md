@@ -21,15 +21,27 @@ Well, calling it 2.2 for now, could be 3.0 if it has enough big major new stuff 
 Travis testing is currently broken - not sure why. Work on Jarno's mac, on Robert's Windows machine, but Travis runs on Linux. Has never been a problem in past, and difficult to debug; if it works on OS-X, it should work on Linux. When Jarno adds something to develop branch, can take 5 or 15 min to get test results, depending on availability of machines at Travis. Hesitant to add other new function until we debug this, because could break something else without realizing.
 
 * URI based processing - has caused the Travis issue - done by converting file objects to URIs. Lets DITA-OT access HTTP as input argument, which is nice and shiny. Code hasn't been particularly optimized, could have network issues reading from source, so probably don't want to use this all the time, but it's a start.
+* Moving map-merge up ahead of keyref/conref processing. Code is ready but waiting to address URI issue before checking in. Switching order improves / simplifies processing, still passes integration tests. Working on this also brought out a few small bugs in current key implementation.
 * DITA 1.3 implementations - moving ahead, probably work on branch filter after figuring out URI issues.
+
+Integration testing - Eliot set up Windows server for D4P testing, could be used for DITA-OT testing as well. Can't take on setting all that up but can make machine available.
 
 **Item 3: Doc updates and plans**
 
-If not covered above...
+In addition to startcmd stuff - probably want to write up use of Properties file, for DITA 2.x. Also: maybe generate docs on available extension points? Depends on what is installed, but could be helpful for default plugins, and make sure we don't miss any. Jarno has code that could generate that, issue is, have to decide what to generate. One list with all extensions, let HTML toggle by plugin? One reference topic for each plugin? Same thing that applies to arguments that a plugin accepts. Maybe generate both, can pick which you want... If urgent, Jarno can hand over code to finish off.
 
 **Item 4: DITA-OT Day 2015**
 
-Starting to think about session topics.
+Starting to think about session topics. Discussion going in #dita-ot-day-2015 channel on Slack. 
+
+George has been looking over docs from last year. Try vendor panel again? Gave up on it last time - probably will plan not to have it, can rethink later if needed. George working up schedule, then can look for sessions to fill. Will be looking for people to submit session ideas. Last year we thought up most major sessions, had others submit ideas to fill out agenda. Not sure if we will do the same or start off asking for submissions. Would like to take the next week to think up sessions and see what we have.
+
+Already have vendors willing to support the conference, so that's great.
+
+Could already start promoting, but George would like to have call for proposals open when we do that. So look for that end of next week - after we spend week coming up with starter ideas for sessions.
+
+Event info here:
+http://www.oxygenxml.com/events/2015/dita-ot_day.html
 
 **Item 5: OASIS DITA 1.3 status**
 
