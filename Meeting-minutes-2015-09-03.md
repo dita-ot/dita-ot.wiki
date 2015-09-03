@@ -20,7 +20,18 @@ Need to update implementation-dependent-features for 1.3. Things in the spec tha
 
 **Item 4: DITA-OT Day 2015**
 
-Munich bound...
+More confirmed sponsors (Gnostyx). Joe Gollner also submitted lightning talk idea
+
+Have about 25 people registered. 
+
+Need updates on draft agenda - George needs response from the rest of us. Figure out session quantity, lengths. Need to get session proposals from us as well. 
+
+Some concrete ideas:
+* Why you don't need startcmd
+* How to invoke / embed the toolkit
+* What's wrong with the toolkit / why that shouldn't worry you (point/counterpoint)
+
+Ideas should go in the shared google doc so they don't get lost
 
 **Item 5: Other topics**
 
