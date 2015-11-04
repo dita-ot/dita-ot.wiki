@@ -1,4 +1,4 @@
-Attendance: George, Robert, Roger, Shane, Jarno, Radu, Eliot
+Attendance: George, Robert, Roger, Shane, Radu, Eliot
 
 **Item 1: Any updates about prior releases?**
 
