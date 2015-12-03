@@ -1,5 +1,3 @@
-== Meeting Minutes template ==
-
 Attendance: Kris, Eric, Robert, Roger, Eliot, George
 
 **Item 1: Any updates about prior releases?**
