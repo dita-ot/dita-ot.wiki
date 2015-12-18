@@ -1,6 +1,8 @@
 Step by step instructions for releasing OT distribution package.
 
-== Version number increment ==
+**_OBSOLETE_**
+
+## Version number increment
 
 DITA-OT has the version number in three different locations:
 
@@ -10,9 +12,9 @@ DITA-OT has the version number in three different locations:
 
 These should be update for each release, except for maintenance releases where the documentation should still reference the main release number.
 
-== Build milestone distribution packages ==
+## Build milestone distribution packages
 
-'''DO NOT USE THESE YET, NOT FINISHED'''
+*DO NOT USE THESE YET, NOT FINISHED*
 
 In examples, release is 1.5.3, commit d3877c148436a5d651b81917fd117c61f6c7c06d.
 
@@ -26,7 +28,7 @@ In examples, release is 1.5.3, commit d3877c148436a5d651b81917fd117c61f6c7c06d.
 <li>Push tags to GitHub <pre>git push --tags origin</pre></li>
 </ol>
 
-== Moving from one version to next ==
+## Moving from one version to next
 
 Moving from release 1.5.4 to release 1.6 developement branch
 
@@ -38,25 +40,25 @@ Moving from release 1.5.4 to release 1.6 developement branch
 <li>Push to new branch to GitHub <pre>git push origin master:refs/heads/B_MT1-6</pre></li>
 </ol>
 
-== Upload distribution packages ==
+## Upload distribution packages
 
-# Build the latest documentation: <code>ant dist</code>
-# Connect with sftp to <code>stfp://frs.sourceforge.net</code>, directory <code>/home/pfs/project/d/di/dita-ot</code>
-# Upload distribution packages
+1. Build the latest documentation: `ant dist`
+2. Connect with sftp to `stfp://frs.sourceforge.net`, directory `/home/pfs/project/d/di/dita-ot`
+3. Upload distribution packages
 
-== Update SourceForge.net website ==
+## Update SourceForge.net website
 
-# Add a news item to [https://sourceforge.net/news/?group_id=132728 Project News for DITA Open Toolkit] for the new release.
-# Rebuild documentation for SourceForge website and upload
-## Build the latest documentation: <code>ant -f buildSourceForge.xml</code>
-## Connect with sftp to <code>stfp://frs.sourceforge.net</code>, directory <code>/home/project-web/d/di/dita-ot/htdocs</code>
-## Copy existing documentation to release-specific directory
-## Upload new documentation
+1.  Add a news item to [Project News for DITA Open Toolkit](https://sourceforge.net/news/?group_id=132728) for the new release.
+2.  Rebuild documentation for SourceForge website and upload
+    2.1. Build the latest documentation: `ant -f buildSourceForge.xml`
+    2.2. Connect with sftp to `stfp://frs.sourceforge.net`, directory `/home/project-web/d/di/dita-ot/htdocs`
+    2.3. Copy existing documentation to release-specific directory
+    2.4. Upload new documentation
 
-== Announce ==
+## Announce
 
-# Email to dita-users and dita-ot-developer
-# Update dita.xml.org wiki:
-## Update official release page - for example, http://dita.xml.org/node/3101
-## Update main page with latest release information: http://dita.xml.org/wiki/the-dita-open-toolkit
-## Create a landing page for the next release
+1.  Email to dita-users and dita-ot-developer
+2.  Update dita.xml.org wiki:
+    2.1. Update official release page - for example, http://dita.xml.org/node/3101
+    2.2. Update main page with latest release information: http://dita.xml.org/wiki/the-dita-open-toolkit
+    2.3. Create a landing page for the next release
