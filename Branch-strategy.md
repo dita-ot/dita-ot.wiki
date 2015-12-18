@@ -1,3 +1,5 @@
+_**OBSOLETE**_
+
 Current Git branch strategy is the same as what was used with CVS. For a 3 milestone release cycle:
 
      M3 R     M1 M2 M3 R     M1
