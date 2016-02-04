@@ -17,3 +17,5 @@ If not covered above...
 Munich bound...?
 
 **Item 5: Other topics**
+
+Robert planning to present on DITA-OT at CMS/DITA North America (focus: differences between 1.x and 2.x)
