@@ -1,13 +1,13 @@
-= Meeting minutes for DITA-OT contributor meetings =
+# Meeting minutes for DITA-OT contributor meetings
 
 Major contributors to the DITA-OT project meet at the start of each build iteration (usually at the start of each month) to plan upcoming development. Minutes from those meetings are stored here.
 
-== DITA-OT 2.3 Development ==
+## DITA-OT 2.3 Development
 
 * [[Meeting-minutes-2016-02-04]]
 * [[Meeting-minutes-2015-12-03]]
 
-== DITA-OT 2.2 Development ==
+## DITA-OT 2.2 Development
 
 * [[Meeting-minutes-2015-11-04]]
 * [[Meeting-minutes-2015-10-08]]
@@ -15,7 +15,8 @@ Major contributors to the DITA-OT project meet at the start of each build iterat
 * [[Meeting-minutes-2015-08-06]]
 * [[Meeting-minutes-2015-07-02]]
 
-== Meeting Minutes template ==
+## Meeting Minutes template
+
 Attendance: a, b, c
 
 **Item 1: Any updates about prior releases?**
@@ -36,10 +37,12 @@ November 13 in Munich
 
 **Item 5: Other topics**
 
+...?
+
 **Item 6: Backlog discussion**
 
 Time to go through pull requests, issues tracker, determine how to handle open issues.
 
-== Archived minutes from prior releases ==
+## Archived minutes from prior releases
 
 For minutes from past calls and past releases (beginning with DITA-OT 1.5.3 in February 2011), see [[Meeting-minutes-archive]]
