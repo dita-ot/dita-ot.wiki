@@ -43,6 +43,6 @@ November 13 in Munich
 
 Time to go through pull requests, issues tracker, determine how to handle open issues.
 
-## Archived minutes from prior releases
+## Archived meeting minutes
 
 For minutes from past calls and past releases (beginning with DITA-OT 1.5.3 in February 2011), see [[Meeting-minutes-archive]]
