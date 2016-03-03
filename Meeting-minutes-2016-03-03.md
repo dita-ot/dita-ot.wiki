@@ -28,8 +28,10 @@ Discussion of technical versus managerial or other. Has been nice to have same g
 
 Should our front page be more visual? Have something more marketing oriented, that could draw people in? We don't have a UI so can't do something with screen shots like a lot of product landing pages. Some products say "Here is how you use the product" but our usage is often more design-your-own.
 
-Robert will be presenting at DITA North America on DITA-OT 2.x, what's in it and why to move up from 1.x.
+Robert will be presenting at DITA North America on DITA-OT 2.x, what's in it and why to move up from 1.x. Jarno suggests noting - philosophy for 1.x was more of development-in-a-bubble, not too fast, not a lot of people had visibility, became more open over time. With 2.x, lot more interest, docs have exploded, everything should be clear / open.
+
+Returning to idea of marketing - DITA-OT doesn't have a marketing department. But we really should be talking more with CMS vendors. We've tried to get them to come to us in the past but haven't had a lot of luck. Jarno has considered writing to them saying "Please come by and say hi" -- after all they're some of our biggest customers. Will plan to discuss in more depth at future meetings.
 
 **Item 6: Backlog discussion**
 
-Time to go through pull requests, issues tracker, determine how to handle open issues.
+Assignment for next meeting: come with a couple of issues or pull requests you'd like to discuss at meeting.
