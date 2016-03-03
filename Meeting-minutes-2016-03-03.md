@@ -6,7 +6,7 @@ Jarno would like to get 2.2.3 out ASAP, has a fix for key scope cascading + bran
 
 **Item 2: DITA-OT 2.3 status and updates**
 
-Robert has not added much since last meeting. Jarno's focus has been on LW DITA and PDF Generator, main work on 2.3 has been refactoring of preprocess. Eero has nice pull request to refactor HTML Table processing. Not sure if ready yet, because want to add simple tables, but then it has additional specializations with headings and potential for generated empty cells.
+Robert has not added much since last meeting. Jarno's focus has been on LW DITA and PDF Generator, main work on 2.3 has been refactoring of preprocess. Eero has nice pull request to refactor HTML Table processing. Not quite ready yet, because want to add simple tables, but then it has additional specializations with headings and potential for generated empty cells. Eero hoping to finish up this weekend.
 
 Starting to think about release dates; think end of May would be good if we can get all in-progress features completed.
 
