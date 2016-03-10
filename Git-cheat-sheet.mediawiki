@@ -58,13 +58,13 @@ You can combine (squash) local commits to a single commit ''before'' pushing to 
 
 See [http://gitready.com/advanced/2009/02/10/squashing-commits-with-rebase.html gitready.com article] for a good example of the whole process.
 
-It is recommended to combine all commits of a local branch before creating a pull request. This avoids, that your local history becomes part of the history of the main project. The following example implies that your feature branch is called `myfeature` and is branched of `develop`. The commands break all commits on the branch `myfeature` and add all files to the stage.
+It is recommended to combine all commits of a local branch before creating a pull request. This avoids, that your local history becomes part of the history of the main project. The following example implies that your feature branch is called '''myfeature''' and is branched of '''develop'''. The commands break all commits on the branch '''myfeature''' and add all files to the stage.
 
  git checkout myfeature
  git reset $(git merge-base develop myfeature)
  git add -A
 
-Make sure that `-A` did not add unwanted files (e.g. temporary files) to the commit.
+Make sure that '''-A''' did not add unwanted files (e.g. temporary files) to the commit.
 
 
 == Fixing mistakes ==
