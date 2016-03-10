@@ -52,7 +52,7 @@ To keep the log cleaner, combine multiple local commits to a single commit eithe
 
 == Combining local commits ==
 
-You can combine local commits to a single commit ''before'' pushing to remote repository. To combine last 3 commits:
+You can combine (squash) local commits to a single commit ''before'' pushing to remote repository. To combine last 3 commits:
 
  $ git rebase -i HEAD~3
 
