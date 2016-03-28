@@ -11,8 +11,6 @@ This wiki is intended for use by developers working with the DITA Open Toolkit. 
 
 ## Other toolkit resources
 
-* The [Ant Quick Start Guide](http://dita-ot.sourceforge.net/) contains user documentation, including a detailed list of parameters to the Ant and Java interfaces in the toolkit.
-* The [Open Toolkit page at dita.xml.org](http://dita.xml.org/wiki/the-dita-open-toolkit) contains general information about the toolkit, such as release notes for previous and in-progress releases, basic information on packages and install, and some developer information that may be moved here in the future.
-* Downloads available at https://sourceforge.net/projects/dita-ot/
+* See http://dita-ot.org for project documentation and download links
 * [[Eclipse Git cheat sheet]]
 * [[Git command line cheat sheet|Git cheat sheet]]
