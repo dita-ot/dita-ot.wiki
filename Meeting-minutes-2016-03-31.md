@@ -2,7 +2,7 @@ Attendance: George, Robert, Shane, Stefan, Kerry, Jarno, Roger,
 
 **Item 1: Any updates about prior releases?**
 
-2.2.3 has been posted. 2.2.4 hotfix branch created; expect 2.2.4 out within a couple weeks. 
+2.2.3 has been posted. 2.2.4 hotfix branch created; expect 2.2.4 out in about two weeks.
 
 Developing an official patch policy: Discussion about time boxing for hotfix releases
 
@@ -38,10 +38,10 @@ Discussion about subdomains or shortcut links, such as http://issues.dita-ot.org
 
 **Item 6: Backlog discussion**
 
-Jarno has one - discussion about 2244 and how it was handled. How to set user expectations, etc. Lots of things in this issue to discuss / learn from.
+Jarno has one - discussion about 2244 and how it was handled. How to set user expectations, etc. Lots of things in this issue to discuss / learn from. The good news: have a good fix for it, it's already in 2.3 `develop` branch, planning to port it back to 2.2.4 hotfix.
 
 If anybody else can review the release management pull request apart from Jarno, please do - Jarno has not had time to read it all and would like to ship it in 2.3 - https://github.com/dita-ot/dita-ot/pull/2248
 
 Stefan is thinking about an HTML5 bootstrap based webhelp plugin. Thinking about how to do it because a new plugin might copy a lot of code, which doesn't make a lot of sense. Also doesn't make sense to fork it because want something similar. Need bootstrap formatting of several elements. Question: would it be possible to extract bootstrap processing from the HTML5 plugin and externalize them so that they are reusable in other plugins? 
 
-Jarno: stuff we have for the website is closely tied to our website. WRT HTML + Bootstrap, Jarno has an HTML5 WebHelp plugin that he's been working on, not released yet, some of the JS it uses is already in use at website (dynamic TOC, topic finder). 
+Jarno: stuff we have for the website is closely tied to our website. WRT HTML + Bootstrap, Jarno has an HTML5 WebHelp plugin that he's been working on, not released yet, some of the JS it uses is already in use at website (dynamic TOC, topic finder).
