@@ -34,11 +34,17 @@ Jarno: think our idea is to focus on HTML5 / EPUB. Don't want to repeat discussi
 
 Who on the call will be at DITA North America next week?
 
-Discussion about subdomains or shortcut links, such as http://issues.dita-ot.org as a redirect to the issues tracker. Good idea, bad idea, helpful, unhelpful? No expectation of masking, just a simple URL that could be easily remembered / shared and would redirect to github. Robert and Roger discussed "issues" (redirect to the issues tracker), "code" (redirect to code repository), "wiki" (redirect to this wiki). Discussion started with "devbuild" or similar as a redirect to the Amazon cloud page that currently has the development build.
+Discussion about subdomains or shortcut links, such as http://issues.dita-ot.org as a redirect to the issues tracker. Good idea, bad idea, helpful, unhelpful? No expectation of masking, just a simple URL that could be easily remembered / shared and would redirect to github. Robert and Roger discussed "issues" (redirect to the issues tracker), "code" (redirect to code repository), "wiki" (redirect to this wiki). Discussion started with "devbuild" or similar as a redirect to the Amazon cloud page that currently has the development build. Jarno mentions - the one people would probably look for and appreciate is "support", but with current team and resources we don't have a dedicated support channel - it would probably have to direct to the [dita-ot-users group](https://groups.google.com/forum/#!forum/dita-ot-users).
+
+Nobody seems opposed, and some will find this helpful, so will go with the current domains. Already posted:
+* http://wiki.dita-ot.org as a forward to this project wiki (handy way to find meeting minutes if needed)
+* http://issues.dita-ot.org forwards to issue tracker
+* http://code.dita-ot.org forwards to the github code repository
+* Robert also set up a shortcut after the first DITA-OT day to Jarno's PDF Generator, after people asked about it and Robert couldn't remember the exact URL. It's at http://pdfgenerator.dita-ot.org but should be clear this isn't an official part of the project, Roger isn't documenting, etc. Also, Jarno has a new URL for his project that is already easier to remember, http://dita-generator.elovirta.com/
 
 **Item 6: Backlog discussion**
 
-Jarno has one - discussion about 2244 and how it was handled. How to set user expectations, etc. Lots of things in this issue to discuss / learn from. The good news: have a good fix for it, it's already in 2.3 `develop` branch, planning to port it back to 2.2.4 hotfix.
+Jarno has one - discussion about 2244 and how it was handled. How to set user expectations, etc. Lots of things in this issue to discuss / learn from. Main thing is noting that we are not great at / we could use help with quickly responding to issues. Nobody, including those of us on the call, enjoys having issues sit open without attention. The good news: have a good fix for 2244, it's already in 2.3 `develop` branch, planning to port it back to 2.2.4 hotfix.
 
 If anybody else can review the release management pull request apart from Jarno, please do - Jarno has not had time to read it all and would like to ship it in 2.3 - https://github.com/dita-ot/dita-ot/pull/2248
 
