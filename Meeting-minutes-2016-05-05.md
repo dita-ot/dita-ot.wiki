@@ -24,6 +24,17 @@ November 13 in Munich
 
 Robert has been taking a deep dive into the backlog, trying to close out obsolete / invalid defects and fix the low hanging fruit. The backlog is still large, with right around 100 open feature requests. Many are just open because the core development team finds them interesting but does not have time or interest to do them. The large backlog is a problem: our small team cannot regularly update that many items, submitters may feel like the feature is coming when it is not, or they may simply feel ignored. It's also easy for things we do want to work on to get lost among the noise.
 
-Jarno and Robert considered coming up with a tag that conveys "This might be a nice feature, but we do not expect to have time for it". Instead, thinking we will use the tag "inactive", and close the issue with a comment like: "Closing this as inactive - nobody on the development team is currently expecting to implement. It can be reopened if an interested party wishes to work on it." Robert wants to go through many of those at these meetings before closing, just to verify that other developers on the team agree with the status. A list of candidates will be posted below before the next meeting.
+Jarno and Robert considered coming up with a tag that conveys "This might be a nice feature, but we do not expect to have time for it". Instead, thinking we will use the tag "inactive", and close the issue with a comment like: "Closing this as inactive - nobody on the development team is currently expecting to implement. It can be reopened if an interested party wishes to work on it." Robert wants to go through many of those at these meetings before closing, just to verify that other developers on the team agree with the status. A list of candidates will be posted below before the next meeting:
 
-
+* Figure/table numbering mismatch in topicpull vs dita2html #1131 https://github.com/dita-ot/dita-ot/issues/1131
+ * Robert's summary: request to create a common set of numbering code for use by both `topicpull` and `dita2html`, to avoid any future inconsistency
+* PDF2: Add region-start and region-end in layout-masters.xsl. #1184 https://github.com/dita-ot/dita-ot/issues/1184
+ * Robert's summary: suggestion that this would be useful
+* Index generation should be independent of transtype. #1187 https://github.com/dita-ot/dita-ot/issues/1187
+ * Robert's summary: merge two existing index processes (HTML based and PDF based). Good idea but HTML based currently has little to no activity, don't see much work happening with it so probably little benefit.
+* Incorrect link resolution with duplicate topics in PDF #1337 https://github.com/dita-ot/dita-ot/issues/1337
+ * Robert's summary: suggest a new algorithm + new parameter to determine how to resolve links to `file.dita` when `file.dita` appears multiple times in one PDF.
+* "Official" DITA-OT Plugin for Maven #1259 https://github.com/dita-ot/dita-ot/issues/1259
+ * Robert's summary: extreme activity on this in late 2013, but lost steam and both sides (the target Maven repository, our build process at github) have moved on significantly.
+* Add parameters for custom CSS for frameset file #1264 https://github.com/dita-ot/dita-ot/issues/1264
+ * Robert's summary: old request that is probably not as useful now; desired result likely achievable in custom plugins.
