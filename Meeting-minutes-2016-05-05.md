@@ -38,3 +38,6 @@ Jarno and Robert considered coming up with a tag that conveys "This might be a n
  * Robert's summary: extreme activity on this in late 2013, but lost steam and both sides (the target Maven repository, our build process at github) have moved on significantly.
 * Add parameters for custom CSS for frameset file #1264 https://github.com/dita-ot/dita-ot/issues/1264
  * Robert's summary: old request that is probably not as useful now; desired result likely achievable in custom plugins.
+* dita2odt: colwidth values are not taked in account in tables #1410 https://github.com/dita-ot/dita-ot/issues/1410
+ * Nobody is working on the current version of ODT. Jarno has made a start at a complete refactoring but it's incomplete. Don't expect anybody to take this up.
+ 
