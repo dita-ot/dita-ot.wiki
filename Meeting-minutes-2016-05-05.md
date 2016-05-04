@@ -40,4 +40,8 @@ Jarno and Robert considered coming up with a tag that conveys "This might be a n
  * Robert's summary: old request that is probably not as useful now; desired result likely achievable in custom plugins.
 * dita2odt: colwidth values are not taked in account in tables #1410 https://github.com/dita-ot/dita-ot/issues/1410
  * Nobody is working on the current version of ODT. Jarno has made a start at a complete refactoring but it's incomplete. Don't expect anybody to take this up.
+
+Other backlog discussion items, time permitting:
+ * 1.3: Report uses of @print attributes #1776 https://github.com/dita-ot/dita-ot/issues/1776
+ * Two related indexing issues, [Index page should contain link to page also for parent indexterm #2126](https://github.com/dita-ot/dita-ot/issues/2126) and [Formatting of child indexterms #1903](https://github.com/dita-ot/dita-ot/issues/1903)
  
