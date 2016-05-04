@@ -44,4 +44,5 @@ Jarno and Robert considered coming up with a tag that conveys "This might be a n
 Other backlog discussion items, time permitting:
  * 1.3: Report uses of @print attributes #1776 https://github.com/dita-ot/dita-ot/issues/1776
  * Two related indexing issues, [Index page should contain link to page also for parent indexterm #2126](https://github.com/dita-ot/dita-ot/issues/2126) and [Formatting of child indexterms #1903](https://github.com/dita-ot/dita-ot/issues/1903)
+ * Use DITA to manage string content and vars? #2310 https://github.com/dita-ot/dita-ot/issues/2310
  
