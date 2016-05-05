@@ -35,6 +35,14 @@ Roger: some other projects use a system that automatically closes issues after a
 
 Eliot: probably an appropriate way to deal with some of the backlog.
 
+Will keep this item up for discussion at next call, seems general agreement on this idea but no discussion of what the time period would be.
+
+Robert has been going through backlog but has been most based on random opening, as well as deeper dive based on tags ("bug", "feature", "enhancement"). Expecting to do at least a quick read of every open issue before 2.3 comes out end of May.
+
+Roger: for incoming issues, may want to consider a template. Can even include a checkoff list, for sample files, log, etc. Robert really likes this idea.
+
+General discussion of how to handle new issues that are more questions / discussion items than actual requests for changes. There will always be issues coming in that might be better for other venues. Robert's general (unstated) policy to this point - first one or two from any user, tend to answer and close, if more come in from same user, try to point to better forums like [dita-ot-developer](https://groups.google.com/forum/#!forum/dita-ot-dev) list.
+
 A list of candidates for closing as inactive:
 * Figure/table numbering mismatch in topicpull vs dita2html #1131 https://github.com/dita-ot/dita-ot/issues/1131
  * Robert's summary: request to create a common set of numbering code for use by both `topicpull` and `dita2html`, to avoid any future inconsistency
@@ -51,7 +59,7 @@ A list of candidates for closing as inactive:
 * dita2odt: colwidth values are not taked in account in tables #1410 https://github.com/dita-ot/dita-ot/issues/1410
  * Nobody is working on the current version of ODT. Jarno has made a start at a complete refactoring but it's incomplete. Don't expect anybody to take this up.
 
-After discussion of each item above, they will be marked closed / inactive.
+Discussed each item above, agreed to mark as closed / inactive.
 
 Did not have time to discuss the following backlog items, will be on agenda for next call:
  * 1.3: Report uses of @print attributes #1776 https://github.com/dita-ot/dita-ot/issues/1776
