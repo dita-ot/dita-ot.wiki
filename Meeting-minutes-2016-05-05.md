@@ -8,6 +8,8 @@ Expect 2.2.5 in the next few days; Robert has been adding fixes, Shane and Eliot
 
 Next major release. Robert will be working on more PDF language support. At least get in strings and character set files for all remaining languages to bring up to parity with XHTML. Indexing may be problematic for Korean, Traditional Chinese, but still hoping to get that in.
 
+Robert also commits: go through every open issue before 2.3 comes out. Process over last 2 weeks has been mostly scanning for issues (based on title or tag) that should be easy to handle. Need to actually open / consider every open issue. Will likely result in more backlog items for discussion at these calls.
+
 **Item 3: Doc updates and plans, update on documentation call**
 
 If not covered above...
