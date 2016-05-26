@@ -14,14 +14,6 @@ Major contributors to the DITA-OT project meet at the start of each build iterat
 * [[Meeting-minutes-2016-02-04]]
 * [[Meeting-minutes-2015-12-03]]
 
-## DITA-OT 2.2 Development
-
-* [[Meeting-minutes-2015-11-04]]
-* [[Meeting-minutes-2015-10-08]]
-* [[Meeting-minutes-2015-09-03]]
-* [[Meeting-minutes-2015-08-06]]
-* [[Meeting-minutes-2015-07-02]]
-
 ## Meeting Minutes template
 
 Attendance: a, b, c
