@@ -19,6 +19,7 @@ Next major release! Already some ideas:
 * Jarno hoping to upgrade to Java 8, which is overdue, Java 7 already out of date
 * Some discussion about moving to new Saxon, but have Java extensions in a few spots (ODT, RTF) that rely on the old Saxon, and have found performance issues with latest version
 * Kris brings up troubleshooting topic - has heard from many in the tech writing community that it's desperately needed. For good output it really needs generated strings / headings, but we currently have those only for English. Long discussions of how to handle strings that are not translated initially. Is there much value in DITA-OT shipping pre-translated strings, if anybody who is translating will be getting the default strings translated anyway?
+* Removing plugins that are basically unsupported: docbook, WordRTF, Eclipse Content transform type, "Eclipse Map Specialization" are all candidates.
 
 **Item 3: Doc updates and plans, update on documentation call**
 
