@@ -2,15 +2,20 @@ Attendance:
 
 **Item 1: Any updates about prior releases?**
 
-2.3 completed last week. Celebrations were seen around the world.
+2.3 completed last week, released Sunday, announced Sunday / Monday / Tuesday in various venues. Celebrations were heard around the world.
 
 **Item 2: DITA-OT 3.0 status and updates**
 
-Next major release!
+Next major release! Already some ideas:
+
+* Splitting HTML from XHTML
+* PDF improvements?
+* Refactoring of preprocess modules
+* ...
 
 **Item 3: Doc updates and plans, update on documentation call**
 
-If not covered above...
+New style on dita-ot.org. Robert really likes it.
 
 **Item 4: DITA-OT Day 2016**
 
