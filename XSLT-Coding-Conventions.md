@@ -9,14 +9,15 @@ The core developers on the DITA Open Toolkit generally try to keep several codin
 * If you are patching code in a manner that replaces existing named templates, do not remove the named template, which may break existing customizations. Instead, the named template should be re-written to call its replacement.
 * When mode templates are added to the preprocessing modules, they should contain namespaces. Most of the modules already define these namespaces, so the same pattern should be followed (such as "mappull:" and "topicpull:"). The existing modes and their purpose should be described in a comment at the top of the file.
 * New error messages should always be created with a mode template that uses the ditamsg: namespace; the mode should describe the message. For example: `<xsl:apply-templates select="." mode="ditamsg:required-cleanup-in-content"/>`
+* Use 2 spaces instead of a tab character for indentation.
      
     The message itself should be defined at the end of the module:
 
         <xsl:template match="*" mode="ditamsg:required-cleanup-in-content">
-        <xsl:call-template name="output-message">
-        <xsl:with-param name="msgnum">039</xsl:with-param>
-        <xsl:with-param name="msgsev">W</xsl:with-param>
-        </xsl:call-template>
+          <xsl:call-template name="output-message">
+            <xsl:with-param name="msgnum">039</xsl:with-param>
+            <xsl:with-param name="msgsev">W</xsl:with-param>
+          </xsl:call-template>
         </xsl:template>
 
     Keeping messages out of line has many advantages:
