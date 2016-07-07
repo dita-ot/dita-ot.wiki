@@ -44,7 +44,13 @@ November 13 in Munich. Need to start submitting topics, working on agenda:
 
 **Item 5: Other topics**
 
-...?
+Question from Leif about long term support - is there, or will there be, a version that you can depend on for long term support? Robert: unfortunate short answer is no, given the size of our dev team and lack of any paid support team. Support is on a volunteer basis, and focus is always on the most recent stable release:
+* Active feature development is on the next major release
+* Active maintenance is for the latest major release
+* Latest-minus-one could be patched, but only for major issues, and chances are this would only be shortly after the latest major release
+* Latest-minus-two is unlikely to be patched, but (it's open source after all) anybody that has a fix could recompiled by anyone
+
+This plan is laid out in Robert's DITA-OT presentation at DITA North America, available here, for some reason without the avatar that makes the author clear: http://www.slideshare.net/RobertAnderson151
 
 **Item 6: Backlog discussion**
 
