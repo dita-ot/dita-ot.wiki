@@ -32,6 +32,8 @@ Jarno: my experience, normal users don't really _read_ the logs. If they see som
 
 Bill Gamboa (Astoria): we do produce the logs when content is generated. I've learned how to read them, but only do so when something fails. As a user, log is only important when something fails. For understanding more about DITA-OT, I would just go to the site and look around.
 
+Discussion comes back around - if the premise here is that we want to help educate the using community on DITA vs DITA-OT vs wrapping application, log probably is not a useful place to do so. Those reading the logs are already deep enough to know what "DITA-OT" is, it's unlikely to meet the original goal for more than a handful of people at any point. Should focus on other ideas / venues / outreach.
+
 **Item 4: DITA-OT Day 2016**
 
 November 13 in Munich. Need to start submitting topics, working on agenda:
