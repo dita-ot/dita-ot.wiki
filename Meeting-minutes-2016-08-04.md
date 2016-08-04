@@ -13,7 +13,7 @@ Discussion of PDF: not seeing many backwards compatibility issues there with 3.0
 Other items discussed:
  * Release of 3.0 - target DITA-OT day, but if something not quite done, can just demo / preview it and release a bit later
  * map first processing - long term goal, probably won't get there fully for 3.0, but will set up the basics and may have it ready for 3.1 (probably as an opt-in feature)
- * separate plugins into own repos (actual goal: could develop or release PDF independently of DITA-OT)
+ * separate plugins into own repos (actual goal: could develop or release PDF independently of DITA-OT; but expect that DITA-OT release would grab latest of each shipped plugin and continue to bundle them) - probably longer term thought, some are not too excited about this
  * Rumors of a new Xerces release - Jarno saw a tweet but George hasn't heard about it
 
 **Item 3: Doc updates and plans, update on documentation call**
