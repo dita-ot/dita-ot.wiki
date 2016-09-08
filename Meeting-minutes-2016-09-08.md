@@ -13,10 +13,14 @@ Lots of thought around prior plans for 3.0 release in November:
 * Don't actually have major compatibility issues planned at this point (possibly because major new function would not be ready for November)
 * Considering all of the above - seems best to hold off on a jump to "3.0", proceed with 2.4
 
-Discussion? Generally seems to go over well.
+Discussion: idea goes over well.
 
 Radu: catalog issues found in last week with OASIS 1.3 (issue <https://github.com/dita-ot/dita-ot/issues/2458
 >), and one about flagging in PDF (<https://github.com/dita-ot/dita-ot/issues/2459>) - had users wanting to flag entire topics with `@rev`, doesn't work.
+
+Radu: will chunking refactor that Jarno is working on be included in 2.4? Without Jarno on call, not sure. If he was on call, we would probably be hearing crying right now. Radu notes that probably half of the higher-priority bugs for them are related to chunking.
+
+Flagging: Bill notes that flagging doesn't seem to be working in the WebWorks based merged file. Hard to say for sure why - Robert suggests maybe the preprocess flagging step is not run, or maybe the merge process they use is stripping that flag info back out. Hard to say for sure without knowing how the merged file is constructed. The merged file created with PDF does contain the flagging info.
 
 **Item 3: Doc updates and plans, update on documentation call**
 
