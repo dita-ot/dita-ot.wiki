@@ -1,4 +1,4 @@
-Attendance: 
+Attendance: Robert Anderson, Radu Coravu, Kris Eberlein, Lief Erickson, Roger Sheen, Bill Burns
 
 **Item 1: Any updates about prior releases?**
 
@@ -13,20 +13,26 @@ Lots of thought around prior plans for 3.0 release in November:
 * Don't actually have major compatibility issues planned at this point (possibly because major new function would not be ready for November)
 * Considering all of the above - seems best to hold off on a jump to "3.0", proceed with 2.4
 
-Discussion?
+Discussion? Generally seems to go over well.
 
+Radu: catalog issues found in last week with OASIS 1.3 (issue <https://github.com/dita-ot/dita-ot/issues/2458
+>), and one about flagging in PDF (<https://github.com/dita-ot/dita-ot/issues/2459>) - had users wanting to flag entire topics with `@rev`, doesn't work.
 
 **Item 3: Doc updates and plans, update on documentation call**
 
-If not covered above...
+Jarno and Roger talked over quite a few things recently, some work now on generated info for extension points.
+
+Roger asking about the "contribute to docs" button in footers - not working on one specific platform/browser combo, not sure if there is really an issue or if something on that person's system is interfering. 
 
 **Item 4: DITA-OT Day 2016**
 
-November 13 in Munich
+November 13 in Munich - Robert will contact George directly to see what sort of follow up is needed for contacting presenters.
 
 **Item 5: Other topics**
 
 Pull request for DCO in <https://github.com/dita-ot/dita-ot/pull/2471>
+
+Positive response: good to simplify, good to bring up to date, good to bring us in line with other projects. Will also require changes to docs on main site - Robert will work with Roger to address it here <https://github.com/dita-ot/dita-ot.github.io/issues/20>
 
 **Item 6: Backlog discussion**
 
