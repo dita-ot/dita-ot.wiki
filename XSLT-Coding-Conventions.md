@@ -12,11 +12,13 @@ The core developers on the DITA Open Toolkit generally try to keep several codin
      
     The message itself should be defined at the end of the module:
 
-        <xsl:template match="*" mode="ditamsg:required-cleanup-in-content">
-          <xsl:call-template name="output-message">
-            <xsl:with-param name="id" select="'DOTX039W'"/>
-          </xsl:call-template>
-        </xsl:template>
+    ```xml
+    <xsl:template match="*" mode="ditamsg:required-cleanup-in-content">
+      <xsl:call-template name="output-message">
+        <xsl:with-param name="id" select="'DOTX039W'"/>
+      </xsl:call-template>
+    </xsl:template>
+    ```
 
     Keeping messages out of line has many advantages:
 
@@ -30,7 +32,7 @@ The core developers on the DITA Open Toolkit generally try to keep several codin
 *   Use 2 spaces instead of a tab character for indentation.
 
     Bad:
-    ```
+    ```xml
     <xsl:template
       match="*[contains(@class, ' topic/xref ')]"
     >
@@ -43,7 +45,7 @@ The core developers on the DITA Open Toolkit generally try to keep several codin
     ```
 
     Good:
-    ```
+    ```xml
     <xsl:template match="*[contains(@class, ' topic/xref ')]">
       <a href="{@href}">
         <xsl:apply-templates/>
