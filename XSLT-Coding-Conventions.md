@@ -27,7 +27,31 @@ The core developers on the DITA Open Toolkit generally try to keep several codin
     * In the future we may group message into a single imported file, so messages may be reused between modules
 * Do not use Java extensions or EXSLT functions.
 * Use common idioms from XSLT 1.0 instead of new XSLT 2.0 approaches. For example, use `(foo | bar)` instead of `(foo, bar)` for union.
-* Use 2 spaces instead of a tab character for indentation.
+*   Use 2 spaces instead of a tab character for indentation.
+
+    Bad:
+    ```
+    <xsl:template
+      match="*[contains(@class, ' topic/xref ')]"
+    >
+        <a
+          href="{@href}"
+        >
+            <xsl:apply-templates/>
+        </a>
+    <xsl:template
+    ```
+
+    Good:
+    ```
+    <xsl:template match="*[contains(@class, ' topic/xref ')]">
+      <a href="{@href}">
+        <xsl:apply-templates/>
+      </a>
+    <xsl:template
+
+    ```
+
 *   Add spaces after commas and pad binary operators with spaces to XPath.
 
     Bad:
