@@ -1,6 +1,14 @@
 Meeting facilitated by Kris Eberlein. 
 
-**Attendees:** George Bina and Radu Coravu (SyncroSoft), Jarno Elovirta, Kris Eberlein (Eberlein Consulting), Leigh White (IXIASOFT), Bill Burns (Vasont), Roger Sheen (Infotexture), Lief Erickson (X), Bob Johnson (EBSCO)
+**Attendees:** 
+* George Bina and Radu Coravu (SyncroSoft)
+* Jarno Elovirta
+* Kristen James Eberlein (Eberlein Consulting)
+* Leigh White (IXIASOFT)
+* Bill Burns (Vasont)
+* Roger Sheen (Infotexture) 
+* Lief Erickson (Viavi Solutions)
+* Bob Johnson (EBSCO)
 
 
 **1. Any updates about prior releases?**
