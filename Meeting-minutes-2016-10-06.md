@@ -34,8 +34,8 @@ Roger: Work on contribution process information is on-going. There is a new requ
 The focus for the 2.4 documentation is info on migrating plug-ins to latest versions of the DITA-OT
 
 **Action items:**
-- [ ] Robert and Roger will review contribution info currently present on site. 
-- [ ] Roger will post new contribution content on staging server for team review before going live with it.
+- [x] Robert and Roger will review contribution info currently present on site. 
+- [x] Roger will post new contribution content on staging server for team review before going live with it.
 - [x] Roger: Implement banner for `dev` version of docs _(done with site repo issue [#24](https://github.com/dita-ot/dita-ot.github.io/pull/24))_
 
 **4: DITA-OT Day 2016**
