@@ -39,6 +39,10 @@ Looking at ways to broadcast sessions into webinar that is less intrusive than i
 
 **Item 5: Other topics**
 
-...?
+Discussion of testing leads to discussion of vendors testing DITA-OT in the context of their product, when upgrading. Some just upgrade, do not test, any problems come out later. Suggestion made that some vendors do not upgrade (or do so rarely) - seen when called in to consult on processing enhancements, but vendor product requires that plugins / enhancements work with much older releases.
+
+George has interesting suggestion, and accidentally signs up for fascinating lightning talk. At CMS / DITA North America he showed off a "resolved DITA" transform, suggested for use with translation (somewhat controversial reception). This same plugin could be used to take advantage of the latest DITA preprocess, then chained to an older release that is used purely for formatting. Use DITA 1.3 content => process to "resolved DITA" with latest toolkit, getting all expected key resolution, etc => process with 1.X that supports special output extensions (could even skip preprocess after gen-list and debug-filter) => get output, using all DITA 1.3 features, but your old plugins keep working to generate the output you need. _*We look forward to this lightning talk at DITA-OT Day 2016.*_
 
 **Item 6: Backlog discussion**
+
+N/A, out of time...
