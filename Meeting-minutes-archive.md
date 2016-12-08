@@ -4,6 +4,14 @@ Archived minutes from DITA-OT Contributor calls are grouped by the release under
 
 Recent minutes covering development of the current release are at [[Meeting-minutes]].
 
+## DITA-OT 2.3 Development
+
+* [[Meeting-minutes-2016-05-05]]
+* [[Meeting-minutes-2016-03-31]]
+* [[Meeting-minutes-2016-03-03]]
+* [[Meeting-minutes-2016-02-04]]
+* [[Meeting-minutes-2015-12-03]]
+
 ## DITA-OT 2.2 Development
 
 * [[Meeting-minutes-2015-11-04]]
