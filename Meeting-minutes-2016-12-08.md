@@ -53,4 +53,4 @@ Kris: want to highlight updates she / Roger did for DITA-OT landing page - http:
 
 Keith: discussion of better SEO for DITA related content. Been researching for a while. Would like to propose (nothing near finished) - possible way of outputting existing DITA metadata to HTML matching schema.org output. Also looking at open graph protocol based on feedback from Don Day. Wondering at procedure for feeding this info to dev community. Right now, default metadata output is Dublin Core - good for search but doesn't work with SEO / Google search. Hoping to find something better. Suggestion: start discussion in a new issue, figure out which bits are appropriate for everybody, which for plugin. Kris suggests - may be overlap with iiRDF work at Tekom; not sure at this point.
 
-**Item 6: Backlog discussion**
+**Next meeting in January**
