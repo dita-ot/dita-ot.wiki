@@ -43,7 +43,8 @@ Also: question / comment on customized PDF styling. Discussion about whether som
 Also: was reviewing DITA-OT license info. Think found few issues - some info seems outdated. Best to open issue for recommendations. Discussion about this at DITA-OT day has already led to a topic about tools used:
 http://www.dita-ot.org/dev/user-guide/third-party-software.html
 
-Might be some ways to make that list more easily found, currently under Troubleshooting. Robert suggests (perhaps) a top-level TOC entry that would get you to general DITA-OT licensing info + this topic (Robert's usage probably not typical, but the first item he looks for with nearly any open source project is the license). TOC entry "License" or "Legal" or ...?
+Might be some ways to make that list more easily found, currently under Troubleshooting. Robert suggests (perhaps) a top-level TOC entry that would get you to general DITA-OT licensing info + this topic (Robert's usage probably not typical, but the first item he looks for with nearly any open source project is the license). TOC entry "License" or "Legal" or ...? New issue now open here:
+https://github.com/dita-ot/docs/issues/124
 
 Carsten also mentions export/import info, may want to look at including that as well.
 
