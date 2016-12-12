@@ -1,4 +1,4 @@
-Attendance: Robert Anderson, Radu Coravu, Donna O'Shea, Kris Eberlein, Shane Taylor, Jarno Elovirta, Bill Gamboa, Keith Shengili-Roberts, Leigh White, Roger Sheen, Carsten Brennecke, Eliot Kimber, Leif Erickson, Bill Burns
+Attendance: Robert Anderson, Radu Coravu, Donna O'Shea, Kris Eberlein, Shane Taylor, Jarno Elovirta, Bill Gamboa, Keith Shengili-Roberts, Leigh White, Roger Sheen, Karsten Klein, Eliot Kimber, Leif Erickson, Bill Burns
 
 **Item 1: Any updates about prior releases?**
 
@@ -40,17 +40,19 @@ Looking good. Audio / video of presentations came out really well. Much better a
 
 **Item 5: Other topics**
 
-Carsten: interested in contributing. Brought up idea of using DITA-OT from Maven repository. But need some sort of contact. Happy to discuss / consider, just need to figure out details before we go - last time this was attempted, it was done in a rush and didn't go well. Carsten currently publishing a modified DITA-OT to maven but would prefer to work with project directly. Suggestion: open an issue for discussion, figure out the best way to do it.
+Karsten: interested in contributing. Brought up idea of using DITA-OT from Maven repository. But need some sort of contact. Happy to discuss / consider, just need to figure out details before we go - last time this was attempted, it was done in a rush and didn't go well. Karsten currently publishing a modified DITA-OT to maven but would prefer to work with project directly. Suggestion: open an issue for discussion, figure out the best way to do it.
 
 Also: question / comment on customized PDF styling. Discussion about whether some of it might go into default. Will push forward with that, see what people think. 
 
-Also: was reviewing DITA-OT license info. Think found few issues - some info seems outdated. Please open issue for recommendations. Discussion about this at DITA-OT day has already led to a topic about tools shipped as dependencies:
-http://www.dita-ot.org/dev/user-guide/third-party-software.html
+Also: was reviewing DITA-OT license info. Think found few issues - some info seems outdated. Please open issue for recommendations. Discussion about this at DITA-OT day has already led to a topic about tools shipped as dependencies:  
+~~http://www.dita-ot.org/dev/user-guide/third-party-software.html~~ _(moved, see below.)_
 
-Might be some ways to make that list more easily found, it's currently under Troubleshooting. Robert suggests (perhaps) a top-level TOC entry that would get you to general DITA-OT licensing info + this topic (Robert's usage probably not typical, but the first item he looks for with nearly any open source project is the license). TOC entry "License" or "Legal" or ...? New issue now open here:
-https://github.com/dita-ot/docs/issues/124
+Might be some ways to make that list more easily found, it's currently under Troubleshooting. Robert suggests (perhaps) a top-level TOC entry that would get you to general DITA-OT licensing info + this topic (Robert's usage probably not typical, but the first item he looks for with nearly any open source project is the license). TOC entry "License" or "Legal" or ...? 
 
-Carsten also mentions export/import info, may want to look at including that as well under a Legal header.
+- [x] New issue to move topic: https://github.com/dita-ot/docs/issues/124  
+    _(Moved to new **License** entry: http://www.dita-ot.org/dev/license/third-party-software.html)_
+
+Karsten also mentions export/import info, may want to look at including that as well under a Legal header.
 
 News from Eliot: starting process of 2.x version of DITA 4 publishers (update all grammars to DITA 1.3, RNG, make everything work in 2.x). Robert cheers. 
 
