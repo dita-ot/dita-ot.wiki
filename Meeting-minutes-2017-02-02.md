@@ -4,7 +4,7 @@ Attendance:
 
 2.4.3 released last weekend.
 
-Have likely several things lined up for 2.4.4 but as of yesterday nothing checked in yet.
+Have likely several things lined up for 2.4.4; branch is now created.
 
 **Item 2: DITA-OT Development status and updates**
 
