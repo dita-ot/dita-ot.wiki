@@ -18,7 +18,7 @@ If not covered above...
 
 **Item 4: Other topics**
 
-...?
+From last month: posting binaries of old releases. Robert uploaded many early ones, when a tag carried over from CVS clearly lined up with the release date. Got to a point where they no longer lined up so neatly; will continue uploading but make new "releases", and upload the CVS source zip along with the binaries.
 
 **Item 5: Backlog discussion**
 
