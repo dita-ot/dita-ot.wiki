@@ -1,4 +1,4 @@
-Attendance: Radu Coravu, Robert Anderson, Lief Erickson, Leigh White, Roger Sheen
+Attendance: Radu Coravu, Robert Anderson, Lief Erickson, Leigh White, Roger Sheen, Kris Eberlein
 
 **Item 1: Any updates about prior releases?**
 
@@ -31,7 +31,7 @@ Ongoing issue about search engines for dita-ot.org site -- still working on it, 
 
 **Item 4: Other topics**
 
-From last month: posting binaries of old releases. Robert uploaded many early ones, when a tag carried over from CVS clearly lined up with the release date. Got to a point where they no longer lined up so neatly; will continue uploading but make new "releases", and upload the CVS source zip along with the binaries.
+From last month: posting binaries of old releases. Robert uploaded many early ones, when a tag carried over from CVS clearly lined up with the release date. Got to a point where they no longer lined up so neatly; will continue uploading but make new "releases", and upload the CVS source zip along with the binaries. After discussion - probably only makes sense to upload "full easy install" when old packages have multiple versions. Anybody who wants just the "minimal" version at this point can download the full package and remove JAR files; it would be difficult to go the other way now, download 5 or 8 year old code and then also find the old external JAR files that it needs (and cannot see when this would be useful / necessary).
 
 **Item 5: Backlog discussion**
 
