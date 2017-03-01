@@ -4,9 +4,9 @@ The core developers on the DITA Open Toolkit generally try to keep several codin
 
 ## General Code Conventions
 
-* Always use the specialized form to refer to elements. That is, do not write code that uses the `indexterm` element name; instead, code should depend upon the class attribute token. That is, use `Constants.TOPIC_INDEXTERM` instead.
+* Always use the specialized form to refer to elements. That is, do not write code that uses the `"indexterm"` element name; instead, code should depend upon the class attribute token. That is, use `Constants.TOPIC_INDEXTERM` instead.
 * APIs should not be removed without a lot of thought and preparation.
-* All coding must use Java 7.
+* All coding must use Java 8.
 * If you contribute to a Java file, you may add yourself to the Javadoc using `@author` tag. Note that this convention was added recently, so author information from the first few years of OT development is often missing.
 
 The DITA-OT project follows [Code Conventions for the Java TM Programming Language](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) conventions with the following modifications:
@@ -28,8 +28,13 @@ As with other coding modules, each Java file should contain a statement at the t
 
     /*
      * This file is part of the DITA Open Toolkit project.
+     *
+     * Copyright <year> <author or company>
+     *
      * See the accompanying license.txt file for applicable licenses.
      */
+
+Replace placeholders for year and code author.
 
 ## Imports
 
