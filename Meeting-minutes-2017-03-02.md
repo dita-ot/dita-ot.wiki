@@ -1,4 +1,4 @@
-Attendance: George Bina, Bill Gamboa, Bob Johnson, Leigh White, Robert Anderson, Roger Sheen, Eliot Kimber, 
+Attendance: George Bina, Bill Gamboa, Bob Johnson, PaulGregory Raj, Leigh White, Robert Anderson, Roger Sheen, Eliot Kimber, 
 
 **Item 1: Any updates about prior releases?**
 
