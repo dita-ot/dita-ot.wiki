@@ -8,6 +8,9 @@ Attendance: a, b, c
 
 2.5:
 
+* Robert making progress on supporting DITA inside `foreign` contexts. Small item, but important for some cases.
+* Also working on DITAVAL list mentioned at previous calls; no code checked in yet but aiming for initial implementation in next week.
+
 3.0:
 
 **Item 3: Doc updates and plans, update on documentation call**
