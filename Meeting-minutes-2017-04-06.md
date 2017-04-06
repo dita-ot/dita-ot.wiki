@@ -2,7 +2,7 @@ Attendance: a, b, c
 
 **Item 1: Any updates about prior releases?**
 
-Any concerns about 1.x, 2.x?
+2.4.5 recently released; 2.4.6 now scheduled for April 18.
 
 **Item 2: DITA-OT Development status and updates**
 
