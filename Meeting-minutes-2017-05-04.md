@@ -22,7 +22,7 @@ If not covered above...
 
 **Item 4: DITA-OT day**
 
-What are our plans, any themes developing?
+What are our plans, any themes developing, are we ready to put out call for proposals?
 
 **Item 5: Other topics**
 
