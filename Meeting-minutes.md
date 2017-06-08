@@ -21,23 +21,25 @@ Attendance: a, b, c
 
 **Item 1: Any updates about prior releases?**
 
-Any concerns about 1.x, 2.x?
+Any patches planned or other concerns about 2.4, 2.5?
 
-**Item 2: DITA-OT Development status and updates**
+**Item 2: DITA-OT 3.0 Development status and updates**
 
-2.5:
-
-3.0:
+...
 
 **Item 3: Doc updates and plans, update on documentation call**
 
 If not covered above...
 
-**Item 4: Other topics**
+**Item 4: DITA-OT Day**
+
+Berlin!
+
+**Item 5: Other topics**
 
 ...?
 
-**Item 5: Backlog discussion**
+**Item 6: Backlog discussion**
 
 Time to go through pull requests, issues tracker, determine how to handle open issues.
 
