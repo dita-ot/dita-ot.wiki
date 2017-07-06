@@ -1,4 +1,4 @@
-Attendance: Robert, Radu, Kris, Eliot, Leigh, Lief Erickson, Sebastion, Jason Fox, Bill Burns, Bill Gamboa, Eric Sirois
+Attendance: Robert Anderson, Radu Coravu, Kris Eberlein, Eliot Kimber, Leigh White, Lief Erickson, Sebastion Quintas, Jason Fox, Bill Burns, Bill Gamboa, Eric Sirois
 
 **Item 1: Any updates about prior releases?**
 
