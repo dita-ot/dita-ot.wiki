@@ -4,7 +4,7 @@ Major contributors to the DITA-OT project meet at the start of each build iterat
 
 ## DITA-OT 3.0 Development / DITA-OT Day 2017
 
-* [[Meeting-minutes-2017-06-06]]
+* [[Meeting-minutes-2017-07-06]]
 * [[Meeting-minutes-2017-06-08]]
 
 ## DITA-OT 2.5 Development
