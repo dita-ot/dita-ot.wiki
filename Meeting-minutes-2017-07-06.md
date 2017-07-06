@@ -30,7 +30,7 @@ Roger suggests it's time to add the banner to dita-ot.org.
 
 **Item 5: Other topics**
 
-Code of conduct now up. Current text is more or less boilerplate. Roger points out that a common issue with such codes is - you need to be explicit about who will get reports, and provide an alternative if the person getting comments could be the problem. Generally a touchy subject and difficult with a team that has such a small number of committers. Discussion will continue.
+Code of conduct now up. Came about after github introduced the community check list of things most projects have or should have -- we were at 3 of 4, with the readme / contribution policy / license. Current code of conduct text is more or less boilerplate, comes from http://contributor-covenant.org/ which is what github suggests for a project our size. Roger points out that a common issue with such codes is - you need to be explicit about who will get reports, and provide an alternative if the person getting comments could be the problem. Generally a touchy subject and difficult with a team that has such a small number of committers. Discussion will continue.
 
 **Item 6: Backlog discussion**
 
