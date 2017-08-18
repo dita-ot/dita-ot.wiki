@@ -38,3 +38,5 @@ George mentions - Stefan looking to contact potential supporters / sponsors. Hav
 
 Need draft agenda - then can send a round of announcements on the usual channels. 
 
+Note for people attending TCWorld, traveling from Stuttgart to Berlin: Roger mentioned that Air Berlin has some issues and it is not recommended to book flights for October with them at this time, see for example:
+https://www.wsj.com/articles/air-berlin-files-for-insolvency-after-biggest-investor-ends-support-1502797334
