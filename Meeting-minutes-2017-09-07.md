@@ -8,7 +8,7 @@ Attendance: Robert Anderson, George Bina, Kris Eberlein, Leigh White, Roger Fien
 
 Robert finished with overhaul of integration test. Would like to improve it further. Radu is beginning to test preprocess2; Robert will test also.
 
-There has been some discussion about calling the release 2.6, since 3.0 is likely to scare people.
+There has been some discussion about calling the release 2.6, since bumping the number to 3.0 can potentially seem scarier than it should. If that's going to happen, should try to decide soon.
 
 **Item 3: Doc updates and plans, update on documentation call**
 
