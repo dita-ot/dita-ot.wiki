@@ -22,7 +22,8 @@ As end of release approaches: planning to have new feature development done by O
 
 Working on markdown / normalization docs. Oct 15 deadline for new features hopefully means can get everything updated on time for release.
 
-Have some concern over docs for preprocess -- need input from Robert / Roger. Doc issue 149.
+Have some concern over docs for preprocess -- need input from Robert / Jarno:
+https://github.com/dita-ot/docs/issues/149.
 
 Not sure if wider restructure to get rid of Book Paradigm will happen in 3.0 or not -- not quite there, and given the choice, focus should be on new 3.0 features.
 
