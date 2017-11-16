@@ -1,4 +1,4 @@
-Attendance: a, b, c
+Attendance: George Bina, Radu Coravu, Kris Eberlein, Robert Anderson, John Pashley, Eric Sirois, Bill Gamboa, Lief Erickson, Roger Sheen
 
 **Item 1: Any updates about prior releases?**
 
