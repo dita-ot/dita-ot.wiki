@@ -15,24 +15,15 @@ Major contributors to the DITA-OT project meet at the start of each build iterat
 * [[Meeting-minutes-2017-07-06]]
 * [[Meeting-minutes-2017-06-08]]
 
-## DITA-OT 2.5 Development
-
-* [[Meeting-minutes-2017-05-04]]
-* [[Meeting-minutes-2017-04-06]]
-* [[Meeting-minutes-2017-03-02]]
-* [[Meeting-minutes-2017-02-02]]
-* [[Meeting-minutes-2017-01-05]]
-* [[Meeting-minutes-2016-12-08]]
-
 ## Meeting Minutes template
 
 Attendance: a, b, c
 
 **Item 1: Any updates about prior releases?**
 
-Any patches planned or other concerns about 2.4, 2.5?
+Any patches planned or other concerns about 2.5, 3.0?
 
-**Item 2: DITA-OT 3.0 Development status and updates**
+**Item 2: DITA-OT 3.1 Development status and updates**
 
 ...
 
@@ -40,15 +31,11 @@ Any patches planned or other concerns about 2.4, 2.5?
 
 If not covered above...
 
-**Item 4: DITA-OT Day**
-
-Berlin!
-
-**Item 5: Other topics**
+**Item 4: Other topics**
 
 ...?
 
-**Item 6: Backlog discussion**
+**Item 5: Backlog discussion**
 
 Time to go through pull requests, issues tracker, determine how to handle open issues.
 
