@@ -24,5 +24,7 @@ If not covered above...
 
 Time to go through pull requests, issues tracker, determine how to handle open issues.
 
+Radu's got a good starter list for backlog discussion of important issues that are still open (or were as of this issue): https://github.com/dita-ot/dita-ot/issues/2528
+
 Reminder: if you want to scroll through the backlog on your own looking for things to test out or fix, the labels provide a good way to narrow things down. For example, bugs related to chunking (which should never be your first point of entry but shows a nice collection): 
 https://github.com/dita-ot/dita-ot/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Apreprocess%2Fchunking+label%3Abug
