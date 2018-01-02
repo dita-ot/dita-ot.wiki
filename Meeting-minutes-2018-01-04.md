@@ -6,6 +6,8 @@ Nothing in schedule (yet?) as a patch for 2.5.
 
 Several issues opened since 3.0 release, most against 3.0 or 3.0.1: https://github.com/dita-ot/dita-ot/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+created%3A%3E%3D2017-10-30
 
+Where / when / how to do more promotion of 3.0? Most news from dev team has been on twitter or at DITA-OT Day, which misses much of the audience.
+
 **Item 2: DITA-OT 3.1 Development status and updates**
 
 ...
