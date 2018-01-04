@@ -1,4 +1,4 @@
-Attendance: 
+Attendance: George Bina, Radu Coravu, Jarno Elovirta, Roger Sheen, Robert Anderson, John Pashley, Lief Erickson, Shane Taylor, Leigh White, Eric Sirois, Bill Gamboa
 
 **Item 1: Any updates about prior releases?**
 
