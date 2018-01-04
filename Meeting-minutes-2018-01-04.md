@@ -32,13 +32,23 @@ Also resolves an issue Lief had opened late last year, that the older search was
 
 **Item 4: Other topics**
 
-...
+DITA-OT Day? After last one, had some discussions about 2018. Do we continue, in that format? Is it useful to the attendees / can we get audience more involved? Have had regular suggestions for hackathon + workshop type activities. Haven't done in the past largely because of logistics, didn't want to have a whole second day alongside DITA-OT day. So one idea: part of day on presentations (what's new, etc), and part of day with "bring your own issue", or "I want to contribute but how do I start on this item".
+
+Jarno's concern with that: it's always possible a single issue can take 6 hours to fix. Hard to go through multiple issues of interest to multiple people - hard to keep interest.
+
+Another idea: greater focus on lightning talks, let people vote on what they find interesting? Could also do same with list of issues to focus on, or have groups of people working on different issues, with contributors in room to moderate / help. Based on past, main fear is too many users (as opposed to developers), so won't have people who want to work on issues. Could also encourage companies to send their developers instead.
+
+Could do something like Lavacon did in the past - have people vote on sessions they'd like to hear. But have to decide whether this is up to everyone, or if you must register in order to vote. Robert wonders whether votes like that serve more as PR than as actual agenda-setting (which is not a bad thing!) -- meaning that by having the vote, speakers do their own PR for the conference by asking people to go read the agenda + vote.
+
+To encourage new speakers - one idea could be to have anonymous votes - you're voting on the session title + abstract without the speaker name. Good way for larger conferences to attract new / under-represented voices; unsure how well this would work in a smaller venue with smaller list of choices. Also have the issue that people will say "Go vote for my session X". But is still a good thing to consider for other people voting.
+
+Regardless - if this is going to happen this year, we want / need to start encouraging topic ideas (what do people want to hear AND what do people want to present) ASAP.
 
 **Item 5: Backlog discussion**
 
 Time to go through pull requests, issues tracker, determine how to handle open issues.
 
-Radu's got a good starter list for backlog discussion of important issues that are still open (or were as of this issue): https://github.com/dita-ot/dita-ot/issues/2528
+Radu's got a good starter list for backlog discussion of important issues that are still open (or were as of this meeting, one is closed and crossed out): https://github.com/dita-ot/dita-ot/issues/2528
 
 Reminder: if you want to scroll through the backlog on your own looking for things to test out or fix, the labels provide a good way to narrow things down. For example, bugs related to chunking (which should never be your first point of entry but shows a nice collection): 
 https://github.com/dita-ot/dita-ot/issues?utf8=%E2%9C%93&q=is%3Aopen+label%3Apreprocess%2Fchunking+label%3Abug
