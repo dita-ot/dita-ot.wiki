@@ -16,7 +16,7 @@ If not covered above...
 
 **Item 4: Other topics**
 
-...?
+* Jarno tightened GitHub branch protection settings.
 
 **Item 5: Backlog discussion**
 
