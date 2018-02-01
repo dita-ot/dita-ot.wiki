@@ -45,7 +45,7 @@ Regular docs calls: no decision yet on whether to continue monthly, or have more
   * Lots of discussion. Others also asking for more comparison of output, based on large doc set.
   * One thing that has presented problems, and is likely of most concern to user community: how to test "I've updated toolkit and put in my plugins, does my output still look the same"
   * Robert would like to open up a new channel in Slack team devoted to testing - to discuss any/all aspects, from our own unit test coverage up to that end-user concern.
- * Now using project boards: https://github.com/orgs/dita-ot/projects/
+* Now using project boards: https://github.com/orgs/dita-ot/projects/
   * Experimenting with project boards now - if we like it, we'll keep using, if not, don't have to use for future releases / patches. **Note: this is an organization level project, not project, so it can cover DITA-OT repo, docs, etc.**
   * Working out our conventions for project boards now. Goal: do not assign an issue to a milestone until it's done (previously we often set Milestone to indicate a goal, but that could be misleading). Putting an issue into a project board signals intent; putting it in Milestone indicates release plan.
 
