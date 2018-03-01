@@ -1,4 +1,4 @@
-Attendance: Radu, Jarno, Bob Johnson, Frank Wegmann, John Pashley, Keith Shengili-Roberts, Kris, Lief, Robert, Shane, Eric S, Roger, Eliot, 
+Attendance: Radu Coravu, Jarno Elovirta, Bob Johnson, Frank Wegmann, John Pashley, Keith Shengili-Roberts, Kris Eberlein, Lief Erickson, Robert Anderson, Shane Taylor, Eric Sirois, Roger Sheen, Eliot Kimber, Bill Gamboa
 
 **Item 1: Any updates about prior releases?**
 
@@ -33,6 +33,22 @@ Nothing to discuss other than bugs encountered, and discussed above.
 **Item 4: DITA-OT Day?**
 
 Looks like DITA Europe may be in Netherlands this year, per https://twitter.com/comtechdawn/status/968965260983103488
+
+Robert asked about this on Twitter to finally get some small amount of public discussion. Other than Jarno / Roger, only suggestion for actual session was from Jang, who suggested a group getting together ahead of time for a hands-on creating plugin.
+
+Radu suggests: maybe presentation on small HTML customization, create plugin stub, etc. Sort of like Jang's idea, but not hands on -- one session in front of all.
+
+Leif asks about audience - who is the target? Developers who already write plugins, or people who don't know the toolkit? Robert answers: it's a mix of all, one problem with having 
+
+Frank asks about two tracks - one for technical and one for beginners? Lots of discussion:
+
+* Roger: that's sort of come up in the past and would be nice way to handle if we could
+* Kris talks logistics: that requires two rooms, twice the sessions
+* Robert: could maybe split one or two sessions but have others together? Everybody sees the "intro" stuff and what's new, but at some point split while one group does basic "let's create a plugin" and other hears Jarno talk about the darkest corner of the toolkit. Otherwise - two tracks (outside of logistics) would really mean twice the number of sessions and not sure we can manage that.
+* Bob asks about streaming with two tracks; did not stream last year, and Radu mentions hard to film two sessions for posting later.
+* John: idea of workshops is interesting but logistics probably difficult. Time / logistic constraints seem to make it an excellent forum for questions / presentations. Perhaps knock-on activities? Example: presentation on plugin development, which leads to follow-on ... "Person X presents topic Y" but then information to follow up or use Y after the conference.
+* Kris: could also (instead, in addition, etc) have shorter webinars sometime in the year.
+* Several people like this idea of webinars. Bill says lots of new customers come in wanting to know how to do things with a plugin so that would help.
 
 **Item 5: Other topics**
 
