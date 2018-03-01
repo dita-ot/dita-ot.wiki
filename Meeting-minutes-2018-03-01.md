@@ -14,6 +14,8 @@ If not covered above...
 
 **Item 4: DITA-OT Day?**
 
+Looks like DITA Europe may be in Netherlands this year, per https://twitter.com/comtechdawn/status/968965260983103488
+
 **Item 5: Other topics**
 
 ...?
