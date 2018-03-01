@@ -34,13 +34,13 @@ Nothing to discuss other than bugs encountered, and discussed above.
 
 Looks like DITA Europe may be in Netherlands this year, per https://twitter.com/comtechdawn/status/968965260983103488
 
-Robert asked about this on Twitter to finally get some small amount of public discussion. Other than Jarno / Roger, only suggestion for actual session was from Jang, who suggested a group getting together ahead of time for a hands-on creating plugin.
+Robert asked about this on Twitter to finally get some small amount of public discussion. Other than Jarno / Roger, only suggestion for actual session was from Jang, who suggested a group or groups doing a hands-on session creating a plugin (possibly ahead of time).
 
 Radu suggests: maybe presentation on small HTML customization, create plugin stub, etc. Sort of like Jang's idea, but not hands on -- one session in front of all.
 
-Leif asks about audience - who is the target? Developers who already write plugins, or people who don't know the toolkit? Robert answers: it's a mix of all, one problem with having 
+Leif asks about audience - who is the target? Developers who already write plugins, or people who don't know the toolkit? Robert answers: it's a mix of all, which is generally an issue with a one-day annual conference on such a specific topic. Most years we have at least one session to high-level for the really technical people and at least one session that's too deep for those who have just started.
 
-Frank asks about two tracks - one for technical and one for beginners? Lots of discussion:
+Frank asks about having two tracks - one for technical and one for beginners? Lots of discussion:
 
 * Roger: that's sort of come up in the past and would be nice way to handle if we could
 * Kris talks logistics: that requires two rooms, twice the sessions
