@@ -48,14 +48,6 @@ Frank asks about two tracks - one for technical and one for beginners? Lots of d
 * Bob asks about streaming with two tracks; did not stream last year, and Radu mentions hard to film two sessions for posting later.
 * John: idea of workshops is interesting but logistics probably difficult. Time / logistic constraints seem to make it an excellent forum for questions / presentations. Perhaps knock-on activities? Example: presentation on plugin development, which leads to follow-on ... "Person X presents topic Y" but then information to follow up or use Y after the conference.
 * Kris: could also (instead, in addition, etc) have shorter webinars sometime in the year.
-* Several people like this idea of webinars. Bill says lots of new customers come in wanting to know how to do things with a plugin so that would help.
+* Several people like this idea of recorded webinars. Bill says lots of new customers come in wanting to know how to do things with a plugin so that would help.
 
-**Item 5: Other topics**
-
-...?
-
-**Item 6: Backlog discussion**
-
-Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
-
-Time to go through pull requests, issues tracker, determine how to handle open issues.
+[end of meeting]
