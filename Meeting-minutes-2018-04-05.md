@@ -25,6 +25,7 @@ Need to dig into this to figure out the full cause, address for future.
 * Robert: probably make decision in next month's meeting; if plan would be end of may or start of June, by next meeting, we should know if we have any real features worth a release
 * Jarno: reminder we have a bunch of "good first bug" things in the project board that others could come in and help out with
 
+Specifics in plan or being considered for 3.1:
 
 * Robert has some ideas for simplifying PDF overrides - likely as pull request next week
 * Robert considering a feature to count degrees-from-map: we currently follow every link we find, forever. Map links to topic links to topic links to ... [times 30]. Have run into tangled content where we only ever publish 100 topics, but the build pulls in 1,000. Idea: parameter to stop at X degrees from map.
