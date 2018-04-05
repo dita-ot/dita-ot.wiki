@@ -1,4 +1,4 @@
-Attendance: 
+Attendance: Robert, Roger, George, Jarno, Eric Sirois, Lief Erickson, John Pashley
 
 **Item 1: Any updates about prior releases?**
 
@@ -28,14 +28,22 @@ Need to dig into this to figure out the full cause, address for future.
 
 * Robert has some ideas for simplifying PDF overrides - likely as pull request next week
 * Robert considering a feature to count degrees-from-map: we currently follow every link we find, forever. Map links to topic links to topic links to ... [times 30]. Have run into tangled content where we only ever publish 100 topics, but the build pulls in 1,000. Idea: parameter to stop at X degrees from map.
+* Jarno working on stuff that are interesting to him but not sure others will notice. One idea, what is the correct order for asset / image processing; would like to change so that preprocess does not decide what files are copied to output, make it the responsibility of the transformation type. Might cause breakage for custom transtypes that rely on preprocess to handle; not sure if we could do it in a way that the defaults change but custom transtypes get the old behavior
 
 **Item 3: Doc updates and plans, update on documentation call**
 
-If not covered above...
+* Set up 3.0.4 hotfix branch, cherry picks a few items from `develop`
+* Jarno suggested a while back: may want to consider adding date info about our releases, to download page or release notes or both. Seems like a good idea but would want it unobtrusive. Helps give an indication of how old releases are, discourage update of new installations of 1.8; also gives good impression of project activity (can easily see twice-yearly releases for several years now).
+* JS or JQuery for pages that need updates - Jarno notes jquery is pretty good at maintaining Semver numbering, so updating to latest hotfix of currently used version is likely easy/safe. Roger will try it out.
+* Several forks to docs / website repositories lately by an unknown organization - that came from Roger's class, asking students to do exercise with indexing and they're forking our docs to try.
 
 **Item 4: DITA-OT Day**
 
-...?
+DITA Europe has officially picked Rotterdam, Netherlands, so that's where it is if we are up against that conference.
+
+* Jarno had an idea for a talk - he's been working on a process that rewrites element rules to work with elements rather than `@class`, which improves performance, but also requires work up front to modify the elements too. Very technical but could improve performance for some. Jarno promises it works even for cases with lots of values in `@class`.
+* Need to get more public activity, input, and feedback soon if we are going to hold it this year.
+* CIDM's North America conference is in Denver this month; those attending can make sure to promote or discuss DITA-OT Day as well as DITA-OT 3.0
 
 **Item 5: Backlog discussion**
 
