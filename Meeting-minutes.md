@@ -35,11 +35,15 @@ Any patches planned or other concerns about 2.5, 3.0?
 
 If not covered above...
 
-**Item 4: Other topics**
+**Item 4: DITA-OT Day?**
 
 ...?
 
-**Item 5: Backlog discussion**
+**Item 5: Other topics**
+
+...
+
+**Item 6: Backlog discussion**
 
 Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
 
