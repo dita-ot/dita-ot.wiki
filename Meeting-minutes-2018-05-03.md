@@ -22,7 +22,7 @@ From discussion about release -- plan to finalize 3.1 end of May. Will discuss o
 
 Question about version numbering -- should update docs to indicate we try to adhere to semantic versioning ([semver](https://semver.org)) for numbering.
 
-**Item 3: Doc updates and plans, update on documentation call**
+**Item 3: Doc updates and plans**
 
 Radu opened a docs issue about an XEP parameter not showing up in our docs -- those lists in the docs are generated so not sure what was missed. Likely something that used to be in docs but didn't get added to the `plugin.xml` file in the XEP folder.
 
@@ -34,7 +34,7 @@ Few doc issues that are really more github project housekeeping.
 * Can now use bots to check project manifest / dependencies for the project page -- Roger has been trying this and could add to project https://github.com/dita-ot/dita-ot.github.io/issues/48
 * So far we've shied away from having a bot that automatically closes old issues, but there's a fancier bot that works based on tags. Can tag as "need update from submitter" and then after certain time it will close if no response from submitter. https://probot.github.io/apps/no-response
 
-GitHub recently enabled encryption for github pages -- so should use https://dita-ot.org in our links
+GitHub recently enabled encryption for github pages -- so should use https://www.dita-ot.org in our “official” links.
 
 **Item 4: DITA-OT Day: Rotterdam**
 
