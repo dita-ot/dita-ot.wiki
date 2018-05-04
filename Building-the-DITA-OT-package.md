@@ -2,6 +2,8 @@
 
 _**OBSOLETE: Update to use Gradle etc.**_
 
+See readme for the code base: https://github.com/dita-ot/dita-ot
+
 This task describes how to build the DITA-OT package (minimal, standard, and full package) using the source located in github along with any local changes. These instructions are a simple way to build the package with Git Bash, which is commonly used with Git; instructions may differ if you are not using Git Bash, or if you already have Ant and other libraries set up.
 
 1. Ensure that you have the latest code from github. Any local changes you have made to the source will be reflected in the package.
