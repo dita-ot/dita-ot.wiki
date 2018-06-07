@@ -2,7 +2,7 @@ Attendance: George Bina, John Pashley, Robert Anderson, Jarno Elovirta, Roger Sh
 
 **Item 1: Any updates about prior releases?**
 
-Still nothing planned for 2.x.
+Still nothing planned for 2.x. Another hotfix to 3.0 seems unlikely with 3.1 ready and few (if any) compatibility issues between those releases.
 
 **Item 2: DITA-OT 3.1 Development status and updates**
 
