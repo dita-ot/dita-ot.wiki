@@ -44,6 +44,8 @@ Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
 
 CSS configuration discussion going on in slack and at https://github.com/dita-ot/dita-ot/issues/3016 -- the design is poor and uses lots of parameters, has been a source of frustration for a long time. Should we just create something new that simplifies it all? General agreement - Roger adds, if we could make handling consistent for other similar files it could be really helpful (HDR type files as well).
 
+[Edit: added later, another issue with CSS options https://github.com/dita-ot/dita-ot/issues/2965 ]
+
 There are two types of resources you may want to associate. JS / CSS are one (linked to from HTML), then HDR / FTR types (inserted directly).
 
 Would like to have simple conventions that focus on the main case - but if we make this really simple with just one parameter, we will have to also draw a line through things that are *not* supported and require extra coding / extra work.
