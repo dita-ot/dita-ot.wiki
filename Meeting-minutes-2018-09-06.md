@@ -29,6 +29,7 @@ Homebrew install instructions: https://www.dita-ot.org/dev/topics/installing-via
 
 https://www.oxygenxml.com/events/2018/dita-ot_day.html
 
+Have 31 people registered outside of the core organizers; should work on promotion. Will be sharing final agenda within another week, also provides opportunity for advertising / promotion.
 
 **Item 5: Other topics**
 
