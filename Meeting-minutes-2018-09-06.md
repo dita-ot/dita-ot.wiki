@@ -14,7 +14,7 @@ Big feature recently merged from Jarno for plugin registry:
 
 **Item 3: Doc updates and plans, update on documentation call**
 
-If not covered above...
+Homebrew install instructions: https://www.dita-ot.org/dev/topics/installing-via-homebrew.html
 
 **Item 4: DITA-OT Day 2018**
 
