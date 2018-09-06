@@ -10,6 +10,8 @@ Whether / when to expect another 3.1 hotfix (3.1.3)?
 
 Not too long left, if you have any new features planned, this is the month to implement and get feedback.
 
+Big feature recently merged from Jarno for plugin registry:
+
 **Item 3: Doc updates and plans, update on documentation call**
 
 If not covered above...
