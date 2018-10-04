@@ -35,12 +35,12 @@ Should we consider implementing some documentation topics in LwDITA? Considered 
 
 Lightweight maps? There is an XDITA map that would work, is effectively no different than a heavily constrained map. The MDITA map is not supported.
 
-What level of docs is expected if RNG support lands?
+What level of docs is expected if RNG support lands? Sort of "how to use DITA", outside realm of "how to use DITA-OT". Could just list in page about what we support from DITA 1.3.
 
 **Item 4: DITA-OT Day 2018**
 
-
+Need to do more promotion. Announce notes, posting, etc. Need a final estimate to hotel of how many coming. Much discussion of attendance / advertising. 
 
 **Item 5: Other topics**
 
-Next meeting following normal schedule would be November 1, Robert will be unavailable.
+Next meeting following normal schedule would be November 1, Robert will be unavailable. Will hold one week early, October 25 to get in one more meeting before the release / before the conference.
