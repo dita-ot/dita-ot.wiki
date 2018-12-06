@@ -2,11 +2,15 @@ Attendance: Robert Anderson, John Pashley, Jarno Elovirta, Lief Erickson, Roger 
 
 **Item 1: Any updates about prior releases?**
 
+3.2 project board closed: https://github.com/orgs/dita-ot/projects/5
+
 3.2.1 tag just pushed -- will build and ship today, Roger to create the Homebrew update.
 
-**Item 2: DITA-OT 3.next Development status and updates**
+**Item 2: DITA-OT 3.3 Development status and updates**
 
-3.2 project board closed: https://github.com/orgs/dita-ot/projects/5
+3.3 project board: https://github.com/orgs/dita-ot/projects/9
+
+Discussion: should we release 3.3 a bit earlier? For the last couple years we've had a early summer release, which gives a short release cycle leading up to DITA-OT Day. Might be good to reverse that - have the short cycle earlier and give time for more significant function in the fall release.
 
 **Item 3: Doc updates and plans, update on documentation call**
 
