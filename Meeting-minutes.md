@@ -48,8 +48,7 @@ Any patches planned or other concerns about 3.2?
 
 **Item 3: Doc updates and plans, update on documentation call**
 
-- Bootstrap
-- Google indexing
+If not covered above...
 
 **Item 4: DITA-OT Day 2018**
 
