@@ -10,9 +10,10 @@ Attendance: a, b, c
 
 Plan from December call was to schedule 3.3. release for end of February, and check in today. So:
 
-**Item 3: Doc updates and plans, update on documentation call**
+**Item 3: Doc & website updates and plans**
 
-- Bootstrap
+- GitHub links in `dev` docs
+- Bootstrap 4 upgrade
 - Google indexing
 
 **Item 4: DITA-OT Day 2018**
