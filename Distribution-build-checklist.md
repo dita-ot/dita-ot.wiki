@@ -10,7 +10,7 @@ DITA-OT has the version number in three different locations:
 * src/main/lib/configuration.properties
 * src/main/doc/keyrefs.ditamap
 
-These should be update for each release, except for maintenance releases where the documentation should still reference the main release number.
+These should be updated for each release, except for maintenance releases where the documentation should still reference the main release number.
 
 ## Build milestone distribution packages
 
@@ -33,7 +33,7 @@ In examples, release is 1.5.3, commit d3877c148436a5d651b81917fd117c61f6c7c06d.
 Moving from release 1.5.4 to release 1.6 developement branch
 
 <ol>
-<li>Get latest code from GitHub <pre>git fetch origin</pre></li>
+<li>Get the latest code from GitHub <pre>git fetch origin</pre></li>
 <li>Create local branch for old release <pre>git checkout -b B_MT1-5-4 origin/B_MT1-5-4</pre></li>
 <li>Switch to master <pre>git branch master</pre></li>
 <li>Merge release branch to master <pre>git merge --no-ff B_MT1-5-4</pre></li>
@@ -52,8 +52,8 @@ Moving from release 1.5.4 to release 1.6 developement branch
 2.  Rebuild documentation for SourceForge website and upload
     2.1. Build the latest documentation: `ant -f buildSourceForge.xml`
     2.2. Connect with sftp to `stfp://frs.sourceforge.net`, directory `/home/project-web/d/di/dita-ot/htdocs`
-    2.3. Copy existing documentation to release-specific directory
-    2.4. Upload new documentation
+    2.3. Copy the existing documentation to release-specific directory
+    2.4. Upload the new documentation
 
 ## Announce
 
