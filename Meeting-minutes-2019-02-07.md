@@ -17,6 +17,8 @@ Robert would like thoughts on table entry rotation https://github.com/dita-ot/di
 * I don't think we should set a default, with no way to change; it becomes hard to adjust without digging into XSL, and will often be wrong / lead to broken output
 * Options seem to be: just support this for AH (the initial pull request), or allow custom tokens to pass height/width in with `@outputclass`
 
+Discussion outcome: just support AH out of the box, because it works without having to create custom tokens or other DITA hacks to adjust PDF entry sizes. Try to set up the code in a way that makes customizations for support in FOP / XEP easy.
+
 Theoretical question: how / when to detect "This extra file is needed"? Specifically, images for hazard domain in HTML output. After discussion ... the image use for PDF is a small SVG, and if we inline the SVG in HTML, it bypasses any issues with alternate ways to reference / copy the image.
 
 Roger / Jarno discussion about Java JVM defaults and RenderX (referencing old issue) https://github.com/dita-ot/dita-ot/issues/2415#issuecomment-457476607
