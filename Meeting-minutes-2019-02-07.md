@@ -1,4 +1,4 @@
-Attendance: Robert, Kerry, Kris, Lief, Shane, Roger, Radu, Bob, Kerry, Eric, Frank, Jarno, John, 
+Attendance: Robert Anderson, Kris Eberlein, Lief Erickson, Shane Taylor, Roger Sheen, Radu Coravu, Bob Johnson, Kerry Langford, Eric Sirois, Frank Wegmann, Jarno Elovirta, John Pashley, 
 
 **Item 1: Any updates about prior releases?**
 
@@ -19,7 +19,7 @@ Robert would like thoughts on table entry rotation https://github.com/dita-ot/di
 
 Theoretical question: how / when to detect "This extra file is needed"? Specifically, images for hazard domain in HTML output. After discussion ... the image use for PDF is a small SVG, and if we inline the SVG in HTML, it bypasses any issues with alternate ways to reference / copy the image.
 
-Roger / Jarno discussion about Java JVM defaults and RenderX (referencing old issue)
+Roger / Jarno discussion about Java JVM defaults and RenderX (referencing old issue) https://github.com/dita-ot/dita-ot/issues/2415#issuecomment-457476607
 
 Stan Doherty raised an issue a few days ago -- lack of OOB support for change bars in PDF. Eliot has submitted a patch to FOP but support is not in FOP yet.
 
@@ -31,13 +31,23 @@ Also: banner for docs currently says "This is dev stuff, here is latest stable r
 
 ProBot: enabled for docs and site repo as well.
 
+New discussion item about JDK variants -- need to clarify not only which versions we support, but also which JDKs
+
+Site build is currently broken with latest `dev` build so need to figure out what's up, had not tried in a while, Roger investigating
+
+Much discussion of containers and package managers - Jarno is going to look more into docker container solution
+
+Additional discussion of Gradle versions / dependencies.
+
 **Item 4: DITA-OT Day 2019**
 
 Probably not ready for this yet...
 
 **Item 5: Other topics**
 
-...
+Should we keep dita-ot.org in github pages, or move it to netlify? Reduce our dependency somewhat on github, which right now has everything project related. Netlify offers more options / features than github pages; builds are easier to debug. This would be an invisible change to anyone visiting the page, just under the covers stuff. One neat option, they can build versions of the docs for different branches of the code, with specific URLs - Roger has done this manually for review with github pages, but would be nice to have it automated. Can also let Netlify handle DNS stuff (optionally). Only thing really stopping it right now - they have free packages for open source but those assume one maintainer, which would make things tricky, but could use a bot account that lets more than one maintainer log in.
+
+Investigation will continue.
 
 **Item 6: Backlog discussion**
 
