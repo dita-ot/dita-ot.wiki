@@ -2,7 +2,7 @@ Attendance: Robert Anderson, Kris Eberlein, Lief Erickson, Shane Taylor, Roger S
 
 **Item 1: Any updates about prior releases?**
 
-Never created a project board for 3.2 but have at least 2 items. What to do with those?
+Never created a project board for 3.2.2 but have at least 2 items. What to do with those?
 
 Will roll them into 3.3 -- both items pretty trivial. Will focus on release late this month.
 
@@ -21,7 +21,9 @@ Theoretical question: how / when to detect "This extra file is needed"? Specific
 
 Roger / Jarno discussion about Java JVM defaults and RenderX (referencing old issue) https://github.com/dita-ot/dita-ot/issues/2415#issuecomment-457476607
 
-Stan Doherty raised an issue a few days ago -- lack of OOB support for change bars in PDF. Eliot has submitted a patch to FOP but support is not in FOP yet.
+Stan Doherty raised an issue a few days ago -- lack of OOB support for change bars in PDF: <https://github.com/dita-ot/docs/issues/241>.  
+
+Eliot has submitted a patch to FOP but support is not in FOP yet.
 
 **Item 3: Doc updates and plans, update on documentation call**
 
@@ -45,10 +47,16 @@ Probably not ready for this yet...
 
 **Item 5: Other topics**
 
-Should we keep dita-ot.org in github pages, or move it to netlify? Reduce our dependency somewhat on github, which right now has everything project related. Netlify offers more options / features than github pages; builds are easier to debug. This would be an invisible change to anyone visiting the page, just under the covers stuff. One neat option, they can build versions of the docs for different branches of the code, with specific URLs - Roger has done this manually for review with github pages, but would be nice to have it automated. Can also let Netlify handle DNS stuff (optionally). Only thing really stopping it right now - they have free packages for open source but those assume one maintainer, which would make things tricky, but could use a bot account that lets more than one maintainer log in.
+Should we keep hosting [dita-ot.org](https://www.dita-ot.org) on [GitHub Pages](https://pages.github.com), or move it to [Netlify](https://www.netlify.com)? 
+
+Moving would reduce our dependency somewhat on GitHub, which right now has everything project-related. Netlify offers more options / features than GitHub Pages; builds are easier to debug. This would be an invisible change to anyone visiting the page, just under the covers stuff. 
+
+One neat option, they can build versions of the docs for different branches of the code, with specific URLs - Roger has done this manually for review with GitHub Pages, but would be nice to have it automated. Can also let Netlify handle DNS stuff (optionally). 
+
+Only thing really stopping it right now - they have free packages for open source but those assume one maintainer, which would make things tricky, but could use a bot account that lets more than one maintainer log in.
 
 Investigation will continue.
 
 **Item 6: Backlog discussion**
 
-Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
+Project boards: <https://github.com/orgs/dita-ot/projects/>.
