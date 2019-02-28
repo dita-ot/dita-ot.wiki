@@ -1,4 +1,4 @@
-# Using a fresh ~~clone~~ worktree for distribution builds
+# Using a fresh worktree for distribution builds
 
 As of Git 2.5, it's no longer necessary to create a fresh clone to test distribution builds.
 
