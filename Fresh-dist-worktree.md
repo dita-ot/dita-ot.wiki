@@ -1,0 +1,25 @@
+# Using a fresh ~~clone~~ worktree for distribution builds
+
+As of Git 2.5, it's no longer necessary to create a fresh clone to test distribution builds.
+
+Instead, you can use the new `worktree` command to create a separate working copy that shares the main `.git` metadata folder per <https://git-scm.com/docs/git-worktree>.
+
+## Adding a new worktree
+
+From your main clone of the DITA-OT core repository, run the following command to create a new branch named `test/dist-build` from the tip of the `develop` branch and check that out to a new worktree in a sibling directory named `dita-ot.dist.worktree`:
+
+    git worktree add -b test/dist-build ../dita-ot.dist.worktree develop
+
+Then initialize submodules, and run both Gradle builds:
+
+    cd ../dita-ot.dist.worktree/
+    git submodule update --init --recursive
+    ./gradlew
+    ./gradlew dist
+
+## Clean up afterwards
+
+When you're done testing, switch back to your main clone and remove the worktree, passing the `--force` option _(required for submodules)_ and delete the extra branch:
+
+    git worktree remove ../dita-ot.dist.worktree/ --force
+    git branch --delete test/dist-build
