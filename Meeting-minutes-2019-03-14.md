@@ -6,6 +6,8 @@ Hotfix branch open for 3.3
 
 **Item 2: DITA-OT Next.Next Development status and updates**
 
+DITA-OT 3.4 project page: https://github.com/orgs/dita-ot/projects/12
+
 DITA-OT projects
 
 **Item 3: Doc updates and plans, update on documentation call**
