@@ -47,16 +47,4 @@ Do we still need the XmX parameter? Probably not: https://github.com/dita-ot/dit
 
 Lief is planning to use DITA-OT web site for masters project. One outcome from last year's survey is that search experience is less than ideal. Kris suggested maybe building a taxonomy, but that could go several directions. Could improve search if we get Algolia to make use of it. Could be indexing in PDF. We may notice Lief doing various things to the docs over coming months (with Roger's guidance) -- usual approach of pull requests and issues. 
 
-**Item 4: DITA-OT Day?**
-
-...
-
-**Item 5: Other topics**
-
-...
-
-**Item 6: Backlog discussion**
-
-Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
-
-Time to go through pull requests, issues tracker, determine how to handle open issues.
+[end of meeting, out of time]
