@@ -1,4 +1,4 @@
-Attendance: Radu Coravu, George Bina, Jarno Elovirta, John Pashley, Lief Erickson, Robert Anderson, Roger Sheen, Paul Gregory, Frank Wegmann
+Attendance: Radu Coravu, George Bina, Jarno Elovirta, John Pashley, Kris Eberlein, Lief Erickson, Robert Anderson, Roger Sheen, Paul Gregory, Frank Wegmann
 
 **Item 1: Any updates about prior releases?**
 
@@ -18,7 +18,7 @@ New feature: DITA-OT project configuration: https://github.com/dita-ot/dita-ot/p
 * For example, could run dita command saying "Build deliverable X" -- or could run full project such as "build html / pdf / website"
 * Projects could refer to each other, build project that refers to others, or for example, set up all of your common filter rules from one project and reuse that
 * Current format is a bit inconsistent but working on that (currently at MVP level)
-* Part of Jarno's overall goal for 3.4 of features that are aimed at overall productivity
+* Part of Jarno's overall goal for 3.4 of features that are aimed at developer productivity
 * Lots of discussion from George about idea of projects, deliverables, and build context. George's goal: a project is useful not only for publishing, but also to exchange information between tools - validation, editing, translation, etc. George will send more info to Jarno. 
 * Suggesting a wrapper element around (map and filters) -- when setting this up you might not know what output you will eventually need, but you would know what maps and filters are in play.
 * Some concern about how far to go with this: if we try to do too much it may not come out right
@@ -39,9 +39,9 @@ Another feature Jarno has been considering is support for multiple root files. F
 
 **Item 3: Doc updates and plans, update on documentation call**
 
-Last call: discussed moving from github pages to Netlify. Close to moving that over. 
+Last call: discussed moving project website hosting for dita-ot.org from GitHub Pages to Netlify. Close to moving that over. Robert & Roger plan to coordinate DNS changes next week.
 
-After we enabled the stale bot after DITA-OT day, we saw some issues: issues got the "if nothing happened" warning, people commented, and that didn't reset the clock. Roger filed comment on stale bot, it's a known issue that owners of stale bot haven't been able to reproduce but other projects have also seen it. Not much we can do apart from re-open. We should try to watch for notifications and make sure others are not closed in error; if closed in error the only remedy is to reopen.
+After we enabled the [Stale](https://probot.github.io/apps/stale) bot after DITA-OT Day, we saw some issues: issues got the "if nothing happened" warning, people commented, and that didn't reset the clock. Roger filed a [comment](https://github.com/probot/stale/issues/134#issuecomment-455246838) in the stale bot, it's a known issue that owners of stale bot haven't been able to reproduce but other projects have also seen it. Not much we can do apart from re-open. We should try to watch for notifications and make sure others are not closed in error; if closed in error the only remedy is to reopen.
 
 Do we still need the XmX parameter? Probably not: https://github.com/dita-ot/dita-ot/issues/2415#issuecomment-457476607
 
