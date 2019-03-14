@@ -8,7 +8,7 @@ Hotfix branch open for 3.3
 
 DITA-OT 3.4 project page: https://github.com/orgs/dita-ot/projects/12
 
-DITA-OT projects
+DITA-OT project configuration: https://github.com/dita-ot/dita-ot/pull/3243
 
 **Item 3: Doc updates and plans, update on documentation call**
 
