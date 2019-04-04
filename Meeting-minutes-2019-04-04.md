@@ -4,7 +4,7 @@ Attendance: Robert Anderson, John Pashley, Roger Sheen, Shane Taylor, Radu Corav
 
 3.3.1 about ready, two pull requests still open waiting for review: https://github.com/orgs/dita-ot/projects/13
 
-HTTP / HTTPS Registry look-up issues:
+HTTP / HTTPS Registry issues:
 
 * Registry is hosted at plugins.dita-ot.org -- it's just a site that hosts the JSON from our repository
 * DITA-OT installer looks there for plugin IDs. It fetches a JSON file from the website to look for the plugin you want.
@@ -23,6 +23,8 @@ HTTP / HTTPS Registry look-up issues:
 * Jarno's preference: issue 3.2.2 with this one character change; fix in 3.3.1; and ship 3.4 with the correct HTTPS.
 * This is effectively a security enhancement: we will be switching the page to HTTPS for better security, and patching releases to accommodate it.
 * We can continue with the page at github, using http, for three or so months. This seems like a good enough window; our customer base is often slow to upgrade, and anyone on 3.2 or later is likely in the group of users who will quickly pick up a new patch.
+* One issue we have is that we really do not know how often this page is accessed - github pages does not provide us with a number of times the page is loaded.
+* **Decision:** will release 3.2.2 and 3.3.1 quickly with this fix. Will move the HTTP page over to Netlify + HTTPS within the next couple of weeks. One reason to move quickly - Robert will be presenting a session on the registry at CMS/DITA North America on April 17, if we move by then, then we have no risk of people 1) successfully trying the plugin at the conference, and then 2) having it fail after they head home.
 
 **Item 2: DITA-OT Development status and updates**
 
