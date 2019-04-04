@@ -30,13 +30,21 @@ HTTP / HTTPS Registry issues:
 
 Next major release project board: https://github.com/orgs/dita-ot/projects/12
 
+Major issue (project files) getting many updates from Jarno and feedback / code reviews from Radu. One pull request still open; once it is done, the project file is likely Feature Complete. Would like usability feedback from users of DITA-OT. Pull request open against docs with draft updates: https://github.com/dita-ot/docs/pull/252
+
+Lots of discussion about project files, namespaces (yes or no? ... probably yes) ... really would like to get feedback, perhaps testing while this is still fresh and more easily updated.
+
 **Item 3: Doc updates and plans, update on documentation call**
 
-If not covered above...
+Web site is now on Netlify!
+
+Web site now has a logo!!!! Many thanks to Sascha Nothofer for contributing the logo!
+
+Roger needs help testing an update for a Windows change (build script update for calling builds) https://github.com/dita-ot/docs/pull/251
 
 **Item 4: DITA-OT Day 2019**
 
-...
+By our next meeting, need to come up with a theme, or general idea for call-for-proposals. Do not have full info yet on location / hotel but hope to have that by next month.
 
 **Item 5: Other topics**
 
