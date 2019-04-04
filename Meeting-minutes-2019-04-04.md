@@ -24,7 +24,7 @@ HTTP / HTTPS Registry issues:
 * This is effectively a security enhancement: we will be switching the page to HTTPS for better security, and patching releases to accommodate it.
 * We can continue with the page at github, using http, for three or so months. This seems like a good enough window; our customer base is often slow to upgrade, and anyone on 3.2 or later is likely in the group of users who will quickly pick up a new patch.
 * One issue we have is that we really do not know how often this page is accessed - github pages does not provide us with a number of times the page is loaded.
-* **Decision:** will release 3.2.2 and 3.3.1 quickly with this fix. Will move the HTTP page over to Netlify + HTTPS within the next couple of weeks. One reason to move quickly - Robert will be presenting a session on the registry at CMS/DITA North America on April 17, if we move by then, then we have no risk of people 1) successfully trying the plugin at the conference, and then 2) having it fail after they head home.
+* **Decision:** will release 3.2.2 and 3.3.1 quickly with this fix. Will move the HTTP page over to Netlify + HTTPS within the next couple of weeks. One reason to move quickly - Robert will be presenting a session on the registry at CMS/DITA North America on April 17, if we move by then, then we have no risk of people 1) successfully trying the plugin at the conference, and then 2) having it fail after they head home. As Roger puts it, an example of "Conference driven development".
 
 **Item 2: DITA-OT Development status and updates**
 
