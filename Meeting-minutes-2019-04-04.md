@@ -1,12 +1,32 @@
-Attendance: a, b, c
+Attendance: Robert Anderson, John Pashley, Roger Sheen, Shane Taylor, Radu Coravu, George Bina, Jarno Elovirta, Lief Erickson, Bill Gamboa, Frank Wegmann
 
 **Item 1: Any updates about prior releases?**
 
-HTTP / HTTPS Registry look-up
+3.3.1 about ready, two pull requests still open waiting for review: https://github.com/orgs/dita-ot/projects/13
+
+HTTP / HTTPS Registry look-up issues:
+
+* Registry is hosted at plugins.dita-ot.org -- it's just a site that hosts the JSON from our repository
+* DITA-OT installer looks there for plugin IDs. It fetches a JSON file from the website to look for the plugin you want.
+* Has been hosted at github pages so far, but we've been migrating the main website to Netlify, so intended to move this as well; Netlify has better support for a variety of things.
+* Realized Netlify only serves files over https, but github pages serve over both http and https. If you try to access Netlify with http, it will redirect to https.
+* Get a 302 response code, normally that's fine, means a client should continue to new URL.
+* Plugin install code doesn't handle the redirect. So latest code in 3.2 and 3.3, when looking for http://plugins.dita.org (listed explicitly in the shipped configuration file), will fail to get the expected JSON, and will fail.
+* Discovered this after moving, so quickly moved back to github pages; now deciding what to do.
+* Roger: what advantages would we have from Netlify?
+* Currently, there's a Magic Jekyll template `_all.json` that reads the static files in the repo, and combines into one file. Another file `index` has just a list of plugin IDs. This works, but is limiting: template language doesn't have many features. Netlify implementation does this as part of NPM install, uses JavaScript to combine files. Doesn't do anything extra yet. Goal: split metadata files into directories, individual files -- one directory for a plugin, inside you have an entry for each version. Easier / nicer / if these can be split. If we can use JS before deploying, would be easy to generate this automatically, or do other re-configuration without affecting client.
+* We want to switch to https for a bunch of reasons (users should feel more comfortable if the installer is adding code retrieved thru https). Also: at any point in the future, github could force https, resulting in the same issue we have today with Netlify.
+* So today, we have 3.2, 3.2.1, and 3.3 already released with HTTP that will fail if our provider forces HTTPS. We can release a 3.2.2 and 3.3.1 that update to https. Our unknowns though:
+ * How many people have these, and are using registries?
+ * How many people on 3.2 or 3.2.1 will not want or will not know to update?
+ * A one character change in the configuration file will fix this, but how many users (who are using the registry) are not allowed to edit that file by their IT departments?
+* Jarno's preference: issue 3.2.2 with this one character change; fix in 3.3.1; and ship 3.4 with the correct HTTPS.
+* This is effectively a security enhancement: we will be switching the page to HTTPS for better security, and patching releases to accommodate it.
+* We can continue with the page at github, using http, for three or so months. This seems like a good enough window; our customer base is often slow to upgrade, and anyone on 3.2 or later is likely in the group of users who will quickly pick up a new patch.
 
 **Item 2: DITA-OT Development status and updates**
 
-Next major release project board: https://github.com/orgs/dita-ot/projects/9
+Next major release project board: https://github.com/orgs/dita-ot/projects/12
 
 **Item 3: Doc updates and plans, update on documentation call**
 
