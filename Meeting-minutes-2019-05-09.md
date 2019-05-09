@@ -1,4 +1,4 @@
-Attendance: George Bina, Kerry Langford, Robert Anderson, Lief Erickson, Roger Sheen, Frank Wegmann, John Pashley, Shane Taylor, Kris Eberlein, Radu Coravu 
+Attendance: George Bina, Jarno Elovirta, Kerry Langford, Robert Anderson, Lief Erickson, Roger Sheen, Frank Wegmann, John Pashley, Shane Taylor, Kris Eberlein, Radu Coravu 
 
 **Item 1: Any updates about prior releases?**
 
@@ -28,11 +28,15 @@ Multiple input file support https://github.com/dita-ot/dita-ot/pull/3286
 
 **Item 3: Doc updates and plans, update on documentation call**
 
-Lief continues to work on masters thesis idea. 
+Lief continues to work on masters thesis idea. Looking at TOC, while also contemplating facets and maybe even subject schemes.
+
+George featured DITA-OT docs in his STC presentation this week about Docs as Code.
 
 **Item 4: DITA-OT Day 2019**
 
-...
+Comment from last meeting: "Need to come up with a theme for DITA-OT-Day this year". Assignment for everyone to put their ideas into #dita-ot-day slack channel.
+
+Details are coming: https://www.oxygenxml.com/events/2019/dita-ot_day.html
 
 **Item 5: Other topics**
 
