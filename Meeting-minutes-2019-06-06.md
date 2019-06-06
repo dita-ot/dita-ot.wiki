@@ -2,7 +2,9 @@ Attendance:
 
 **Item 1: Any updates about prior releases?**
 
-Hotfix 3.3.2 is out; branch created for hotfix 3.3.3
+Hotfix 3.3.2 is out.
+
+Branch created for hotfix 3.3.3; project: https://github.com/orgs/dita-ot/projects/16
 
 **Item 2: DITA-OT 3.4 Development status and updates**
 
