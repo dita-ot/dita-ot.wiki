@@ -1,4 +1,4 @@
-Attendance: 
+Attendance: Radu Coravu, John Pashley, Robert Anderson, Lief Erickson, Frank Wegmann, Kris Eberlein, Shane Taylor, Roger Sheen, Jarno Elovirta, Zoe Lawson
 
 **Item 1: Any updates about prior releases?**
 
@@ -6,17 +6,37 @@ Hotfix 3.3.2 is out.
 
 Branch created for hotfix 3.3.3; project: https://github.com/orgs/dita-ot/projects/16
 
+Robert has added a few items already for 3.3.3, and working hard on a DITAVAL flagging issue that has come up sometime in the last couple releases. 
+
+Also need to get a look at Shane's pull request that was accidentally closed when 3.3.2 branch was removed.
+
 **Item 2: DITA-OT 3.4 Development status and updates**
 
 3.4 project board: https://github.com/orgs/dita-ot/projects/12
 
+Jarno finding some interesting quirks with our conref push implementation (pulling in a dom tree, serializing into a Sax stream), where the result is not working; may be that Saxon has become more strict about some rules and some invalid syntax no longer works. But overall realized that our conref push implementation needs work. Work going here: https://github.com/dita-ot/dita-ot/pull/3315
+
+This sort of leads into idea for next iteration -- would really like to simplify things. Our project has been around long enough to accumulate a lot of technical debt -- it would really be nice to simplify, make things run better / easier to understand / easier to maintain. Problem is: doesn't give end users much to be excited about. Several examples of this, such as the attribute-set-reflection code in PDF2, or the topicmerge process; Robert's work (aimed for 3.3.3) on ditaval flagging code also led to a lot of dusty old code that can be significantly simplified.
+
+Roger speculates: what is the latest state of open-source support for CSS based PDF output? Is it far enough along that we can put some of our limited resources on it? Would be really nice to have something, even if it's not great, because work is progressing. General issue: a Java based renderer is ideal. For example if the renderer is in Python we'd have to ship a whole new runtime. 
+
 **Item 3: Doc updates and plans, update on documentation call**
 
-If not covered above...
+Roger hoping for feedback on this issue, specifically testing the code on Windows to see if it works better than what we have today (it does on Mac): https://github.com/dita-ot/docs/pull/251
+
+Documentation (samples) project files open but still marked as draft: https://github.com/dita-ot/docs/pull/252 Given the status, Roger's thought is to merge it as-is. 
+
+Lief has been doing a lot of work on indexing for his master's thesis, and has created a pull request on it (this has also uncovered some interesting quirks in our index processing, leading to some issues against the main project): https://github.com/dita-ot/docs/pull/258 Does not mean we will actually publish an index automatically, can still continue to refine as needed. 
+
+DITA-OT Day banner ready to add on site.
+
+And final comment, Roger working on syntax highlighting with Prism, something that has been a goal for a while but now prompted by Lief noticing that we had setup in place for it.
 
 **Item 4: DITA-OT Day 2019**
 
-...
+https://www.oxygenxml.com/events/2019/dita-ot_day.html
+
+
 
 **Item 5: Other topics**
 
