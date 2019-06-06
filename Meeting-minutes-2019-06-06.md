@@ -36,7 +36,11 @@ And final comment, Roger working on syntax highlighting with Prism, something th
 
 https://www.oxygenxml.com/events/2019/dita-ot_day.html
 
+Radu would like someone from the main project to send email to dita-users list. Robert will send that.
 
+Also would like to have a clearer "hook" for what we are wanting to see. The focus likely should be on the plugin registry; still have a lot of people not aware of it, and having some of the things like Jason Fox's cat plugin can help draw people in + make it memorable while also helping them find the more useful ones.
+
+Roger points out: last year we introduced the stale bot and said we were going to use it; we should give an update.
 
 **Item 5: Other topics**
 
