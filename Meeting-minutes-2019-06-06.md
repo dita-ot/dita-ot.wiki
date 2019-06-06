@@ -42,9 +42,15 @@ Also would like to have a clearer "hook" for what we are wanting to see. The foc
 
 Roger points out: last year we introduced the stale bot and said we were going to use it; we should give an update.
 
+Radu suggests: dita-ot through the ages? how it evolved, etc. 
+
 **Item 5: Other topics**
 
-...
+John Pashley asks: do we know, what awareness there is among those using dita-ot, that they are? for example, in editors people are using dita-ot but may not know what plugins / customizations are available. Roger: no, that is one of the things that led to our dita-ot.org landing page design, to highlight that we're under the covers of so much.
+
+Question about cross deliverable linking - is it planned as part of the project file update, or is the project a pre-requisite? Not planned, and not a prereq but might help. Comes down to assumptions -- if you can come up with a set of assumptions for how your content will work, then it becomes easier, but right now really have to make some of those assumptions. Makes it hard to put an implementation in core code because we try not to make assumptions that would break others. Robert has an internal implementation but it makes a lot of those assumption. 
+
+Question about FOP: any way to push on them to integrate Eliot's pull request to support change bars? Not sure - the project does not have a lot of activity and we do not know their thoughts on Eliot's code.
 
 **Item 6: Backlog discussion**
 
