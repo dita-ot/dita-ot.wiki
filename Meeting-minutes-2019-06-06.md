@@ -50,7 +50,11 @@ John Pashley asks: do we know, what awareness there is among those using dita-ot
 
 Question about cross deliverable linking - is it planned as part of the project file update, or is the project a pre-requisite? Not planned, and not a prereq but might help. Comes down to assumptions -- if you can come up with a set of assumptions for how your content will work, then it becomes easier, but right now really have to make some of those assumptions. Makes it hard to put an implementation in core code because we try not to make assumptions that would break others. Robert has an internal implementation but it makes a lot of those assumption. Suggestion: our docs could explicitly list this as an item we do not support; Kris volunteers to draft some content for that.
 
-Question about FOP: any way to push on them to integrate Eliot's pull request to support change bars? Not sure - the project does not have a lot of activity and we do not know their thoughts on Eliot's code.
+Question about FOP: any way to push on them to integrate Eliot's pull request to support change bars? Not sure - the project does not have a lot of activity and we do not know their thoughts on Eliot's code. His pull request is here: https://issues.apache.org/jira/browse/FOP-1760
+
+Question: anybody familiar with generating output in a markdown format suited for Hugo? Not on this call...
+
+Next meeting will be delayed a week to July 11, to avoid conflicts with US July 4 holiday.
 
 **Item 6: Backlog discussion**
 
