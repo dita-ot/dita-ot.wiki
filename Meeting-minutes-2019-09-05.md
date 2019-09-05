@@ -28,15 +28,27 @@ Robert has been stuck for a long time on DITAVAL image processing, when the DITA
 
 **Item 3: Doc updates and plans, update on documentation call**
 
-If not covered above...
+Lots of August vacation means not many updates this month. Roger now getting caught up with backlog and will return to looking at docs.
+
+Progress made on indexing; need some final tidying and uncomment the `<indexlist>` reference and it will go into our dist docs.
+
+Also one pull request still open with stub for glossaries, will need to take a look at that open issue.
+
+Lief comments - for 3.4 would like to nail down the domain model so we can publish that; would also like to fix the algolia search issue (anything with a period in the name is not searchable, which means we cannot find some parameters).
 
 **Item 4: DITA-OT Day 2019**
 
 https://www.oxygenxml.com/events/2019/dita-ot_day.html
 
+Had another 5 or 10 people register this week. 
+
+Lief got permission to attend conference from employer so submitted a session proposal - will add to agenda.
+
+Radu mentions the idea of what DITA 2.0 will require of DITA-OT; Robert can talk on that if needed, but would prefer to have someone else give a lightning talk and can speak about DITA 2.0 during Shop Talk.
+
 **Item 5: Other topics**
 
-...
+With all the vacations, have a lot of issue tracker items that have not been tagged - would like to get that cleaned up but takes time to do it properly.
 
 **Item 6: Backlog discussion**
 
