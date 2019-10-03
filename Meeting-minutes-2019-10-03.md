@@ -16,23 +16,23 @@ Questions about Java 11: there is an open issue to update it, but not expecting 
 
 Radu found an old issue in Saxon that causes exceptions for folders with accented characters; submitted to Saxon and working with Michael Kay to diagnose.
 
-**Item 3: Doc updates and plans, update on documentation call**
+**Item 3: Doc updates and plans**
 
 Follow-up on previously discussed issues:
 
-- Glossary PR merged, feedback welcome
-  https://github.com/dita-ot/docs/pull/261
-  https://www.dita-ot.org/dev/reference/glossary.html#glossary
-- Index PR open, pending resolution of № 3042, cross-topic index ranges
+- Glossary PR merged, feedback welcome  
+  https://github.com/dita-ot/docs/pull/261 &   
+  https://www.dita-ot.org/dev/reference/glossary.html#glossary  
+- Index PR open, pending resolution of № 3042, cross-topic index ranges  
   https://github.com/dita-ot/docs/pull/264
-- Index issue discussed in July call (space after titles)
+- Index issue discussed in July call _(space after titles)_  
   https://github.com/dita-ot/dita-ot/issues/3042 
 - Contacted Algolia on open issues, no response yet
   - No-period issue unrelated to periods: only P & LI indexed, not DT & DD
   - Index other versions & group by version
 - Pinged Eero on project file support for Gradle plug-in
 
-- New issue on current directory `.` shorthand
+- New issue on current directory `.` shorthand  
   https://github.com/dita-ot/docs/issues/265
 
 - New content on project files & Docker setup coming soon, review requested
@@ -46,12 +46,14 @@ Follow-up on previously discussed issues:
   > on the "input" is relative, what is it relative to? Ideally the schema
   > would contain all the information about how the XML file should be built.
 
-- Do project files support list of multiple ditaval files like args.filter?
-  https://github.com/dita-ot/docs/pull/252#issuecomment-493241397
+- Do project files support list of multiple ditaval files like args.filter?  
+  https://github.com/dita-ot/docs/pull/252#issuecomment-493241397    
   Radu tested and verified that it works.
 
-- Support for multiple deliverables was planned, but not yet implemented? Comments make it look like it was not completed
-Radu notes that it works - colleague of his tried it and seems that it works. Radu double checking, got all deliverables specified in the project.
+- Support for multiple deliverables was planned, but not yet implemented?  
+  Comments make it look like it was not completed
+  Radu notes that it works - colleague of his tried it and seems that it works.  
+  Radu double checking, got all deliverables specified in the project.
  
 - Which format to treat as default for docs examples? XML?
 
