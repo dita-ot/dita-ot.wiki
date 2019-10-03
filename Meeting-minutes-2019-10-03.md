@@ -57,11 +57,15 @@ Radu notes that it works - colleague of his tried it and seems that it works. Ra
 
 **Item 4: DITA-OT Day 2019**
 
-...
+Right now, 51 people registered, which looks on track.
+
+Agenda is set up and everyone seems OK with it now.
 
 **Item 5: Other topics**
 
-...
+Question from John K - have plugins for PDF / HTML, relying on other libraries like JQuery. But - if there's info you want to pass into the library, pass in params to the XSL - correct to pass in a global value and pass in via script? Will try to write up and send in email to dita-users or oxy support.
+
+Running doc builds in jenkins - asked to look for opportunities to do parallel builds. We do 50 dos in a serial fashion now; if they are cross-linked, kind of have to be. Is there a way to parallel-ize processing pipeline? Will write this up as well.
 
 **Item 6: Backlog discussion**
 
