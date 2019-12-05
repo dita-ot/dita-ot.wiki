@@ -35,11 +35,11 @@ Open pull request based on DITA-OT Day feedback from Lief, others, about making 
 
 **Item 4: DITA-OT Day 2019**
 
-So, how did that go?
+Presentations posted: https://www.oxygenxml.com/events/2019/dita-ot_day.html
 
 **Item 5: Other topics**
 
-...
+Next meeting planned for Jan 9.
 
 **Item 6: Backlog discussion**
 
