@@ -21,9 +21,11 @@ Few things open:
 
 Suggestion: our pull request template for new features should include a section for "what documentation changes are needed for this feature". Similar: "Will this change affect backwards compatibility / overrides of DITA-OT". 
 
-**Item 4: DITA-OT Day 2019 ... or 2020?**
+Minor changes to website - slightly revised navigation with fewer menu items, better for smaller screens. Consolidating some items under sub-menus. Now have footer with links to other pages; some pages were not very discoverable, this makes that work better. Also updating underlying framework to most recent bootstrap, 4.4.1 -- in progress and looks like it should be pretty painless.
 
-...
+**Item 4: DITA-OT Day 2019**
+
+Recordings are now up from Brussels event last fall. Includes recordings from Jason Fox done the day after.
 
 **Item 5: Other topics**
 
