@@ -4,7 +4,7 @@ Major contributors to the DITA-OT project meet at the start of each build iterat
 
 ## DITA-OT 3.5 Development
 
-* [[Meeting-minutes-2019-01-09]]
+* [[Meeting-minutes-2020-01-09]]
 * [[Meeting-minutes-2019-12-05]]
 
 ## DITA-OT 3.4 Development
@@ -38,17 +38,17 @@ Attendance: a, b, c
 
 **Item 1: Any updates about prior releases?**
 
-Any patches planned or other concerns about 3.3?
+Any patches planned or other concerns about 3.4?
 
-**Item 2: DITA-OT 3.4 Development status and updates**
+**Item 2: DITA-OT 3.5 Development status and updates**
 
-3.4 project board: https://github.com/orgs/dita-ot/projects/12
+3.5 project board: https://github.com/orgs/dita-ot/projects/18
 
 **Item 3: Doc updates and plans, update on documentation call**
 
 If not covered above...
 
-**Item 4: DITA-OT Day 2019**
+**Item 4: DITA-OT Day**
 
 ...
 
