@@ -1,4 +1,4 @@
-Attendance: Robert Anderson, George Bina, Jarno Elovirta, Roger sheen, Frank Wegmann, John Pashley, Rob Richter, Guillaume Delory, Lief Erickson, Shane Taylor
+Attendance: Robert Anderson, George Bina, Jarno Elovirta, Roger Sheen, Frank Wegmann, John Pashley, Rob Richter, Guillaume Delory, Lief Erickson, Shane Taylor
 
 **Item 1: Any updates about prior releases?**
 
