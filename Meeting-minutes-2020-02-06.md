@@ -16,14 +16,20 @@ Looking for DITA 2.0 items that might be interesting, and could be doable this m
 - Change from `@domains` to `@specializations`, new values for `@chunk` could be handled with a filter that converts to old and continues with 1.3 processing
 - New support for `@outputclass` in DITAVAL
 - Could ship latest grammar files
-- New `include` element? Not sure how easy this would be
+- New `include` element? Not sure how easy this would be, to generalize from current `coderef` - the new element can include text or XML.
 - New index models
 
 Fairly simple processing changes to support modified class attributes:
 - Support changed specialization base for image map
 - Allow nested steps
 
-Would be nice if OASIS github could auto-generate and upload a plugin of doctypes. Even if they don't, we could find a way to generate it. 
+Would be nice if OASIS github could auto-generate and upload a plugin of doctypes. Even if they don't, we could find a way to generate it.
+
+Radu added several issues lately for discussion:
+- Issue with project files. Specify output folder that is relative. Expect it to be relative to the DITAMAP but it ends up relative to the Java program (created in DITA-OT folder). Jarno: way it is designed, it's supposed to work similar to what would happen if you specify the same arguments on the CLI. If you specify a relative path on CLI, path will be relative to that location. If you specify `-o` on CLI _and_ an output directory in the project file, it becomes relative to the `-o` location. Seems like path of least astonishment. Should probably continue discussion in the issue - what would make the most sense. Radu's goal: make the project file portable, so that I don't have to specify absolute location after moving. https://github.com/dita-ot/dita-ot/issues/3432
+- Other issue about XEP indexing - wasn't updated to go with changes made some years ago, so index output does not work. Stylesheet should just need minor changes. Radu has already made them, can open pull request. https://github.com/dita-ot/dita-ot/issues/3447
+- Had a request for supporting `@rotate` attribute in HTML. Need to pass it somehow so that CSS can then rotate. https://github.com/dita-ot/dita-ot/issues/3448
+- Need to update license file for ICU4J - they redid their license. Best to fix in 3.4.1 and if that doesn't get released in the next week, cherry pick it into `develop`  https://github.com/dita-ot/dita-ot/issues/3444
 
 **Item 3: Doc updates and plans, update on documentation call**
 
@@ -31,7 +37,7 @@ Roger and Lief both out; need review / input on how docs should handle CLI chang
 
 **Item 4: DITA-OT Day?**
 
-...
+Radu notes that he's already gotten one question from a past attendee about whether / when it will happen next.
 
 **Item 5: Other topics**
 
