@@ -42,16 +42,18 @@ commit:
 # add to stage
 $ git add new.file modified.file
 # commit
-$ git commit -m "Commit message"
+$ git commit -s -m "Commit message"
 ```
+
+All commits to DITA-OT Git repository must be signed. See [Signing your work](https://www.dita-ot.org/dco) for more info.
 
 See [commit message
 conventions](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html).
 In DITA-OT Git repository the first line should be
 
-`Capitalized, short (50 chars or less) summary - ID: 123456`
+> `Capitalized, short (50 chars or less) summary #123456`
 
-Where the trailing number is the SF tracker ID.
+Where the trailing number is the GitHub issue.
 
 ## Pushing commits to SF
 
