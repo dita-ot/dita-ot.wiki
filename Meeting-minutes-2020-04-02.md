@@ -1,4 +1,4 @@
-Attendance: George, Jarno, John, Kris, Radu, Roger, Shane
+Attendance: George Bina, Jarno Elovirta, John Pashley, Kris Eberlein, Radu Coravu, Roger Sheen, Shane Taylor, Robert Anderson
 
 **Item 1: Any updates about prior releases?**
 
@@ -40,7 +40,7 @@ Follow-on discussion of how you get these 2.0 doctypes to work in your local env
 
 **Item 4: DITA-OT Day**
 
-On pandemic hold
+George wonders about having an online conference this year? May be better to have either a series of webinars, or even a series of blog posts to talk about features / releases. Lots of discussion; Robert / Roger / Jarno not anxious to be the focus of an online event. 
 
 **Item 5: Other topics**
 
