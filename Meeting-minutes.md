@@ -2,6 +2,10 @@
 
 Major contributors to the DITA-OT project meet at the start of each build iteration (usually at the start of each month) to plan upcoming development. Minutes from those meetings are stored here.
 
+## DITA-OT (Next) Development
+
+* [[Meeting-minutes-2020-05-07]]
+
 ## DITA-OT 3.5 Development
 
 * [[Meeting-minutes-2020-04-02]]
@@ -41,11 +45,13 @@ Attendance: a, b, c
 
 **Item 1: Any updates about prior releases?**
 
-Any patches planned or other concerns about 3.4?
+Any patches planned or other concerns about 3.5? 
 
-**Item 2: DITA-OT 3.5 Development status and updates**
+Project board for 3.5.1: https://github.com/orgs/dita-ot/projects/22
 
-3.5 project board: https://github.com/orgs/dita-ot/projects/18
+**Item 2: DITA-OT 3.6 or 4.0 Development status and updates**
+
+Project board for next release: https://github.com/orgs/dita-ot/projects/21
 
 **Item 3: Doc updates and plans, update on documentation call**
 
