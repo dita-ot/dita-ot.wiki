@@ -16,6 +16,8 @@ Outcomes:
 
 Other issue: Jason Fox has a new issue, relative file paths failing for PDF builds, needs investigation. 
 
+Plan for 3.5.1 hot fix by our next contributor call at start of June.
+
 **Item 2: DITA-OT 3.6 or 4.0 Development status and updates**
 
 Project board for next release: https://github.com/orgs/dita-ot/projects/21
@@ -38,7 +40,9 @@ Frank: any progress on lightweight DITA support? Does not seem to have changed m
 
 **Item 3: Doc updates and plans, update on documentation call**
 
-If not covered above...
+TOC rearranged a bit for 3.5, largely based on last month's call; got input from Leif and Shane, thanks to both. As usual, when different people look at the TOC they want different things, so we can't make it Just Right for everyone. General principle: differentiate between "how to use plugins" and "how to create plugins", so that if you want to use existing stuff but not develop, you can find it more easily; if you want to develop, also dedicated spot for that.
+
+Making some progress on testing docs with Vale. Lot of errors for things flagged as spelling mistakes (for our parameter names). Could add exceptions for those, but ... there really are a lot, many are generated today but don't really want to generate a Vale exception list. Vale testing is entirely based on HTML output (it doesn't read the DITA), so things that might obviously be code-like in DITA are getting tested because there is no equivalent HTML markup for them. Roger approached them - the next release will have class-based testing, which would allow us to easily test these things.
 
 **Item 4: DITA-OT Day**
 
@@ -46,7 +50,7 @@ On pandemic hold
 
 **Item 5: Other topics**
 
-...
+Next meeting expected June 4.
 
 **Item 6: Backlog discussion**
 
