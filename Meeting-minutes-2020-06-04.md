@@ -26,9 +26,9 @@ Discussion of plugins: if toolkit is installed on Windows in Program Files, some
 
 3.5.1 will have some updates based on feedback from Lionel about XSL rewrite params. Also contains incremental fixes.
 
-Got inquiry from commercial vendor, asked if we were interested in adding their plugins to the registry. In principle we could but it needs to be publicly available, it's on them to update / maintain, etc. We would also need to make changes to accommodate open source vs commercial plugins (new field in installer). They suggested we hold off for now, would participate if they're not the only ones trying to push it.
+Got inquiry from commercial vendor, asked if we were interested in adding their plugins to the registry. In principle we could but it needs to be publicly available, it's on them to update / maintain, etc. We would also need to make changes to accommodate open source vs commercial plugins (new field in registry UI at <https://www.dita-ot.org/plugins>). They suggested we hold off for now, would participate if they're not the only ones trying to push it.
 
-John K asks about Vail for style guide checking. Hasn't been rolled out but we've done some testing. Do you know if some of the checks could be converted to Schematron? Vail docs are pretty good, rules are in YAML, that's likely what you need to parse.
+John K asks about Vale for style guide checking. Hasn't been rolled out but we've done some testing. Do you know if some of the checks could be converted to Schematron? Vale docs are pretty good, rules are in YAML, that's likely what you need to parse.
 
 **Item 4: DITA-OT Day**
 
