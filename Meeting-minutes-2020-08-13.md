@@ -1,10 +1,10 @@
-Attendance: ...
+Attendance: Jarno Elovirta, Radu Coravu, Robert Anderson, Lief Erickson, Rob Richter, John Pashley, Frank Wegmann
 
 **Item 1: Any updates about prior releases?**
 
 Any patches planned or other concerns about 3.5? 
 
-Project board for 3.5.1: https://github.com/orgs/dita-ot/projects/22
+Project board for 3.5.3: https://github.com/orgs/dita-ot/projects/25
 
 **Item 2: DITA-OT 3.6 or 4.0 Development status and updates**
 
