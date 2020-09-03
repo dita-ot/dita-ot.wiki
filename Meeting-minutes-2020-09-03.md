@@ -46,7 +46,13 @@ On pandemic hold
 
 Slack message about PDF / FOP? Like to request (link should be good until it gets bumped out by our Slack message limit): https://dita-ot.slack.com/archives/C02DW51E3/p1598827888001400
 
+Issue came up when hitting FOP limits around repeating table headers/titles across pages. Noted some oddities in DITA-OT coding (such as attribute set reflection, goes back to XSLT 1.0 and Idiom's original designs). 
 
+Radu provides a link to some extension work: https://xmlgraphics.apache.org/fop/2.3/extensions.html
+
+The stuff that isn't working in FOP probably is not working because it's hard; trying to fix it would mean learning FOP + writing something up to speed with that project (or hiring someone known to that project to fix it).
+
+Additional discussion around ideas of contributing to project, encouraging others to do so; worth checking out the closing panel discussions from DITA-OT Day conferences, where this topic regularly comes up: https://www.oxygenxml.com/events/2019/dita-ot_day.html
 
 **Item 6: Backlog discussion**
 
