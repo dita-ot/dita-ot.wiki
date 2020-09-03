@@ -18,31 +18,6 @@ Major contributors to the DITA-OT project meet at the start of each build iterat
 * [[Meeting-minutes-2020-01-09]]
 * [[Meeting-minutes-2019-12-05]]
 
-## DITA-OT 3.4 Development
-
-* [[Meeting-minutes-2019-10-03]]
-* [[Meeting-minutes-2019-09-05]]
-* [[Meeting-minutes-2019-08-01]]
-* [[Meeting-minutes-2019-07-11]]
-* [[Meeting-minutes-2019-06-06]]
-* [[Meeting-minutes-2019-05-09]]
-* [[Meeting-minutes-2019-04-04]]
-* [[Meeting-minutes-2019-03-14]]
-
-## DITA-OT 3.3 Development
-
-* [[Meeting-minutes-2019-02-07]]
-* [[Meeting-minutes-2019-01-10]]
-* [[Meeting-minutes-2018-12-06]]
-
-## DITA-OT 3.2 Development
-
-* [[Meeting-minutes-2018-10-25]]
-* [[Meeting-minutes-2018-10-04]]
-* [[Meeting-minutes-2018-09-06]]
-* [[Meeting-minutes-2018-08-09]]
-* [[Meeting-minutes-2018-07-12]]
-
 ## Meeting Minutes template
 
 Attendance: a, b, c
