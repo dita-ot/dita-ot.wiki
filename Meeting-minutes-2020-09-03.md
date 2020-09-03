@@ -1,18 +1,42 @@
-Attendance: a, b, c
+Attendance: Robert Anderson, Radu Coravu, Jarno Elovirta, Roger Sheen, Eric Sirois, John Kirkilis, John Pashley, Lief Erickson, Frank Wegmann, Greg Wait
 
 **Item 1: Any updates about prior releases?**
 
 Any patches planned or other concerns about 3.5? 
 
-Currently at 3.5.3
+Currently at 3.5.3. 3.5.4 has a few items ready, may be able to release next week: 
+https://github.com/orgs/dita-ot/projects/26
 
-**Item 2: DITA-OT 3.6 or 4.0 Development status and updates**
+Radu opened an issue yesterday related to Xerces grammar cache and memory issues - curious discussion of how cache works. Additional discussion of Java memory usage in gem-list. For both issues, asking Radu to open a pull request.
+
+**Item 2: DITA-OT 3.6 Development status and updates**
 
 Project board for next release: https://github.com/orgs/dita-ot/projects/21
 
+* Have had discussions about error checking in strict mode
+* Updates to troff plugin (which doesn't actually ship by default)
+* Finally removed "msgprefix" variable
+* Tried again to work with Saxon 10 but reporting errors so haven't made the switch yet (test cases fail). 
+* If we are planning 3.6, we shouldn't break too much; if we are planning 4.0, we could more aggressively deprecate / remove items. Given the timeline, probably better to have 3.6 this year, and plan on 4.0 next year. Hopefully next year we might be able to have an event again and help publicize. Consensus: plan on 3.6, release late November.
+
 **Item 3: Doc updates and plans, update on documentation call**
 
-If not covered above...
+- Lief's PRs
+  - Add links to DITA OT Day videos into relevant topics. Added an icon to indicate links go to video. A bit left to tweak but about ready.
+    https://github.com/dita-ot/docs/pull/304
+  - Add links to previous release notes; currently you need to click through to get to each. Also discussed taking it further with consolidated / chunked notes -- link to "everything changed in 3.x", "everything changed in 2.x", etc -- would make it easier to search for when something changed, rather than checking every individual release notes doc.
+    https://github.com/dita-ot/docs/pull/305
+- Other issues
+  - HTML to DITA conversion is not documented -- looks like this can be closed, it was resolved with an update to LWDita plugin
+    https://github.com/dita-ot/docs/issues/262
+  - Suggest adding a link to coding conventions for docs (not just xslt / java) -- Roger will take a look
+- Site plug-in
+  https://github.com/dita-ot/org.dita-ot.html/pull/10
+- Site PRs
+  - Render page description metadata - currently metadata is stripped out, which likely hurts our SEO
+    https://github.com/dita-ot/website/pull/423
+  - Add link to DITA-OT Day video
+    https://github.com/dita-ot/website/pull/424
 
 **Item 4: DITA-OT Day**
 
@@ -20,7 +44,9 @@ On pandemic hold
 
 **Item 5: Other topics**
 
-Slack message about PDF / FOP?
+Slack message about PDF / FOP? Like to request (link should be good until it gets bumped out by our Slack message limit): https://dita-ot.slack.com/archives/C02DW51E3/p1598827888001400
+
+
 
 **Item 6: Backlog discussion**
 
