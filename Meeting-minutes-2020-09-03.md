@@ -13,9 +13,9 @@ Radu opened an issue yesterday related to Xerces grammar cache and memory issues
 
 Project board for next release: https://github.com/orgs/dita-ot/projects/21
 
-* Have had discussions about error checking in strict mode
+* Have had discussions about error checking in strict mode. Resulted in several updates to XSLT module to pass error level to our logger, so that "error" in XSLT can be caught in strict mode.
 * Updates to troff plugin (which doesn't actually ship by default)
-* Finally removed "msgprefix" variable
+* Finally removed "msgprefix" variable (deprecated in about 2.1 but still had to be defined in order to use output-message templates)
 * Tried again to work with Saxon 10 but reporting errors so haven't made the switch yet (test cases fail). 
 * If we are planning 3.6, we shouldn't break too much; if we are planning 4.0, we could more aggressively deprecate / remove items. Given the timeline, probably better to have 3.6 this year, and plan on 4.0 next year. Hopefully next year we might be able to have an event again and help publicize. Consensus: plan on 3.6, release late November.
 
