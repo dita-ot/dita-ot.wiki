@@ -4,7 +4,7 @@ Attendance: Robert Anderson, Jarno Elovirta, Radu Coravu, Frank Wegmann, John Pa
 
 Any patches planned or other concerns about 3.5?
 
-3.5.4 is out. 
+3.5.4 is released. 
 
 **Item 2: DITA-OT 3.6 Development status and updates**
 
@@ -24,7 +24,28 @@ For those interested in helping with any of the above items please contact Jarno
 
 **Item 3: Doc updates and plans, update on documentation call**
 
-If not covered above...
+- Lief's PRs merged for 3.5.4 (videos & _Release Notes_ history)
+- PRs to preserve metadata waiting for review since last month
+  - Preserve page description metadata
+    https://github.com/dita-ot/org.dita-ot.html/pull/10
+  - Render page description metadata
+    https://github.com/dita-ot/website/pull/423
+- WIP for 3.6
+  - Lint docs with Vale
+    https://github.com/dita-ot/docs/pull/284
+    - Use becomes practical now that Vale can ignore content by class 
+    - Need to check status of IBM Style Guide implementation
+    - See checklist in the PR
+    - Switching tools for Git hooks, `precise-commits` no longer maintained
+      - Sample Travis scripts
+        https://medium.com/@jdkato/the-vale-workflow-3b709fa39212
+  - Format docs source files with Prettier
+    https://github.com/dita-ot/docs/pull/308
+    - Few changes due in `<coderef>` line-range references, fixed
+    - Current WIP available in deploy preview
+      https://preview-pr-308--dita-ot.netlify.app/
+  - Considering classless style frameworks for distribution docs
+    - Reduce/replace custom CSS code
 
 **Item 4: Other topics**
 
