@@ -48,10 +48,11 @@ Change added in the last few days: moved dublin core metadata generation into a 
       https://preview-pr-308--dita-ot.netlify.app/
   - Considering classless style frameworks for distribution docs
     - Reduce/replace custom CSS code
+  - Need to start considering "release highlight" reel for the eventual 3.6 docs.
 
 **Item 4: Other topics**
 
-...
+DITA 2.0 features we might want to consider? Could add a CSS token for new hardware domain and that one would be "implemented". New audio/video elements should be straightforward. Robert will check the list for others.
 
 **Item 5: Backlog discussion**
 
