@@ -24,7 +24,7 @@ For those interested in helping with any of the above items please contact Jarno
 
 Change added in the last few days: moved dublin core metadata generation into a plugin. Need to decide whether it's bundled by default (thus no change). One vote on the call for not including the DC plugin by default, because it had revealed internal author names in the DC.Creator meta tag. Will go with that plan for now; Roger will doc the method for restoring, just install the plugin.
 
-**Item 3: Doc updates and plans, update on documentation call**
+**Item 3: Doc updates and plans**
 
 - Lief's PRs merged for 3.5.4 (videos & _Release Notes_ history)
 - PRs to preserve metadata waiting for review since last month
