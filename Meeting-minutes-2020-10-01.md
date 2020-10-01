@@ -1,4 +1,4 @@
-Attendance: Robert Anderson, Jarno Elovirta, Radu Coravu, Frank Wegmann, John Pashley, Lief Erickson, Rob Richter, Roger Sheen, Greg Wait, John Kirkilis, 
+Attendance: Robert Anderson, Jarno Elovirta, Radu Coravu, Frank Wegmann, John Pashley, Lief Erickson, Rob Richter, Roger Sheen, Greg Wait, John Kirkilis
 
 **Item 1: Any updates about prior releases?**
 
@@ -16,9 +16,11 @@ Issue #3507 Ignore non-input maps after merge: current processing keeps extra ma
 
 Issue #3516 add org.xmlresolver: existing resolver works but not easy to extend, would be nice to take new one and use it in new ways. For example current doesn't give you a way to hook into phase where they read the catalog. If you want to run OT from a Jar file, you'd want to do that. But, new catalog has issues (a few bugs), also, Ant assumes that catalog support comes from the Apache resolver so we'd have to hook those together. Probably should take off the current project board, not trivial and not worth it right now. Lot of plugins use the XSLT / resolver functions of native Ant which would cause problems unless we hook them together better. 
 
-Issue #3439 In Memory Store: continued to work on this. Now the .job.xml file is also in memory, so effectively temp directory is empty. Sort of works? Not sure how to go forward. Merge as preview feature? Split into another plugin (but dev is more of a pain due to CLASSPATHs). Note: with SSDs being so fast, the performance improvement isn't huge. Will probably plan to ship as preview feature.
+Issue #3439 In Memory Store: continued to work on this. Now the .job.xml file is also in memory, so effectively temp directory is empty. Sort of works? Not sure how to go forward. Merge as preview feature? Split into another plugin (but dev is more of a pain due to CLASSPATHs). Note: with SSDs being so fast, the performance improvement isn't huge. Will probably plan to ship as preview feature. Activated by property, so could be set in a project file or on CLI. 
 
-Issue #3286 multiple input files: 
+Issue #3286 multiple input files: decision was to do first step, support multiple input topics but not multiple input maps. Pushes the "how do you handle multiple root maps" question for later. 
+
+For those interested in helping with any of the above items please contact Jarno.
 
 **Item 3: Doc updates and plans, update on documentation call**
 
