@@ -33,13 +33,13 @@ Project board for 3.5.1: https://github.com/orgs/dita-ot/projects/22
 
 Project board for next release: https://github.com/orgs/dita-ot/projects/21
 
-**Item 3: Doc updates and plans, update on documentation call**
+**Item 3: Doc updates and plans**
 
 If not covered above...
 
 **Item 4: DITA-OT Day**
 
-On pandemic hold
+Maybe in 2021...?
 
 **Item 5: Other topics**
 
