@@ -29,7 +29,7 @@ Project board for next release: https://github.com/orgs/dita-ot/projects/21
 - Gradle 6.7 upgrade?
   - Errors with docs build due to use of `${basedir}` for `args.hdr`
   - Alternatives?
-    - Solve issue with relative references
+    - Solve issue with relative references (they are longstanding so this seems difficult)
     - Anchor `args.hdr` path with something other than `${basedir}`
     - Ask Eero about updating his Gradle plug-in
     - Switch from Gradle plug-in to project files
@@ -39,10 +39,14 @@ Project board for next release: https://github.com/orgs/dita-ot/projects/21
   - Format docs source files with Prettier
     https://github.com/dita-ot/docs/pull/308
 - What would we want to emphasize as 3.6 release highlights?
+  - Parallel + in memory?
+  - DITA 2.0
 
 ## Item 4: Travis / GitHub Actions
 
-Travis beginning to throttle open source projects. 
+Travis beginning to throttle open source projects. Travis statements are a little unclear, open source projects have a limit of 1000 minutes, but not sure if that's per month, year? We've noticed major slowdowns lately, with builds that used to take 2 or 6 minutes queueing for a couple of hours. We can start migrating some of the CI jobs to GitHub Actions, which allows 2000 minutes per month. Could also reduce the number of individual commits we push (reducing number of CI builds) but that's annoying. Also: we are building both a pull request, and the merged version. Could try and reduce that but not clear if that can be done, is there a way to disable a branch build if that branch is also open as a pull request (meaning today we build the same commit twice)? Also: if I push to my fork, does that count against dita-ot minutes or my own minutes?
+
+Can try to update so the less frequent builds run on Travis, and ordinary everyday type work goes to GitHub Actions.
 
 ## Item 5: Other topics
 
