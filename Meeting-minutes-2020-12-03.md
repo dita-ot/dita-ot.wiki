@@ -39,7 +39,11 @@ Maybe in 2021...?
 
 ## Item 5: Other topics
 
-...
+Jarno has been working on an update to the PDF Plugin Generator, aiming to support 3.6. 
+
+Travis issues, and other CI ... Travis is slowing things down a lot, so need to rely less upon it; some of the release will probably hit "wait for travis" points. May want to work some of this out in the 3.6 maintenance releases, which will give us some time to prep.
+
+Update on DITA 2.0 progress. 
 
 ## Item 6: Backlog discussion
 
