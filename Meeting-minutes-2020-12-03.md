@@ -43,7 +43,8 @@ Jarno has been working on an update to the PDF Plugin Generator, aiming to suppo
 
 Travis issues, and other CI ... Travis is slowing things down a lot, so need to rely less upon it; some of the release will probably hit "wait for travis" points. May want to work some of this out in the 3.6 maintenance releases, which will give us some time to prep.
 
-Update on DITA 2.0 progress. 
+Update on DITA 2.0 progress. New key text element coming which should dramatically simplify how text is pulled from key definitions. Meeting ended unexpectedly during discussion of copy-to replacement; adding Robert's final comment here, which got cut off: 
+> copy-to never specified syntax. DITA-OT sort of adopted "name of file as if it was DITA source". I think it's critical the replacement actually specify what goes there. is it that? is it the base file name? is it an actual HTML file name, which might override your processor's output extension? etc. Regardless it should say what goes there rather than leaving implementations to guess.
 
 ## Item 6: Backlog discussion
 
