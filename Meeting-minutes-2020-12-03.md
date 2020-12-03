@@ -1,14 +1,20 @@
-Attendance: a, b, c
+Attendance: Radu, Jarno, John Pashley, John Kirkilis, Lief Erickson, Roger, Mike Temple, Frank Wegmann
 
 ## Item 1: Any updates about prior releases?
 
 Any patches planned or other concerns about 3.5? Hopefully not at this point.
 
-<!-- Project board for 3.5.1: https://github.com/orgs/dita-ot/projects/22 -->
-
 ## Item 2: DITA-OT 3.6 Development status and updates
 
 Project board for next release: https://github.com/orgs/dita-ot/projects/21
+
+Nearing release time; what's needed to finish?
+
+- Issue open about various issues with in-memory store. For a few items, in-memory store still uses temp directory URIs, but nothing is there. Likely will have to be addressed in patch. The issue https://github.com/dita-ot/dita-ot/issues/3621 has several items in it, some have been addressed, others added. Expect to close this issue, and Radu can open more specific issue(s) for remaining item(s).
+- Radu also asked about speed issue: https://github.com/dita-ot/dita-ot/issues/3568 original issue has been addressed, likely do not wish to do more on this specific ticket at this point. Concern with regressions with some potential changes, but remaining issues are largely in comments there now; maybe close issue, and if hot spots come up in 3.6 we can open issues for those specific areas.
+- Closed a couple issues earlier this week by updating some dependencies with security issues (shouldn't impact us but good to update).
+- Robert needs to take a look at the OASIS licensing info, as reported here: https://github.com/dita-ot/dita-ot/issues/3608 Radu will add additional notes to that issue. 
+- Need to polish off docs, see next section...
 
 ## Item 3: Doc updates and plans
 
@@ -23,7 +29,7 @@ Project board for next release: https://github.com/orgs/dita-ot/projects/21
   - Deploy preview available for 3.6 docs release branch:  
     https://preview-pr-320--dita-ot.netlify.app/dev/  
   - New feature highlights drafted  
-    - Need more details on what's new in latest (Oct 2020) grammar files
+    - Need more details on what's new in latest (Oct 2020) grammar files: updated audio/video, updated emphasis domain, removal of obsolete elements, addition of troubleshooting diagnostics
     - What guidance can we provide vendors on using/testing in-memory &
       parallel processing (beyond enabling the parameters)
 
