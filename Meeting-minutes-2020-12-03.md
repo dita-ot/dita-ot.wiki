@@ -1,4 +1,4 @@
-Attendance: Radu, Jarno, John Pashley, John Kirkilis, Lief Erickson, Roger, Mike Temple, Frank Wegmann
+Attendance: Radu Coravu, Jarno Elovirta, John Pashley, John Kirkilis, Lief Erickson, Roger Sheen, Mike Temple, Frank Wegmann, Robert Anderson
 
 ## Item 1: Any updates about prior releases?
 
