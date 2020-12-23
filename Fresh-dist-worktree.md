@@ -8,18 +8,24 @@ Instead, you can use the new `worktree` command to create a separate working cop
 
 From your main clone of the DITA-OT core repository, run the following command to create a new branch named `test/dist-build` from the tip of the `develop` branch and check that out to a new worktree in a sibling directory named `dita-ot.dist.worktree`:
 
-    git worktree add -b test/dist-build ../dita-ot.dist.worktree develop
+```sh
+git worktree add -b test/dist-build ../dita-ot.dist.worktree develop
+```
 
 Then initialize submodules, and run both Gradle builds:
 
-    cd ../dita-ot.dist.worktree/
-    git submodule update --init --recursive
-    ./gradlew
-    ./gradlew dist
+```sh
+cd ../dita-ot.dist.worktree/
+git submodule update --init --recursive
+./gradlew
+./gradlew dist
+```
 
 ## Clean up afterwards
 
 When you're done testing, switch back to your main clone and remove the worktree, passing the `--force` option _(required for submodules)_ and delete the extra branch:
 
-    git worktree remove ../dita-ot.dist.worktree/ --force
-    git branch --delete test/dist-build
+```sh
+git worktree remove ../dita-ot.dist.worktree/ --force
+git branch --delete test/dist-build
+```
