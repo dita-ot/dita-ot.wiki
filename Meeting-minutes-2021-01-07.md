@@ -6,7 +6,7 @@ Project board for 3.6.1: https://github.com/orgs/dita-ot/projects/28
 
 Couple of items in there now but not much. 
 
-- Pull request to uUpdate DOTX037W warning message per Radu's suggestion:
+- Pull request to uUpdate DOTX037W warning message per Radu's suggestion:  
   https://github.com/dita-ot/dita-ot/issues/3669,  
   https://github.com/dita-ot/dita-ot/pull/3670
 
@@ -32,7 +32,7 @@ Jason Fox and Docker proposal: been using plugins to test. With Travis issues ha
 
 - Build issues with recent Gradle versions
   - Can be fixed by moving settings from properties files to Gradle build
-  - Any reason to keep properties files? _(no responses)_
+  - Any reason to keep properties files? _(no responses)_  
     _(originally shared with Ant builds, no longer required for that)_
 - Considering refactoring docs CSS in Sass for extensibility
 
