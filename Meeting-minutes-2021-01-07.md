@@ -4,11 +4,17 @@ Attendance: Radu Coravu, John Pashley, Frank Wegmann, Robert Anderson, Jarno Elo
 
 Project board for 3.6.1: https://github.com/orgs/dita-ot/projects/28
 
-Couple of items in there now but not much. Radu notes this new issue that might be fixable in the patch:
-https://github.com/dita-ot/dita-ot/issues/3662
-Looks easily fixable, not sure if there will be issues around a couple of characters, like whether the ampersand or less-than is escaped.
+Couple of items in there now but not much. 
 
-Radu also suggests a way to cache RNG schemas; but this is really an enhancement to RNG which seems like it should be in a release.
+- Pull request to uUpdate DOTX037W warning message per Radu's suggestion:
+  https://github.com/dita-ot/dita-ot/issues/3669,  
+  https://github.com/dita-ot/dita-ot/pull/3670
+
+- Radu notes this new issue that might be fixable in the patch:
+  https://github.com/dita-ot/dita-ot/issues/3662  
+  Looks easily fixable, not sure if there will be issues around a couple of characters, like whether the ampersand or less-than is escaped.
+
+- Radu also suggests a way to cache RNG schemas; but this is really an enhancement to RNG which seems like it should be in a release.
 
 ## Item 2: DITA-OT 3.Next Development status and updates
 
@@ -24,7 +30,11 @@ Jason Fox and Docker proposal: been using plugins to test. With Travis issues ha
 
 ## Item 3: Doc updates and plans
 
-If not covered above...
+- Build issues with recent Gradle versions
+  - Can be fixed by moving settings from properties files to Gradle build
+  - Any reason to keep properties files? _(no responses)_
+    _(originally shared with Ant builds, no longer required for that)_
+- Considering refactoring docs CSS in Sass for extensibility
 
 ## Item 4: DITA-OT Day
 
