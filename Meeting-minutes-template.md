@@ -14,6 +14,8 @@ Project board for next release: https://github.com/orgs/dita-ot/projects/27
 
 If not covered above...
 
+<!-- From Feb: knowledge graph / FAQ -->
+
 ## Item 4: DITA-OT Day
 
 Maybe in 2021...?
