@@ -2,13 +2,13 @@ Attendance: a, b, c
 
 ## Item 1: Any updates about prior releases?
 
-Any patches planned or other concerns about 3.5? 
+Any patches planned or other concerns about 3.6? 
 
-<!-- Project board for 3.5.1: https://github.com/orgs/dita-ot/projects/22 -->
+<!-- Project board for 3.6.1: https://github.com/orgs/dita-ot/projects/28 -->
 
-## Item 2: DITA-OT 3.6 Development status and updates
+## Item 2: DITA-OT 3.Next Development status and updates
 
-Project board for next release: https://github.com/orgs/dita-ot/projects/21
+Project board for next release: https://github.com/orgs/dita-ot/projects/27
 
 ## Item 3: Doc updates and plans
 
