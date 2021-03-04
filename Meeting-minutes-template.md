@@ -18,7 +18,7 @@ If not covered above...
 
 ## Item 4: DITA-OT Day
 
-Maybe in 2021...?
+Maybe in 2022...?
 
 ## Item 5: Other topics
 
