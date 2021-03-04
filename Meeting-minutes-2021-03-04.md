@@ -1,4 +1,4 @@
-Attendance: Mike Temple, Radu Coravu, John Pashley, Robert Anderson, Frank Wegmann, Zoe, Roger Sheen, Greg Wait, Jarno, Lief Erickson, Joe Williams, John Kirkilis
+Attendance: Mike Temple, Radu Coravu, John Pashley, Rob Richter, Robert Anderson, Frank Wegmann, Zoe Lawson, Roger Sheen, Greg Wait, Jarno, Lief Erickson, Joe Williams, John Kirkilis
 
 ## Item 1: Any updates about prior releases?
 
