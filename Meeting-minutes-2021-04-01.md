@@ -35,12 +35,25 @@ Few thoughts:
 * How comprehensive is it? If only a subset of the features, might not be used as much. Answer: it has the full capabilities of the plugin generator.
 * Not sure how many people know about or use the registry, certainly more likely to be noticed if in the bundle + in the release notes.
 
-A few problems that have come up:
-* What to do with support for Antenna House / RenderX? Jarno doesn't have a license for either so cannot test. We ship with FOP. If we bundle this plugin + bundle FOP then the tool should probably target FOP. Antenna House probably steers more customers to their PDF5 plugin. Implementation is already there for some specific items and won't be removed, but going forward, do we want to invest in features that only AH supports; probably not able to do that now. The basic stuff is common to all 3 anyway so focusing on the basic is probably the best approach.
+A few problems that have come up. What to do with support for Antenna House / RenderX? Jarno doesn't have a license for either so cannot test. We ship with FOP. If we bundle this plugin + bundle FOP then the tool should probably target FOP. Antenna House probably steers more customers to their PDF5 plugin. Implementation is already there for some specific items and won't be removed, but going forward, do we want to invest in features that only AH supports; probably not able to do that now. The basic stuff is common to all 3 anyway so focusing on the basic is probably the best approach.
+
+PDF2 is rather opinionated, sets all kinds of things. This builds on top of PDF2. What should the output be if you don't set (for example) a font size for heading 1? Options:
+* Use the PDF2 default
+* Have this plugin set its own (configurable) default
+* Throw an error
+When this same code is used in the UI version of the generator, it has a default for everything; there are no holes. So, it never defaults back to PDF2. But we don't want to force people to write 200 lines of JSON, setting every value. So, what to do? Defaults for PDF2 are not that pretty either, which is why so many people want to change them. Principle of least surprise seems to say, use PDF2 default. 
+
+One alternative suggested, could have the default be that it sets everything, but first entry in the JSON could alternately be "extends default PDF". Which suggests having configurations that extend other configurations which is likely a version 2 thing.
+
+Could also update the UI to generate the JSON rather than a plugin...
 
 ## Item 5: Other topics
 
 Update on DITA 2.0: activity picking up in the last couple weeks, grammar files at OASIS now up to date with approved proposals. Question: they are still beta versions, if we update in DITA-OT distro, should that be in a hotfix or in `develop`?
+
+They are technically backwards incompatible, though you would have to already have your own configured document type on top of 2.0; those would need to add the new alternate title domain.
+
+Seems safe to update, given that this is clearly a pre-release version and can only impact documents using the DITA 2.0 beta. 
 
 ## Item 6: Backlog discussion
 
