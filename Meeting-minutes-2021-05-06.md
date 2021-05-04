@@ -26,6 +26,7 @@ Maybe in 2022...?
 ## Item 5: Other topics
 
 * Update on DITA 2.0 progress: vote next week (probably) on replacement for copy-to
+* OASIS webinar coming up on DITA 2.0, meant for vendors to understand what's coming
 
 ## Item 6: Backlog discussion
 
