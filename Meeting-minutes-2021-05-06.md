@@ -13,7 +13,8 @@ Project board for next release: https://github.com/orgs/dita-ot/projects/27
 
 ## Item 3: Doc updates and plans
 
-If not covered above...
+* Netlify pull request previews failing, related to github action somehow, needs debugging
+* Updated homebrew topic with minor changes on installation location, reflect latest mac changes, and homebrew on linux
 
 <!-- From Feb: knowledge graph / FAQ -->
 
