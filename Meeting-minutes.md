@@ -4,6 +4,7 @@ Major contributors to the DITA-OT project meet at the start of each build iterat
 
 ## DITA-OT 3.Next Development
 
+* [[Meeting-minutes-2021-07-01]]
 * [[Meeting-minutes-2021-06-03]]
 * [[Meeting-minutes-2021-05-06]]
 * [[Meeting-minutes-2021-04-01]]
