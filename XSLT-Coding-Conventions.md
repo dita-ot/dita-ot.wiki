@@ -135,9 +135,10 @@ you may want to keep these practices in mind:
     XPath.
     
     Bad:
-    
-        *[contains(@class,' topic/xref ')][@type='fn']
-
+    ```xpath
+    *[contains(@class,' topic/xref ')][@type='fn']
+    ```
     Good:
-    
-        *[contains(@class, ' topic/xref ')][@type = 'fn']
+    ```xpath
+    *[contains(@class, ' topic/xref ')][@type = 'fn']
+    ```
