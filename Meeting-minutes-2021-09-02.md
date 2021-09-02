@@ -1,4 +1,4 @@
-Attendance: Robert Anderson, Jarno Elovirta, Radu Coravu, Julien Lacour, Roger Sheen, Lief Erickson, John Pashley, Frank Wegmann, Aarom DaMommio, Mitch Abramson
+Attendance: Robert Anderson, Jarno Elovirta, Radu Coravu, Julien Lacour, Roger Sheen, Lief Erickson, John Pashley, Frank Wegmann, Aaron DaMommio, Mitch Abramson
 
 ## Item 1: Any updates about prior releases?
 
@@ -18,22 +18,22 @@ Project board for next release: https://github.com/orgs/dita-ot/projects/27
 
 ## Item 3: Doc updates and plans
 
-Main issue right now is the gradle build issue.
+Main issue right now is the Gradle build issue.
 
-May have to refactor docs code a bit, the prettier XML plugin we use has been merged into the overall project. But overall project doesn't like config options. So some of our options have gone away, need to update to accommodate (for example, we say no space before / in empty elements). Will also update the Oxygen project files to match the new format.
+May have to refactor docs code a bit, the [Prettier](https://prettier.io) [XML plugin](https://github.com/prettier/plugin-xml) we use has been merged into the overall project. But overall project doesn't like config options. So some of our options have gone away, need to update to accommodate (for example, we say [no space before / in empty elements](https://github.com/prettier/plugin-xml/issues/11)). Will also update the Oxygen project files to match the new format.
 
-re: prettier, extended side conversation about using something like prettier for our XSLT code base. Everyone who speaks up on the call expresses frustration with the current code, which has wildly inconsistent spacing (for historical reasons, different tools used to write it, code like PDF2 that was contributed with much bigger indents, etc). A change to make it all consistent would mean anyone who tests their overrides using a diff to the code base would have trouble, at least for that release. Something to consider for a 4.0 release but not on a point release.
+re: Prettier, extended side conversation about using something like Prettier for our XSLT code base. Everyone who speaks up on the call expresses frustration with the current code, which has wildly inconsistent spacing (for historical reasons, different tools used to write it, code like PDF2 that was contributed with much bigger indents, etc). A change to make it all consistent would mean anyone who tests their overrides using a diff to the code base would have trouble, at least for that release. Something to consider for a 4.0 release but not on a point release.
 
 <!-- From Feb: knowledge graph / FAQ -->
 
 ## Item 4: Other topics
 
 Follow-up from last meeting:
-* https://github.com/dita-ot/dita-ot/pull/3770 -- still not fully resolved, some discussion in ticket. Think we should just go for it. Large part of the hesitation comes from the concern about use of gen-user-* stubs, those have been around since DITA-OT 1.0 and have never been documented; we have documented alternate ways to do all of the things suggested in comments, so suggest marking those deprecated in 3.7. Will handle as separate PR.
+* https://github.com/dita-ot/dita-ot/pull/3770 -- still not fully resolved, some discussion in ticket. Think we should just go for it. Large part of the hesitation comes from the concern about use of `gen-user-*` stubs, those have been around since DITA-OT 1.0 and have never been documented; we have documented alternate ways to do all of the things suggested in comments, so suggest marking those deprecated in 3.7. Will handle as separate PR.
 * https://github.com/dita-ot/website/pull/545#discussion_r697900990 -- see ticket for discussion, having trouble including SVG externally; if we can't get that working, consensus on just pulling it inline
 
 ## Item 5: Backlog discussion
 
-Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
+Project boards: https://github.com/orgs/dita-ot/projects/
 
 Time to go through pull requests, issues tracker, determine how to handle open issues.
