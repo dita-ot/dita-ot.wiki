@@ -18,7 +18,9 @@ If not covered above...
 
 ## Item 4: Other topics
 
-...
+Follow-up from last meeting:
+* https://github.com/dita-ot/dita-ot/pull/3770
+* https://github.com/dita-ot/website/pull/545#discussion_r697900990
 
 ## Item 5: Backlog discussion
 
