@@ -15,9 +15,9 @@ git worktree add -b test/dist-build ../dita-ot.dist.worktree develop
 Then initialize submodules, and run both Gradle builds:
 
 ```sh
-cd ../dita-ot.dist.worktree/
-git submodule update --init --recursive
-./gradlew
+cd ../dita-ot.dist.worktree/ &&\
+git submodule update --init --recursive &&\
+./gradlew &&\
 ./gradlew dist
 ```
 
@@ -26,6 +26,6 @@ git submodule update --init --recursive
 When you're done testing, switch back to your main clone and remove the worktree, passing the `--force` option _(required for submodules)_ and delete the extra branch:
 
 ```sh
-git worktree remove ../dita-ot.dist.worktree/ --force
+git worktree remove ../dita-ot.dist.worktree/ --force &&\
 git branch --delete test/dist-build
 ```
