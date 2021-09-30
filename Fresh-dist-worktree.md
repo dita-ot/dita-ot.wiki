@@ -23,9 +23,14 @@ git submodule update --init --recursive &&\
 
 ## Clean up afterwards
 
-When you're done testing, switch back to your main clone and remove the worktree, passing the `--force` option _(required for submodules)_ and delete the extra branch:
+When you're done testing:
+
+1. Switch back to your main clone 
+2. Remove the worktree, passing the `--force` option _(required for submodules)_
+3. Delete the extra branch
 
 ```sh
+cd - &&\
 git worktree remove ../dita-ot.dist.worktree/ --force &&\
 git branch --delete test/dist-build
 ```
