@@ -16,6 +16,8 @@ If not covered above...
 
 Minor grammar update in the last month, PR created today to update release. Just making a new attribute on the new `titlealt` element required that was already required by spec text (but not by grammar).
 
+DITA 2.0 spec reviews going (within TC).
+
 ## Item 5: Other topics
 
 ...
