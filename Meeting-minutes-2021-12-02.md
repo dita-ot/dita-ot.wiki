@@ -10,7 +10,7 @@ Project board for next release: https://github.com/orgs/dita-ot/projects/27
 
 ## Item 3: Doc updates and plans
 
-If not covered above...
+What to highlight in release notes?
 
 ## Item 4: DITA 2.0
 
