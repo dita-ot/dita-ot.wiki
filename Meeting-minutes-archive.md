@@ -4,6 +4,25 @@ Archived minutes from DITA-OT Contributor calls are grouped by the release under
 
 Recent minutes covering development of the current release are at [[Meeting-minutes]].
 
+## DITA-OT 3.6 Development
+
+* [[Meeting-minutes-2020-12-03]]
+* [[Meeting-minutes-2020-11-05]]
+* [[Meeting-minutes-2020-10-01]]
+* [[Meeting-minutes-2020-09-03]]
+* [[Meeting-minutes-2020-08-13]]
+* [[Meeting-minutes-2020-07-02]]
+* [[Meeting-minutes-2020-06-04]]
+* [[Meeting-minutes-2020-05-07]]
+
+## DITA-OT 3.5 Development
+
+* [[Meeting-minutes-2020-04-02]]
+* [[Meeting-minutes-2020-03-12]]
+* [[Meeting-minutes-2020-02-06]]
+* [[Meeting-minutes-2020-01-09]]
+* [[Meeting-minutes-2019-12-05]]
+
 ## DITA-OT 3.4 Development
 
 * [[Meeting-minutes-2019-10-03]]
