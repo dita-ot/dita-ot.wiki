@@ -31,6 +31,7 @@ Time to break things? Time to break things! What might we do that is backwards i
 * Will remove things that have been marked deprecated (some for years)
 * Consider upgrading version of Java
 * Consider removing customization directories, possibly adding in the new yaml template plugin as improvement
+* Also consider a similar templating language for HTML
 * Would like to rework how "skip" properties work: https://github.com/dita-ot/dita-ot/issues/3845
 * Might want to switch html5 to use `preprocess2` rather than `preprocess`
 * See what we can do to improve logging, make it more human-readable and less ant-ish
