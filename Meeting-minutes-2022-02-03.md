@@ -28,7 +28,11 @@ Project board for next release: https://github.com/orgs/dita-ot/projects/29
 
 ## Item 3: Doc updates and plans
 
-If not covered above...
+Not a lot of updates since 3.7 released. Have a pull request from Stefan, suggests an update around adding strings files - sharing custom string files between languages. (Usually have one file per language, he has a case where some strings are customized but used across all languages.) So update shows how to (for example) have Icelandic pull from both some common added strings and from some Icelandic items.
+
+Lief has been tracking down an old docs build error on Windows related to coderef to a CSS. Traced to typographic quote characters that we use for abbreviations / acronyms in glossary -- we use CSS before/after pseudo-classes -- those characters failed. Could be related to different default character set on Windows. Could update in DITA-OT 4.0 so that we enforce a default of UTF-8, have to specify if want something different.
+
+Another doc issue, had navtitle errors when using `chunk="to-content"` -- need to follow up.
 
 <!-- From Feb: knowledge graph / FAQ -->
 
@@ -39,6 +43,8 @@ Still in the future...
 ## Item 5: Other topics
 
 Discussion of closed RNG issue, has not been fixed: https://github.com/dita-ot/dita-ot/issues/3253
+
+Discussion of missing file not failing strict mode: https://github.com/dita-ot/dita-ot/issues/3858 -- probably not expected behavior. It was not implemented in a really exhaustive way (testing every type of error to ensure it fails), but this one sounds like a bug. Could try to fix in 3.7.1.
 
 ## Item 6: Backlog discussion
 
