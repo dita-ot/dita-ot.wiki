@@ -23,15 +23,17 @@ git submodule update --init --recursive &&\
 
 ## Review distribution build results
 
-When the command sequence above completes, you'll find the results in the `/dita-ot.dist.worktree/` folder under `build/tmp/dist/`.
+When the command sequence above completes, you'll find the results in the  
+`dita-ot.dist.worktree/` folder under `build/tmp/dist/`.
 
-The contents of this folder are also compressed to a zip archive under `dita-ot.dist.worktree/build/distributions/`.
+The contents of this folder are also compressed to a zip archive  
+under `dita-ot.dist.worktree/build/distributions/`.
 
 ## Clean up afterwards
 
 When you're done testing:
 
-1. Switch back to your main clone 
+1. Switch back to your main clone
 2. Remove the worktree, passing the `--force` option _(required for submodules)_
 3. Delete the extra branch
 
