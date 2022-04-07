@@ -1,4 +1,4 @@
-Attendance: 
+Attendance: Stefan Eike, Jarno Elovirta, Radu Coravu, John Pashley, Robert Anderson, Lief Erickson, Chris Papademetrious
 
 ## Item 1: Any updates about prior releases?
 
