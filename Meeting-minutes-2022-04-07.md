@@ -40,7 +40,7 @@ Looks like CIDM may still be planning on an event in Budapest, but unclear - Bud
 
 Thanks from Chris to Jarno for project file updates. Some discussion of project file schema - it does not actually have a versioned schema, so (for example) if editing in Oxygen it won't know if you are targeting 3.7 (where this new stuff will not work) or 4.0 (where it will)
 
-Discussion of project dependencies and the difficulties around them ... something like the "depend" list in an Ant target, a project file might depend on another deliverable
+Discussion of project dependencies and the difficulties around them ... something like the "depend" list in an Ant target, a project file might depend on another deliverable. One of the difficulties here is that project files are available in xml, json, and yaml; the Ant "depends" attribute is relatively straightforward idea in XML but translating that to json/yaml starts to get messy.
 
 ## Item 6: Backlog discussion
 
