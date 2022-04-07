@@ -44,6 +44,12 @@ Discussion of project dependencies and the difficulties around them ... somethin
 
 John notes - they generate project files which are then submitted to dita-ot.
 
+Info about preprocessor Chris is using: https://blog.oxygenxml.com/topics/preprocessing_ditaot_project_files.html
+
+### Github discussions
+
+Github has a feature for discussions that we could use. Would like to try it out for support type content. Don't want issues in issue-tracker where people just want help. Right now we have some activity in Slack, which is not accessible to people outside of Slack, and will disappear in a few months. Github discussions are accessible to anyone and can be crawled by search engines. Also keeps the discussion close to the code and issue tracker, easy to link them. Can also mark a discussion item as "answered".
+
 ## Item 6: Backlog discussion
 
 Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
