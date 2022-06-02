@@ -18,6 +18,7 @@ Project board for next release: https://github.com/orgs/dita-ot/projects/29
 * Saxon update still pending, changed how it bundles XML catalog library and is proving to be tricky. Still have to support old Ant catalog construct, which relies on the old XML catalog. 
 * FOP - should be able to update. 
 * Do we want to introduce more conventions around code formatting? Github does have a way to say "when comparing changes, ignore this commit" which will help with comparisons to the past. One maybe larger concern, if we still have patches coming in to 3.7, those will become really hard to follow. So should we reformat late? Yes: want to do late in release cycle for this reason. If we have patches after the pretty-print, we'd need to run that same pretty-print on the hotfix branch before merging back to develop. No rush to implement this though. Also need to ensure the Java style is good, and works with the IDEs used by our devs. Also have some nervousness about XSLT, aware that auto-indenting can really mess up the complex XPATH we have, or throw off `xsl:text` elements by adding spaces that throw off output.
+* Talked last time about DITA-OT Project File collections - anything that can help with that effort? Jarno's main concern is that it adds a lot of complexity / overhead to something that was intended to be quite simple. Don't really want to start implementing until we know for sure how it should work. Chris: could call it a "deliverable set" rather than "collection", which makes the deliverable option usable. 
 
 ## Item 3: Doc updates and plans
 
