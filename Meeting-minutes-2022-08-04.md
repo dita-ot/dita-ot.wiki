@@ -1,8 +1,12 @@
-Attendance: a, b, c
+Attendance: Radu Coravu, Jarno Elovirta, John Pashley, Robert Anderson, Chris Papademetrious
 
 ## Item 1: Any updates about prior releases?
 
-Patches planned or other concerns about 3.7? 
+3.7.3 should be prepped soon, Radu has submitted a lot of pull requests for various items Oxygen has found.
+
+There's also a pull request against lwdita but not expecting to bump that plugin version in 3.7.3
+
+Discussion of a new issue, chunking step loses namespaces - fix is likely more complicated than just turning on a switch to preserve it. Robert needs to open an item for tracking.
 
 <!-- Project board for 3.7.1: https://github.com/orgs/dita-ot/projects/30 -->
 
