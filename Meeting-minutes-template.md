@@ -16,9 +16,9 @@ If not covered above...
 
 <!-- From Feb: knowledge graph / FAQ -->
 
-## Item 4: DITA-OT Gathering
+## Item 4: DITA-OT Day 2022
 
-Still in the future...
+Rotterdam discussion
 
 ## Item 5: Other topics
 
