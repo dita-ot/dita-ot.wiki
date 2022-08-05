@@ -33,6 +33,8 @@ Question from Frank about content that is only located in Slack, is there any po
 
 Discussed a couple months ago and was already the goal, but more so now that Slack free accounts like DITA-OT will begin archiving all messages after 90 days.
 
+Discussion of lwdita -- unfortunately little focus on this plugin right now, Jarno is the sole developer working on it / evaluating pull requests and his focus is more on DITA-OT 4.0 features. Difficult to get updates to lwdita without other developers involved.
+
 ## Item 6: Backlog discussion
 
 Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
