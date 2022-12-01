@@ -2,11 +2,11 @@ Attendance: a, b, c
 
 ## Item 1: Any updates about prior releases?
 
-Patches planned or other concerns about 3.7? 
+Patches planned or other concerns about 4.0? 
 
-<!-- Project board for 3.7.1: https://github.com/orgs/dita-ot/projects/30 -->
+<!-- Project board for 4.0.1: https://github.com/orgs/dita-ot/projects/37 -->
 
-## Item 2: DITA-OT 4.0 Development status and updates
+## Item 2: DITA-OT 4.1 Development status and updates
 
 Project board for next release: https://github.com/orgs/dita-ot/projects/29
 
@@ -16,15 +16,11 @@ If not covered above...
 
 <!-- From Feb: knowledge graph / FAQ -->
 
-## Item 4: DITA-OT Day 2022
-
-Rotterdam discussion
-
-## Item 5: Other topics
+## Item 4: Other topics
 
 ...
 
-## Item 6: Backlog discussion
+## Item 5: Backlog discussion
 
 Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
 
