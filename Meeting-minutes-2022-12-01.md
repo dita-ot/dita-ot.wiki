@@ -6,7 +6,9 @@ Status and plans around 4.0.1: https://github.com/orgs/dita-ot/projects/37
 
 ## Item 2: DITA-OT 4.1 Development status and updates
 
-...
+Project board: https://github.com/orgs/dita-ot/projects/36/
+
+Ops board: https://github.com/orgs/dita-ot/projects/39
 
 ## Item 3: Doc updates and plans
 
