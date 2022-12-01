@@ -28,7 +28,11 @@ If not covered above...
 
 ## Item 4: DITA-OT Day 2022 follow-up
 
-Rotterdam discussion
+* John K - went to Nokia headquarters after the conference. Met with open source evangelist, discussed ways to help out. Several potential ideas to help out with testing, fixing, adding unit tests, validating rendered output, etc. Look at other open source projects to see what they do to get new people interested, contributing, passionate about the project. Some more formal structure might make it easier for corporations to understand / consider supporting.
+* Chris would love to see something more official for a contribution path
+* The most active developers today are still doing it as part-time / hobby work, which makes it difficult to think about setting up a foundation - a lot of work just to do that. But without it, we have the issue that some people / companies don't view it as a thing to contribute to.
+* Kris notes that there has been discussion of a foundation for DITA, but it would stand outside of OASIS so could cover both spec editors and dita-ot contributors (and potentially other community efforts).
+
 
 ## Item 5: Other topics
 
