@@ -1,4 +1,4 @@
-Attendance: Robert Anderson, Frank Wegmann, John Kirkilis, Jarno Elovirta, Radu Coravu, Roger Sheen, John Pashley, Julien Lacour, Lief Erickson
+Attendance: Robert Anderson, Frank Wegmann, John Kirkilis, Jarno Elovirta, Radu Coravu, Roger Sheen, John Pashley, Julien Lacour, Lief Erickson, Will MacLean, Chris Papademetrious
 
 ## Item 1: Any updates about prior releases?
 
@@ -20,6 +20,8 @@ Jarno continuing to make progress on items like PDF theme
 
 Radu notes - there is a new pull request to add logging for project files, would like a review: https://github.com/dita-ot/dita-ot/pull/4100
 
+Chris P also notes - has a few pull quests open and would like a review - 4093, 4089, 3968, 3955
+
 Ops board: https://github.com/orgs/dita-ot/projects/39
 
 ## Item 3: Doc updates and plans
@@ -28,7 +30,9 @@ Got pull request from Mark Giffin, hoping for updates on how to scope extension 
 
 ## Item 4: Project funding
 
-John Kirkilis had an email exchange with Kris E about this, based on her older dita-ot day presentation on the subject. 
+John Kirkilis had an email exchange with Kris E about this, based on her older dita-ot day presentation on the subject. Kris has been interested in a DITA foundation that could potentially support both. John researched existing foundations that have projects, like Eclipse / Apache, but you have to do things their way. Or, we look into creating our own. We're not a startup project that needs the "startup / getting started" type help. John will continue looking into this, at some point will probably create a proposal, hope evolve it into something that results in help. Funding project, training, whatever else is needed to help adoption, promotion, etc.
+
+Roger notes - admin overhead of creating a foundation is really what's kept us from doing this, particularly the added complexity if it needs to cover both project and spec. That's what has slowed it in the past, doesn't have to be a barrier. Couple of lighter weight options have appeared more recently. One is github sponsors - particularly for enterprise users, and lets you pay a company / get receipt. So that avoids a foundation or hiring of project lawyers. Another option: Open Collective, basically a platform for fiscal hosting, they take a cut but let you use it so that you don't have to do all the foundation work on your own. Have a couple hosts, one US based, then Open Source Collective which is directly for worldwide open source projects. Any org on github that has noticeable number of contributors / starts / active project is waved in. Then there's the Open Collective Europe, for european charities, slightly different focus so might not be good. These types of orgs might let the org hold rights to dita-ot.org domain, for example. Don't know how well any of those would work for DITA specification though.
 
 ## Item 5: Backlog discussion
 
