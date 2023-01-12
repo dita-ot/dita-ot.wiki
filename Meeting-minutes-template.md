@@ -2,9 +2,9 @@ Attendance: a, b, c
 
 ## Item 1: Any updates about prior releases?
 
-Patches planned or other concerns about 4.0? 
+Patches planned or other concerns about 4.0?
 
-<!-- Project board for 4.0.1: https://github.com/orgs/dita-ot/projects/37 -->
+<!-- Project board for 4.0.1: https://github.com/orgs/dita-ot/projects/40 -->
 
 ## Item 2: DITA-OT 4.1 Development status and updates
 
