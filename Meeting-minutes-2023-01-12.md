@@ -14,17 +14,21 @@ John K notes that there is an issue with metadata in submaps getting lost - Robe
 
 Project board for next release: https://github.com/orgs/dita-ot/projects/36
 
+Robert merged syntax updates, so OASIS markup from 1.3 and 2.0 is handled consistently
+
+Jarno continuing to make progress on items like PDF theme
+
+Radu notes - there is a new pull request to add logging for project files, would like a review: https://github.com/dita-ot/dita-ot/pull/4100
+
 Ops board: https://github.com/orgs/dita-ot/projects/39
 
 ## Item 3: Doc updates and plans
 
-If not covered above...
+Got pull request from Mark Giffin, hoping for updates on how to scope extension points: https://github.com/dita-ot/docs/pull/452
 
-<!-- From Feb: knowledge graph / FAQ -->
+## Item 4: Project funding
 
-## Item 4: Other topics
-
-...
+John Kirkilis had an email exchange with Kris E about this, based on her older dita-ot day presentation on the subject. 
 
 ## Item 5: Backlog discussion
 
