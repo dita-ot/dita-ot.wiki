@@ -8,7 +8,9 @@ Patches planned or other concerns about 4.0?
 
 ## Item 2: DITA-OT 4.1 Development status and updates
 
-Project board for next release: https://github.com/orgs/dita-ot/projects/29
+Project board for next release: https://github.com/orgs/dita-ot/projects/36
+
+Ops board: https://github.com/orgs/dita-ot/projects/39
 
 ## Item 3: Doc updates and plans
 
