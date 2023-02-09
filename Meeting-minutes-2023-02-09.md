@@ -43,8 +43,11 @@ Continuing funding discussion: last time, tried to outline some options.
 * Github has an option to sponsor open source projects
 * Have also looked at open collective, many open source projects going this route
 
-Chris, John, and Aaron discussing metadata cascades. Chris had pull request open that was closed: https://github.com/dita-ot/dita-ot/pull/4115
-There remains an issue for how metadata propogates: https://github.com/dita-ot/dita-ot/pull/4105
+Chris, John, and Aaron discussing metadata cascades. 
+* Chris had pull request open that was closed: https://github.com/dita-ot/dita-ot/pull/4115
+* There remains an issue for how metadata propogates: https://github.com/dita-ot/dita-ot/pull/4105
+* Closed ticket because realized it had a bug in it -- the include function runs twice, before/after keys. Need to look more closely.
+* Spec language around this cascade is being ironed out for 2.0 right now -- if these pull requests are going to modify the actual cascade result, would prefer to merge only after that language is done, so we know the updates are compatible with what is coming
 
 ## Item 5: Backlog discussion
 
