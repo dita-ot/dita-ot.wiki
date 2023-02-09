@@ -1,8 +1,15 @@
-Attendance: a, b, c
+Attendance: Robert Anderson, Lief Erickson, Radu Coravu, Jarno Elovirta, John Pashley, Frank Wegmann, Roger Sheen, Chris Papademetrious, John Kirkilis
 
 ## Item 1: Any updates about prior releases?
 
 4.0.2 project board: https://github.com/orgs/dita-ot/projects/40
+
+Reminder that Chris needs review for 4 open tickets:
+
+* https://github.com/dita-ot/dita-ot/pull/3955
+* https://github.com/dita-ot/dita-ot/pull/3968
+* https://github.com/dita-ot/dita-ot/pull/4089
+* https://github.com/dita-ot/dita-ot/pull/4093
 
 ## Item 2: DITA-OT 4.1 Development status and updates
 
