@@ -4,6 +4,10 @@ Attendance: Robert Anderson, Lief Erickson, Radu Coravu, Jarno Elovirta, John Pa
 
 4.0.2 project board: https://github.com/orgs/dita-ot/projects/40
 
+Draft release notes: https://preview-pr-457--dita-ot.netlify.app/dev/release-notes/#v4.0.2
+
+Radu has one more open pull request on the hotfix branch (conref not resolved in ditamap titles). Jarno will try to look at it this week. 
+
 Reminder that Chris needs review for 4 open tickets:
 
 * https://github.com/dita-ot/dita-ot/pull/3955
