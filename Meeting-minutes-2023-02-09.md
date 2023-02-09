@@ -21,6 +21,14 @@ Project board for next release: https://github.com/orgs/dita-ot/projects/36
 
 Ops board: https://github.com/orgs/dita-ot/projects/39
 
+Discussion of recent OASIS work around relationship tables - removing the "resolve mapref and move relationship tables up" part of the spec. This was problematic when key scopes were introduced. New language simply allows you to keep relationship tables where they are in the hierarchy, even though reltable is only allowed at top level in source map. Hope is this makes scoped key processing simpler. Jarno suggests we could do this and still after key resolution / before maplink or during clean-map, move all the relationship tables up to top level, so anyone with extensions still finds them at the expected spot.
+
+Jarno doing refactoring work around Java code. Discussion about git blame - would like to ignore reformatting commits when looking at history. Would be nice to have something like Prettier with Java code, some standard linting rules for consistency.
+
+Eliot has raised issues about problems with chunk=to-content in preprocess2:
+* https://github.com/dita-ot/dita-ot/issues/4063
+* https://github.com/dita-ot/dita-ot/issues/4064
+
 ## Item 3: Doc updates and plans
 
 If not covered above...
