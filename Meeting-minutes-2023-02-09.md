@@ -29,9 +29,11 @@ Eliot has raised issues about problems with chunk=to-content in preprocess2:
 * https://github.com/dita-ot/dita-ot/issues/4063
 * https://github.com/dita-ot/dita-ot/issues/4064
 
+A nice goal for 4.1 would be bulking up preprocess2. 
+
 ## Item 3: Doc updates and plans
 
-If not covered above...
+Release notes ready for review with 4.0.2
 
 <!-- From Feb: knowledge graph / FAQ -->
 
