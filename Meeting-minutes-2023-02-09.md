@@ -39,7 +39,12 @@ Release notes ready for review with 4.0.2
 
 ## Item 4: Other topics
 
-...
+Continuing funding discussion: last time, tried to outline some options. 
+* Github has an option to sponsor open source projects
+* Have also looked at open collective, many open source projects going this route
+
+Chris, John, and Aaron discussing metadata cascades. Chris had pull request open that was closed: https://github.com/dita-ot/dita-ot/pull/4115
+There remains an issue for how metadata propogates: https://github.com/dita-ot/dita-ot/pull/4105
 
 ## Item 5: Backlog discussion
 
