@@ -14,11 +14,9 @@ Ops board: https://github.com/orgs/dita-ot/projects/39
 
 If not covered above...
 
-<!-- From Feb: knowledge graph / FAQ -->
-
 ## Item 4: Other topics
 
-...
+Schema support for markdown parser: https://github.com/jelovirt/org.lwdita/pull/141 
 
 ## Item 5: Backlog discussion
 
