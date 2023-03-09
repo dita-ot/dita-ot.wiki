@@ -56,11 +56,6 @@ LwDITA
     - contains `context` with `id`/`input`/`profile`, `output`, & `publication`
   - Publication is effectively "type of output" (like "Draft PDF")
     - contains `transtype`, parameters, and optional additional `profile`
-- Updating website JS dependencies
-  - Things broke last year when updating Babel or jQuery
-  - Shall we tell Dependabot to ignore those?
-  - OK to bump others?
-- DeltaXML working on new plug-in, add to vendor listing when ready
 
 ## Item 4: Other topics
 
