@@ -56,6 +56,7 @@ LwDITA
     - contains `context` with `id`/`input`/`profile`, `output`, & `publication`
   - Publication is effectively "type of output" (like "Draft PDF")
     - contains `transtype`, parameters, and optional additional `profile`
+  - See https://github.com/dita-ot/dita-ot/discussions/4147
 
 ## Item 4: Other topics
 
