@@ -39,8 +39,6 @@ https://github.com/dita-ot/dita-ot/issues/4123
 
 Could use 4.1 as an opportunity to bump other dependencies too, like FOP, etc.
 
-LwDITA
-
 ## Item 3: Doc updates and plans
 
 - Markdown syntax reference
