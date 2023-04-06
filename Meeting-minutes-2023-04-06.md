@@ -1,4 +1,4 @@
-Attendance: a, b, c
+Attendance: Robert Anderson, Chris Papademetrious, Pieter Jan, Radu Coravu, Jarno Elovirta, Josh Johnson, John Pashley, John Kirkilis, Roger Sheen, 
 
 ## Item 1: Any updates about prior releases?
 
