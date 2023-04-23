@@ -20,7 +20,7 @@ The guidelines set forth in [http://java.sun.com/docs/books/effective/ Effective
 
 ## Boilerplate
 
-As with other coding modules, each Java file should contain a statement at the top indicating the copyright holder, and indicating the license. All code contributed to the toolkit must be compatible with the Apache 2.0 and CPL licenses. The default boilerplate is
+As with other coding modules, each Java file should contain a statement at the top indicating the copyright holder, and indicating the license. All code contributed to the toolkit must be compatible with the Apache 2.0 license. The default boilerplate is
 
 ```java
 /*
@@ -33,20 +33,6 @@ As with other coding modules, each Java file should contain a statement at the t
 ```
 
 Replace placeholders for year and code author. Do not change the license and copyright boilerplate in existing files.
-
-## Imports
-
-Import statements should be explicit in order to overcome name clashes. Blank line separated order of import groups should be:
-
-```java
-java.*
-    
-javax.* 
-
-*
-```
-
-Imports inside the group should be sorted alphabetically. Static imports should come before normal imports.
 
 ## Documenting code
 
