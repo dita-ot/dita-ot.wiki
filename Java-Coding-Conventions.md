@@ -6,12 +6,9 @@ The core developers on the DITA Open Toolkit generally try to keep several codin
 
 * Always use the specialized form to refer to elements. That is, do not write code that uses the `"indexterm"` element name; instead, code should depend upon the class attribute token. That is, use `Constants.TOPIC_INDEXTERM` instead.
 * APIs should not be removed without a lot of thought and preparation.
-* All coding must use Java 8.
+* All coding must use Java 17.
 
-The DITA-OT project follows [Code Conventions for the Java TM Programming Language](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) conventions with the following modifications:
-
-* preferred maximum line length is 80 but for readability this can be extended to 120 characters
-* use 4 spaces instead of a tab character for indentation
+The DITA-OT project uses Prettier to format Java code. Run `npm run fmt` before committing code changes; GitHub Actions are used to check that all code modifications have been formatted correctly.
 
 The guidelines set forth in [http://java.sun.com/docs/books/effective/ Effective Java Second Edition] should be followed when possible. Example principles include:
 
