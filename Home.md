@@ -11,5 +11,4 @@ Apart from meeting minutes, the developer wiki is limited to the following infor
 ## Other toolkit resources
 
 * See http://dita-ot.org for project documentation and download links
-* [[Eclipse Git cheat sheet]]
 * [[Git command line cheat sheet|Git cheat sheet]]
