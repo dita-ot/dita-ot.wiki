@@ -1,4 +1,4 @@
-Attendance: a, b, c
+Attendance: Roger Sheen, Chris Papademetrious, Radu Coravu, Josh Johnson, George Szabo, John Pashley, Robert Anderson, Jarno Elovirta, Frank Wegmann
 
 ## Item 1: Any updates about prior releases?
 
