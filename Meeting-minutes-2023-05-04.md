@@ -26,9 +26,15 @@ Timing -- had originally thought about rushing before convex, then thought soon 
 * discussion of lwdita changes (grammar vs spec), need to verify whether lwdita updates also come with changes that would modify how it has to be handled
 * discussion of lwdita and inline HTML -- related to https://github.com/jelovirt/org.lwdita/issues/160
 
+Will plan to do dependency updates soon as well (FOP and others), would be good to have those ready for testing together.
+
 ## Item 3: Doc updates and plans
 
-If not covered above...
+Doc issue raised noting inconsistency / quirk in how filter attributes are handled in lwdita, got that merged: https://github.com/dita-ot/docs/pull/469
+
+Have some items related to project files coming
+
+Had discussion with Mark Giffen about some suggestions he made; have that queued up in to-do list.
 
 <!-- From Feb: knowledge graph / FAQ -->
 
@@ -37,8 +43,20 @@ If not covered above...
 Discussion items:
 
 * Do errors in XSLT fail the build in strict mode? Robert has seen in the past that they did not -- cannot remember if there was an issue or if this was resolved. John Kirkilis raised this in slack.
+
+Changes in Saxon might have broken this. When you throw a message from xslt, we pass out a processing instruction that gives ID and level.  The years-old code should check the level at that point and fail for errors. Not sure how it impacts for example stack traces. Do remember adding code to pass out the ID and level. But - Saxon has changed its API for messages, so possible that it no longer works. 
+
+Need to create test case and validate; likely also need to test with latest Saxon, the one coming with 4.1.
+
 * Unresolved keys are treated as info messages. The spec allows a key to be unresolved as an intentional way to use fallback links (or no link). Robert's (somewhat hazy) memory: some people took advantage of that early on, but initial DITA-OT implementation threw a warning or error; this was downgraded to info because the use case was valid. From discussion in various venues, most commenting today would prefer to treat this as warning or error. Not sure if that is because few people use that original use case, or because the ones using it are happy so don't speak up.
-* DITA-OT webinar in the fall?
+
+Chris: this is show stopper condition for our case. Might be possible in our case to redefine the info message to treat it as fatal. Problem is, dita-ot code today that looks up message, does not anticipate 2 messages with same ID. If the message ID had a `last()` type lookup, it would allow overrides. Problem with that - there is no guarantee of order of embedding for messages, your plugin could come first or last. 
+
+Some related discussion already here: https://github.com/orgs/dita-ot/discussions/3922
+
+Also here: https://github.com/dita-ot/dita-ot/issues/3950
+
+* DITA-OT webinar in the fall? Wondering about an hour or two that focuses on changes / improvements from last hour. Not other sessions like with dita-ot day. Maybe a whats-new and then discussion. This idea seems much better than moving the normal dita-ot day to webinar with lots of sessions. 
 
 ## Item 5: Backlog discussion
 
