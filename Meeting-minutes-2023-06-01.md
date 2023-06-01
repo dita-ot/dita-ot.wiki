@@ -34,6 +34,16 @@ Question from Chris about moving from named templates to mode templates -- https
 
 Want to keep the old named template around so that overrides don't break. We should continue to call the named template for a while - if we remove it, that needs to be documented as backwards-incompatible change. 
 
+Extended discussion about this -- will work on the change, and add comments about templates that can be converted. Want to avoid changing 50 files at once with lots of formatting updates, as that becomes hard to review.
+
+Discussion about copy-outer: https://github.com/orgs/dita-ot/discussions/4201
+
+Mix of quite a few issues in play here:
+* The copy-outer related parameters predate any support for external resources by several years; not sure if / how those parameters were updated when the external resource support was added
+* Behavior likely differs if your build uses `preprocess` versus `preprocess2`
+* Testing is also happening with the custom Oxygen version of DITA-OT which has additional features / extensions
+* For local testing / confirming base behavior, would be good to use a clean version of dita-ot for testing. Can unpack a recent one, use homebrew on map, or Chris offered a script he uses to create clean test versions: https://github.com/chrispy-snps/DITA-ditaot-utilities#using-ditaot_installsh
+
 ## Item 5: Backlog discussion
 
 Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
