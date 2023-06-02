@@ -20,7 +20,15 @@ Ops board: https://github.com/orgs/dita-ot/projects/39
 
 Markdown work has taken a bit longer than expected - there is a lot of new stuff to document. 
 
-Long discussion about markdown extension issues
+Long discussion about challenges with the re-use of Markdown wiki topics in DITA-OT docs.
+
+- GitHub wiki prefers extensionless link syntax: 
+  - `[schema]: Markdown-schema`
+- DITA-OT requires the extension, complains otherwise:
+  - `[schema]: Markdown-schema.md`
+  - But GitHub displays links with `.md` extensions as raw Markdown
+    (we'll live with this for now, assuming more people view docs on dita-ot.org)
+  - LwDITA plug-in could be updated to handle extensionless link syntax if we have time
 
 Have some additional external input that Roger would like to incorporate, and need to finish off release notes
 
