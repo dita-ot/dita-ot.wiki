@@ -2,11 +2,17 @@ Attendance: Radu Coravu, Chris Papademetrious, Frank Wegmann, Roger Sheen, Jarno
 
 ## Item 1: Any updates about 4.1?
 
-4.0.2 project board: https://github.com/orgs/dita-ot/projects/40
+Released in between last meeting and this one.
 
-## Item 2: DITA-OT 4.1 Development status and updates
+The beta 2.0 grammar files have an issue which will need to be updated in first patch.
 
-Project board for next release: https://github.com/orgs/dita-ot/projects/36
+Snakeyaml project has some security issue, may need to bump. To get latest snakeyaml, likely need to update entire jackson set of libraries. Radu notes that the guava library also has a recently reported issue.
+
+4.1.1 project board: https://github.com/orgs/dita-ot/projects/43
+
+## Item 2: DITA-OT 4.2 Development status and updates
+
+Project board for next release: https://github.com/orgs/dita-ot/projects/42
 
 Ops board: https://github.com/orgs/dita-ot/projects/39
 
