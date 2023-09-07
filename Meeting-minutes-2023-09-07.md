@@ -14,7 +14,7 @@ When creating `hotfix/4.1.2` branch, need to cherry pick a couple of fixes, and 
 
 Project board for next release: https://github.com/orgs/dita-ot/projects/42
 
-Should consider the submap metadata update from Chris P, will verify with John K that it has been used effectively without further updates. Chris's update just preserves the metadata, does not include all the propagation.
+Should consider the submap metadata update from Chris P, will verify with John K that it has been used effectively without further updates. Chris's update just preserves the metadata, does not include all the propagation. https://github.com/dita-ot/dita-ot/pull/4115
 
 Jarno tentatively looking at filtering bug / corner case recently found by SyncroSoft, but has had trouble getting it to work. Would like to address before release.
 
@@ -26,11 +26,15 @@ Roger notes an old issue was reopened today, to add an FAQ: https://github.com/d
 
 Issue had been closed as stale, but we got interest in reopening / updating. Extended discussion about this ... it regularly comes up as a question (do you have a FAQ becoming a frequently asked question), and we have an offer of help, so would like to pursue it. Need to take care, there is a lot of conflicting advice in the field about how to manage an FAQ and whether they should exist. Many questions that actually come up regularly already have answers in the doc, so if we add an item it could serve as a pointer to that answer in the doc. John K suggests a related idea, of targeted questions by audience (novice doesn't care about plugins, developer might focus on that).
 
+Roger will follow up in the FAQ topic to try to get it focused on something we can move ahead with now.
+
 <!-- From Feb: knowledge graph / FAQ -->
 
 ## Item 4: DITA-OT Day / DITA Europe
 
 https://www.oxygenxml.com/events/2024/dita-ot_day.html
+
+Room has been reserved, need now to think about what we want to focus on. Call for proposals is open. Need to start the promotion for the event, although we don't yet have a schedule. Could also update dita-ot site / docs banner to link over to it. 
 
 ## Item 5: Backlog discussion
 
