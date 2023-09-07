@@ -30,11 +30,13 @@ Roger will follow up in the FAQ topic to try to get it focused on something we c
 
 <!-- From Feb: knowledge graph / FAQ -->
 
-## Item 4: DITA-OT Day / DITA Europe
+## Item 4: DITA-OT Day Sunday Feb 11 in Helsinki
 
 https://www.oxygenxml.com/events/2024/dita-ot_day.html
 
-Room has been reserved, need now to think about what we want to focus on. Call for proposals is open. Need to start the promotion for the event, although we don't yet have a schedule. Could also update dita-ot site / docs banner to link over to it. 
+Room has been reserved, need now to think about what we want to focus on. Call for proposals is open. Need to start the promotion for the event, although we don't yet have a schedule. Could also update dita-ot site / docs banner to link over to it.
+
+Probably want to keep the request for proposals rather broad, to ensure we don't scare people away from proposing ideas. 
 
 ## Item 5: Backlog discussion
 
