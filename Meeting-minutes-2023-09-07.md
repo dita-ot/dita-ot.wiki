@@ -38,7 +38,17 @@ Room has been reserved, need now to think about what we want to focus on. Call f
 
 Probably want to keep the request for proposals rather broad, to ensure we don't scare people away from proposing ideas. 
 
-## Item 5: Backlog discussion
+Could post to github discussions and ask what people would like to hear about; if people come up with new ideas they'd like to hear about, we add that to the list of things on the call for proposals. 
+
+## Other topics
+
+Oxygen release coming up that bundles DITA-OT 4.1.1.
+
+Radu looked at bug fixes that Jarno has made in preprocess2; would be interesting to have a patch release with those bug fixes, so that they could start going thru test process. Those fixes are currently in `develop` branch as we expected a november time-frame for release.
+
+Mention of iiRDS - there is a group looking at interactions with DITA; nobody on the call today has worked with that or used any plugins.
+
+## Item 6: Backlog discussion
 
 Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
 
