@@ -2,13 +2,13 @@ Attendance: a, b, c
 
 ## Item 1: Any updates about prior releases?
 
-4.0.2 project board: https://github.com/orgs/dita-ot/projects/40
+4.0.2 project board...
 
 ## Item 2: DITA-OT 4.1 Development status and updates
 
 Project board for next release: https://github.com/orgs/dita-ot/projects/36
 
-Ops board: https://github.com/orgs/dita-ot/projects/39
+Ops board: https://github.com/orgs/dita-ot/projects/42
 
 ## Item 3: Doc updates and plans
 
