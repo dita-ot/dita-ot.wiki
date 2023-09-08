@@ -38,7 +38,7 @@ Room has been reserved, need now to think about what we want to focus on. Call f
 
 Probably want to keep the request for proposals rather broad, to ensure we don't scare people away from proposing ideas. 
 
-Could post to github discussions and ask what people would like to hear about; if people come up with new ideas they'd like to hear about, we add that to the list of things on the call for proposals. 
+Could post to github discussions and ask what people would like to hear about; if people come up with new ideas they'd like to hear about, we add that to the list of things on the call for proposals. Update: https://github.com/orgs/dita-ot/discussions/4278
 
 ## Other topics
 
