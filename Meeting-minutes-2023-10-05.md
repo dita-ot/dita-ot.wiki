@@ -18,11 +18,11 @@ If not covered above...
 
 ## Item 4: Other topics
 
-### DITA-OT Day
+**DITA-OT Day**
 
 https://www.oxygenxml.com/events/2024/dita-ot_day.html
 
-### Google group for DITA-OT
+**Google group for DITA-OT**
 
 Google group is at https://groups.google.com/g/dita-ot-users
 
