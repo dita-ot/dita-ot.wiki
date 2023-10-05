@@ -45,7 +45,7 @@ Google group is at https://groups.google.com/g/dita-ot-users
 
 Likely time to disable posting and encourage use of Github Discussions: https://github.com/orgs/dita-ot/discussions
 
-Thought is - notify folks that we've moved on to github discussions, please go ask there. Then maybe in a month or two, disable posting but keep the archive. 
+Thought is - notify folks that we've moved on to github discussions, please go ask there. Then maybe in a month or two, disable posting but keep the archive. Need to investigate if you can turn on notifications for just discussions, which might make it more like an email list for those who prefer that format.
 
 ## Item 5: Backlog discussion
 
