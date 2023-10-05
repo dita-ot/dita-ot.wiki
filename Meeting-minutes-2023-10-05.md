@@ -1,4 +1,4 @@
-Attendance: a, b, c
+Attendance: Robert Anderson, Radu Coravu, Jarno Elovirta, Lief Erickson, Chris Papademetrious, Eric Sirois, Frank Wegmann, Roger Sheen,
 
 ## Item 1: Any updates about prior releases?
 
@@ -9,6 +9,8 @@ Attendance: a, b, c
 Project board for next release: https://github.com/orgs/dita-ot/projects/42
 
 Ops board: https://github.com/orgs/dita-ot/projects/39
+
+Upgrading FOP - discussion about turning off I18N font feature by default
 
 ## Item 3: Doc updates and plans
 
