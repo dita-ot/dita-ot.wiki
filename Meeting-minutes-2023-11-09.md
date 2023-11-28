@@ -23,6 +23,8 @@ Need to dig in a bit more on messages / message IDs. Some IDs are composed at ru
 Code for XSLT messages is here:
 https://github.com/dita-ot/dita-ot/blob/develop/src/main/plugins/org.dita.base/xsl/common/output-message.xsl#L22
 
+Got issue from write the docs community, who was trying to build docs from OT repo. Think we've figured out the issue. If you're not using OT distribution, but using repo directly, have other instructions.
+
 <!-- From Feb: knowledge graph / FAQ -->
 
 ## Item 4: DITA-OT Day 2024
