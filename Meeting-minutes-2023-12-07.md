@@ -1,4 +1,4 @@
-Attendance: 
+Attendance: Radu Coravu, Jarno Elovirta, John Pashley, Robert Anderson, Chris Papademetrious, Mark Giffin, Roger Sheen
 
 ## Item 1: Any updates about prior releases?
 
