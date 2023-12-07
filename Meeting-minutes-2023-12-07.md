@@ -1,12 +1,27 @@
-Attendance: Radu Coravu, Jarno Elovirta, John Pashley, Robert Anderson, Chris Papademetrious, Mark Giffin, Roger Sheen
+Attendance: Radu Coravu, Jarno Elovirta, John Pashley, Robert Anderson, Chris Papademetrious, Mark Giffin, Roger Sheen, Josh Johnson
 
 ## Item 1: Any updates about prior releases?
 
-4.0.2 project board...
+Could do one if needed, likely would only target security patches. Problem was reported in logback library. 
 
 ## Item 2: DITA-OT 4.2 Development status and updates
 
+Can #4330 be merged? (https://github.com/dita-ot/dita-ot/pull/4330) Should be ready to go. Had some questions about whether to continue making updates to XHTML; generally, no issue accepting pull requests like this, although there is no intention that HTML5 / XHTML have to retain parity, so it's also likely going forward that we will get some updates that only go into HTML5.
+
+Discussion of XSLT 3.0 -- should we update to use it? Saxon supports; we could change the version on all of our stylesheets and see if it causes any issues. Should do this on a feature branch and let it sit for a while, allow people to comment / test against it. Chris to open pull request
+
 Project board for next release: https://github.com/orgs/dita-ot/projects/42
+
+Jarno working on pull request to update the "integrate" process, to avoid using Ant. Should log a message that the old method is deprecated, although it will remain available. https://github.com/dita-ot/dita-ot/pull/4329
+
+Also working on larger change to logging in general. How we usually log messages today with Ant logging, with numbers in brackets, etc. Updating to make it more modern:
+* Removing some things that we don't need
+* Use colors
+* Don't base message on the name of the Ant target, use readable value
+* Configurable log style "legacy" or "fancy", legacy uses the current one, fancy is the new one
+* This has, in generally, been a very troublesome project
+
+Continued discussion: refactoring of log messages. Still have a few that we cannot tell if they are used somewhere, or are safe to remove. Should we go ahead and merge the work, or leave it open for a bit? Marking ready for review https://github.com/dita-ot/dita-ot/pull/4287
 
 Ops board: https://github.com/orgs/dita-ot/projects/39
 
