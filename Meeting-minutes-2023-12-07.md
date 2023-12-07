@@ -29,13 +29,16 @@ Ops board: https://github.com/orgs/dita-ot/projects/39
 
 ## Item 3: Doc updates and plans
 
-If not covered above...
+* Got some feedback about build instructions that resulted in updates
+* Contributions from Nokia also merged
 
 ## Item 4: DITA-OT Day 2024
 
 About 50 people registered. Agenda is almost complete. 
 
-Jarno will likely have an overview session of changes from the last few releases (short presentation). Future discussion ideas can be left for the "shop talk" at the end
+Jarno will likely have an overview session of changes from the last few releases (short presentation). Future discussion ideas can be left for the "shop talk" at the end.
+
+Generally - we have a lot of proposals, Robert and Jarno are happy to shorten their pieces / shorten shop talk to let everyone hear more from other people.
 
 ## Item 5: Other discussion
 
