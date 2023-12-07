@@ -1,4 +1,4 @@
-Attendance: Radu Coravu, Jarno Elovirta, John Pashley, Robert Anderson, Chris Papademetrious, Mark Giffin, Roger Sheen, Josh Johnson
+Attendance: Radu Coravu, Jarno Elovirta, John Pashley, Robert Anderson, Chris Papademetrious, Mark Giffin, Roger Sheen, Josh Johnson, John Kirkilis, Brianna Stevens-Russell
 
 ## Item 1: Any updates about prior releases?
 
@@ -23,6 +23,8 @@ Also working on larger change to logging in general. How we usually log messages
 
 Continued discussion: refactoring of log messages. Still have a few that we cannot tell if they are used somewhere, or are safe to remove. Should we go ahead and merge the work, or leave it open for a bit? Marking ready for review https://github.com/dita-ot/dita-ot/pull/4287
 
+Discussion of Mark's issue -- https://github.com/dita-ot/dita-ot/pull/4303 -- would it be possible to use a data-compact attribute instead of using a class, for compact lists? LWdita ticket that prompted this -- https://github.com/jelovirt/org.lwdita/issues/178
+
 Ops board: https://github.com/orgs/dita-ot/projects/39
 
 ## Item 3: Doc updates and plans
@@ -31,7 +33,9 @@ If not covered above...
 
 ## Item 4: DITA-OT Day 2024
 
-...
+About 50 people registered. Agenda is almost complete. 
+
+Jarno will likely have an overview session of changes from the last few releases (short presentation). Future discussion ideas can be left for the "shop talk" at the end
 
 ## Item 5: Other discussion
 
