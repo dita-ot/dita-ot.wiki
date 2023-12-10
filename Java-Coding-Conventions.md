@@ -10,7 +10,7 @@ The core developers on the DITA Open Toolkit generally try to keep several codin
 
 The DITA-OT project uses Prettier to format Java code. Run `npm run fmt` before committing code changes; GitHub Actions are used to check that all code modifications have been formatted correctly.
 
-The guidelines set forth in [http://java.sun.com/docs/books/effective/ Effective Java Second Edition] should be followed when possible. Example principles include:
+The guidelines set forth in _Effective Java, Second Edition_ should be followed when possible. Example principles include:
 
 * Item 15: Minimize mutability
 * Item 23: Don't use raw types in new code
