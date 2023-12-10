@@ -18,6 +18,8 @@ The guidelines set forth in _Effective Java, Second Edition_ should be followed 
 * Item 46: Prefer for-each loops to traditional for loops
 * Item 58: Use checked exceptions for recoverable conditions and run-time exceptions for programming errors
 
+In addition, prefer Streams when possible and use new features of the Java version liberally.
+
 ## Boilerplate
 
 As with other coding modules, each Java file should contain a statement at the top indicating the copyright holder, and indicating the license. All code contributed to the toolkit must be compatible with the Apache 2.0 license. The default boilerplate is
