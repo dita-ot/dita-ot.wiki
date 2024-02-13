@@ -10,8 +10,14 @@ Map-first pre-processing at a high level is split into two stages, in order:
 
 Map processing is split into following stages, in order:
 
-1. `map-reader`
-1. `map-mapref`
+1. Initial map parse and processing (`map-reader`) — SAX pipe
+   1. Add debugging attributes
+   2. Validation and optional error recovery filter.
+   3. Normalize content.
+   4. Collect keys for Subject Scheme processing
+   5. Collect link information
+   6. Insert document PIs and normalize attributes.
+1. Resolve map references (`map-mapref`) - XSLT
 1. `map-reader-profile`
 1. `map-branch-filter`
 1. `map-keyref`
@@ -23,7 +29,7 @@ Map processing is split into following stages, in order:
 
 Topic processing is split into following stages, in order:
 
-1. `topic-reader`
+1. Initial topic parse and processing (`topic-reader`)
 1. `topic-branch-filter`
 1. `topic-map-conref`
 1. `topic-keyref`
