@@ -1,4 +1,4 @@
-Attendance: a, b, c
+Attendance: Jarno Elovirta, Robert Anderson
 
 ## Item 1: Any updates about prior releases?
 
@@ -23,6 +23,10 @@ If not covered above...
 Slides and videos are uploaded: https://www.oxygenxml.com/events/2024/dita-ot_day.html
 
 ## Item 5: Other discussion
+
+Items from Chris:
+https://github.com/dita-ot/dita-ot/issues/4383
+https://github.com/dita-ot/dita-ot/issues/4380
 
 Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
 
