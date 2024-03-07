@@ -6,15 +6,27 @@ Attendance: Jarno Elovirta, Robert Anderson
 
 4.2.2 collecting fixes: https://github.com/orgs/dita-ot/projects/48/views/1
 
-## Item 2: DITA-OT 4.2 Development status and updates
+Next patch includes a fix for Windows, which is tricky for us to test. Jarno considering adding a Windows test workflow as a github action, but only want to trigger manually - we don't want to use up our allotted actions running it on every PR build.
+
+Chris has 2 blocking issues that would be candidates for a patch, but need fixes. Have not yet had time to investigate:
+https://github.com/dita-ot/dita-ot/issues/4383
+https://github.com/dita-ot/dita-ot/issues/4380
+
+## Item 2: DITA-OT Next Release Development status and updates
 
 Project board for next release: https://github.com/orgs/dita-ot/projects/46
+
+Main new item on the board now, new validation command that came out of DITA-OT Day discussions. No other large ideas or backwards incompatible ideas yet. Could in theory go to Java 21, but not forced at this point. 
 
 Ops board: https://github.com/orgs/dita-ot/projects/39
 
 ## Item 3: Doc updates and plans
 
-If not covered above...
+Got a bunch of feedback at Helsinki gathering, and soon after. Looking forward to collaborating on all of these.
+
+Still have open pull request about FAQ for site. Just need to find the time to finish it off.
+
+Making updates to vendor list of "using dita-ot", also due to feedback at conference. Roger took the opportunity to clean up some link-rot there, some vendors have been acquired and old domains no longer work, could not find replacements. If anyone notices something drop that should be listed, please let us know and we'll update.
 
 <!-- From Feb: knowledge graph / FAQ -->
 
@@ -23,10 +35,6 @@ If not covered above...
 Slides and videos are uploaded: https://www.oxygenxml.com/events/2024/dita-ot_day.html
 
 ## Item 5: Other discussion
-
-Items from Chris:
-https://github.com/dita-ot/dita-ot/issues/4383
-https://github.com/dita-ot/dita-ot/issues/4380
 
 Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
 
