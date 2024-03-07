@@ -1,4 +1,4 @@
-Attendance: Jarno Elovirta, Robert Anderson
+Attendance: Jarno Elovirta, Robert Anderson, Roger Sheen, Radu Coravu, Kerry Langford, Josh Johnson, Chris Papademetrious, Jason Coleman, Lief Erickson, Frank Wegmann, Peter Shepton, Guillaume Delory, Justyna Hietala, John Pashley, Amit Siddhartha
 
 ## Item 1: Any updates about prior releases?
 
@@ -33,6 +33,8 @@ Making updates to vendor list of "using dita-ot", also due to feedback at confer
 ## Item 4: DITA-OT Day 2024
 
 Slides and videos are uploaded: https://www.oxygenxml.com/events/2024/dita-ot_day.html
+
+Great to see new folks at today's call from that conference
 
 ## Item 5: Other discussion
 
