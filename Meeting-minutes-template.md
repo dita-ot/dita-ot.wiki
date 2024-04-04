@@ -16,7 +16,7 @@ If not covered above...
 
 <!-- From Feb: knowledge graph / FAQ -->
 
-## Item 4: DITA-OT Day 2024
+## Item 4: DITA-OT Day 2025
 
 ...
 
