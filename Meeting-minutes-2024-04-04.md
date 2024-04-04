@@ -26,7 +26,9 @@ Ops board: https://github.com/orgs/dita-ot/projects/39
 
 ## Item 3: Doc updates and plans
 
-If not covered above...
+Minor changes added to last maintenance release, otherwise no significant issues to bring up today.
+
+John - interested in more details about what markdown structures are supported, doing testing now to see what can be done. Might be able to contribute some of that detail. Will need to think about how much detail to put in there - just because you *can* do something doesn't always mean that we should document it and make it appear as a normal practice. (Thinking specifically of someone that discovered they could embed some XML rather than HTML within Markdown, which is not supposed to work but might unintentionally do so.)
 
 ## Item 4: DITA-OT Day 2025
 
