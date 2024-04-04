@@ -1,4 +1,4 @@
-Attendance: a, b, c
+Attendance: Robert Anderson, Jarno Elovirta, Eliot Kimber, Radu Coravu, Eric Sirois, Chris Papademetrious, John Pashley, Roger Sheen, Julien Lacour
 
 ## Item 1: Any updates about prior releases?
 
