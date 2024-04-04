@@ -1,12 +1,26 @@
-Attendance: Robert Anderson, Jarno Elovirta, Eliot Kimber, Radu Coravu, Eric Sirois, Chris Papademetrious, John Pashley, Roger Sheen, Julien Lacour
+Attendance: Robert Anderson, Jarno Elovirta, Eliot Kimber, Radu Coravu, Eric Sirois, Chris Papademetrious, John Pashley, Roger Sheen, Julien Lacour, John Kirkilis, Justyna, Brianna Stevens-Russell, Konrad, Jason Coleman
 
 ## Item 1: Any updates about prior releases?
 
+4.2.2 released.
+
 4.2.3 project board: https://github.com/orgs/dita-ot/projects/49
 
-## Item 2: DITA-OT 4.2 Development status and updates
+Have a few regression bugs, caused by trying to get away from using guava libraries. Nice to see that issue had already been debugged elsewhere. Not urgent to release as we just have the one fix in there now. (Goal with removing guava was just to get rid of extra libraries for things that are now supported natively in Java.)
+
+## Item 2: DITA-OT Next Development status and updates
 
 Project board for next release: https://github.com/orgs/dita-ot/projects/46
+
+Roger and Jarno started work to upgrade Gradle. Working through different results on each system -- issues coming from difference in gradle versions and java versions.
+
+Other issues - few PRs that are open. Add extension points to preprocess2. 
+
+Still making steady progress on effort to make a JAR file out of dita-ot.
+
+DITA 2.0 - should update to latest, there were grammar file changes to get rid of several elements that got little or no use.
+
+Thinking about plugins and registry -- when you run "dita install pluginid" -- could a registry entry provide something like an alias? So if a plugin is renamed, you could get a pointer to it? Seems we already have an alias function, but not sure if it serves this purpose; it was not documented because it could (unintentionally) serve as a way to grab common names and alias them to your plugin.
 
 Ops board: https://github.com/orgs/dita-ot/projects/39
 
