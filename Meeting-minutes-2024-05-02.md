@@ -10,6 +10,8 @@ Project board for next release: https://github.com/orgs/dita-ot/projects/46
 
 Recent discussion around error logging; changing severity of a Java message doesn't change result: https://github.com/dita-ot/dita-ot/issues/4468 Summary -- as always, error messages / logging decisions are annoying
 
+Continue discussion from last month: putting DITA XML into Markdown
+
 Ops board: https://github.com/orgs/dita-ot/projects/39
 
 ## Item 3: Doc updates and plans
