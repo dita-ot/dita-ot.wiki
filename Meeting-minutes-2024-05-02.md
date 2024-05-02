@@ -14,7 +14,7 @@ Recent discussion around error logging; changing severity of a Java message does
 
 Also discovered while doing this, we have some warnings that are thrown as errors, message levels not consistent (like missing image one). Overall - something we'd like to have in next minor or major release, but requires a lot of small changes everywhere.
 
-Continue discussion from last month: putting DITA XML into Markdown
+Continue discussion from last month: putting DITA XML into Markdown. Came up last week, and can really be a way to shoot yourself in the foot, but Jarno implemented in plugin. There are lots of limitations -- if element exists in both HTML and DITA, it generally treats as HTML (so cannot use CALS DITA table). Also limitation that you must have well-formed / closed tags. Sort of work in progress, but released and available. Determining whether to use HTML or DITA for elements with like names - really a guessing game now. Fortunately in most cases (p, ol, ul, lq, pre...) the elements are treated the same. 
 
 Ops board: https://github.com/orgs/dita-ot/projects/39
 
