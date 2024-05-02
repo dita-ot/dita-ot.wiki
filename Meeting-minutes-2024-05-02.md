@@ -1,14 +1,18 @@
-Attendance: a, b, c
+Attendance: Robert Anderson, Radu Coravu, Jarno Elovirta, Roger Sheen, Will MacLean, Alex, Lief Erickson, Kerry Langford, John Pashley, Josh Johnson, Amit Siddhartha, Frank Wegmann, Jason Coleman
 
 ## Item 1: Any updates about prior releases?
 
 4.2.3 project board: https://github.com/orgs/dita-ot/projects/49
 
+Could be released, no other pending issues right at the moment. Very little content but good to not hold it back. 
+
 ## Item 2: DITA-OT Next Development status and updates
 
 Project board for next release: https://github.com/orgs/dita-ot/projects/46
 
-Recent discussion around error logging; changing severity of a Java message doesn't change result: https://github.com/dita-ot/dita-ot/issues/4468 Summary -- as always, error messages / logging decisions are annoying
+Recent discussion around error logging; changing severity of a Java message doesn't change result: https://github.com/dita-ot/dita-ot/issues/4468 Summary -- as always, error messages / logging decisions are annoying. Our simple logging framework for Java is quite simple. But it has an alternative pattern you can use. By using builder pattern, we might be able to do this. Only problem, when you move a message from Error to Fatal, logging frameworks don't have something called fatal; they expect you to throw an Exception at that point. We throw that today in strict mode, for errors. So when we make this change, we need to also consider strict mode.
+
+Also discovered while doing this, we have some warnings that are thrown as errors, message levels not consistent (like missing image one). Overall - something we'd like to have in next minor or major release, but requires a lot of small changes everywhere.
 
 Continue discussion from last month: putting DITA XML into Markdown
 
