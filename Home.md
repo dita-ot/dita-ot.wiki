@@ -6,9 +6,9 @@ Apart from meeting minutes, the developer wiki is limited to the following infor
 * Conventions for Java, Ant, and XSLT coding in the toolkit
 * Design discussion for major new features
 * Plans for upcoming development
-* The [Guidelines for the DITA-OT documentation](https://github.com/dita-ot/docs/wiki/Guidelines-for-the-DITA-OT-documentation) and [documentation backlog](https://github.com/dita-ot/docs/wiki/Backlog-for-the-DITA-OT-documentation) have moved to the [docs wiki](https://github.com/dita-ot/docs/wiki).
+* The [documentation coding guidelines](https://github.com/dita-ot/docs/wiki/coding-guidelines) have moved to the [docs wiki](https://github.com/dita-ot/docs/wiki).
 
 ## Other toolkit resources
 
-* See http://dita-ot.org for project documentation and download links
+* See the project website at [dita-ot.org](https://www.dita-ot.org) for project documentation and download links
 * [[Git command line cheat sheet|Git cheat sheet]]
