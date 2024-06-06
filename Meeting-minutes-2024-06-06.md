@@ -23,6 +23,8 @@ Ops board: https://github.com/orgs/dita-ot/projects/39
 
 Suggestion came up - may want to remove some deprecated stuff from docs, like double-hyphen syntax for subcommands. CLI syntax has evolved for a bit. Double hyphen works for a lot of parameters, for a while also worked for subcommands, then have single hyphen on some items for backwards compatibility. Idea for now is ... document the commands as we want them used like `dita install` rather than `dita --install`. When do we remove the other ones? When it's removed, or deprecated, or already? Per the code - the old way has been deprecated for years now. Consensus ... we can already drop the deprecated items from the docs. Jarno will likely remove support in next major release.
 
+We have a topic about "implementation dependent features" -- where spec says things may differ, we describe how we handle it. May need to revisit that and ensure it's still correct. Colleagues from Nokia went through spec and found all of those "dependent" things, and now ask if we should address each item. Haven't dug into the list fully yet. Would we as a project be able to scan that doc and either respond in comments or in the issue, and say whether we should update? Issue is here: https://github.com/dita-ot/docs/issues/36
+
 ## Item 4: DITA-OT Day 2025?
 
 ...
