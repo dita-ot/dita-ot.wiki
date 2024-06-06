@@ -21,7 +21,7 @@ Ops board: https://github.com/orgs/dita-ot/projects/39
 
 ## Item 3: Doc updates and plans
 
-Suggestion came up - may want to remove some deprecated stuff from docs, like double-hyphen syntax for subcommands. CLI syntax has evolved for a bit. Double hyphen works for a lot of parameters, for a while also worked for subcommands, then have single hyphen on some items for backwards compatibility. Idea for now is ... document the commands as we want them used like `dita install` rather than `dita --install`. When do we remove the other ones? When it's removed, or deprecated, or already?
+Suggestion came up - may want to remove some deprecated stuff from docs, like double-hyphen syntax for subcommands. CLI syntax has evolved for a bit. Double hyphen works for a lot of parameters, for a while also worked for subcommands, then have single hyphen on some items for backwards compatibility. Idea for now is ... document the commands as we want them used like `dita install` rather than `dita --install`. When do we remove the other ones? When it's removed, or deprecated, or already? Per the code - the old way has been deprecated for years now. Consensus ... we can already drop the deprecated items from the docs. Jarno will likely remove support in next major release.
 
 ## Item 4: DITA-OT Day 2025?
 
