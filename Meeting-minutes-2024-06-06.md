@@ -1,4 +1,4 @@
-Attendance: Kerry Langford, Roger Sheen, Justyna Hietala, Peter Shepton, Julien Lacour, Frank Wegmann, Nick Fernholz, Lief Erickson, Guillaume Delory, Jarno Elovirta, Brianna Stevens-Russell, Chris Papademetrious
+Attendance: Kerry Langford, Roger Sheen, Justyna Hietala, Peter Shepton, Julien Lacour, Frank Wegmann, Nick Fernholz, Lief Erickson, Guillaume Delory, Jarno Elovirta, Brianna Stevens-Russell, Chris Papademetrious, John Pashley
 
 ## Item 1: Any updates about prior releases?
 
