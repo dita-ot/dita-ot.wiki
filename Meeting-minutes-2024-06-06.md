@@ -31,6 +31,8 @@ We have a topic about "implementation dependent features" -- where spec says thi
 
 ## Item 5: Other discussion
 
+Markdown format: what is the best default if the input doc does not have a title? Parser may not have access to the file name, so cannot reliably default to that. Might have underscores in file name also. The lack of title is allowed in order to read in wiki type content. So, if you don't have title, should we generate with an empty title, maybe with a warning? This seems like the most reasonable option. DITA topics can have empty title, and several of the output formats already warn about that. Seems reasonable that if you are sending an MD file into a DITA processor, without a title, it is treated the same as an empty title.
+
 Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
 
 Time to go through pull requests, issues tracker, determine how to handle open issues.
