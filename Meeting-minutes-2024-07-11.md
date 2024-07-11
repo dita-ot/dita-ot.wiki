@@ -1,4 +1,4 @@
-Attendance: a, b, c
+Attendance: Frank Wegmann, Robert Anderson, Radu Coravu, John Pashley, Jarno Elovirta, Lief Erickson, Roger Sheen, Brianna Stevens-Russell
 
 ## Item 1: Any updates about prior releases?
 
