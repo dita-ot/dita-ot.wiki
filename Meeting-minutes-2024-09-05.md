@@ -2,11 +2,13 @@ Attendance: Robert, Roger, Radu, Jarno, Lief
 
 ## Item 1: Any updates about prior releases?
 
-4.2.x project board...
+No updates...
 
 ## Item 2: DITA-OT Next Development status and updates
 
 Project board for next release: https://github.com/orgs/dita-ot/projects/46
+
+Likely target timeline for next release would line up with dita-ot day
 
 Ops board: https://github.com/orgs/dita-ot/projects/39
 
@@ -31,6 +33,10 @@ Need to think about proposal ideas
 Jarno will probably talk a bit about LwDita updates (raw XML etc), that would be a short talk
 
 Have talked about `dita init` type command? Roger will write something up like that in a Github issue; that could give us something to talk about.
+
+Discussion about support for `part` elements in bookmap - unclear how much usage there is? Robert saw them used heavily in some larger books at IBM, unsure of current status. Lief suggests they are likely more common in regulated industries. Should we have them in our DITA-OT docs, as we do today? Probably best to have them in just as a general test case to ensure they are still functional.
+
+Would it be worth talking about support for DITA 2.0 in the context of DITA-OT?
 
 ## Item 5: Other discussion
 
