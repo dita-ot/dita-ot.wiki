@@ -30,8 +30,8 @@ Other issue - idea of adding feedback footer with Oxygen feedback tool. Could al
 
 Copenhagen in February
 
-Ideas for survey question?
-* 
+Looking for presentation ideas and attendees:
+https://www.oxygenxml.com/events/2025/dita-ot_day.html
 
 ## Item 5: Other discussion
 
