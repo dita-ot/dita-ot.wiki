@@ -22,7 +22,7 @@ We have "Edit this page" button on doc pages. Lets you open and edit the topic y
 
 Content Fusion is more advanced than the web author - shows file system, has search available, almost like mini-CMS to give you more than just the topic. Not really the target for that "Edit this page" link today, which is meant to provide the lowest barrier to entry for single-topic fixes from contributors who may not do much with git.
 
-Other issue - idea of adding feedback footer with Oxygen feedback tool. Could also provide info about most viewed pages. If we proceed - need to check if it adds cookies, we've avoided using that / avoided tracking users.
+Other issue - idea of adding feedback footer with Oxygen feedback tool: https://github.com/dita-ot/docs/issues/565. Could also provide info about most viewed pages. If we proceed - need to check if it adds cookies, we've avoided using that / avoided tracking users.
 
 <!-- From Feb: knowledge graph / FAQ -->
 
