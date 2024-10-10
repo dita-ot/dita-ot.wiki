@@ -22,28 +22,6 @@ Major contributors to the DITA-OT project meet at the start of each build iterat
 * [[Meeting-minutes-2023-09-07]]
 * [[Meeting-minutes-2023-07-06]]
 
-## DITA-OT 4.1 Development
-
-* [[Meeting-minutes-2023-06-01]]
-* [[Meeting-minutes-2023-05-04]]
-* [[Meeting-minutes-2023-04-06]]
-* [[Meeting-minutes-2023-03-09]]
-* [[Meeting-minutes-2023-02-09]]
-* [[Meeting-minutes-2023-01-12]]
-* [[Meeting-minutes-2022-12-01]]
-
-## DITA-OT 4.0 Development
-
-* [[Meeting-minutes-2022-11-03]]
-* [[Meeting-minutes-2022-10-06]]
-* [[Meeting-minutes-2022-09-01]]
-* [[Meeting-minutes-2022-08-04]]
-* [[Meeting-minutes-2022-06-02]]
-* [[Meeting-minutes-2022-05-12]]
-* [[Meeting-minutes-2022-04-07]]
-* [[Meeting-minutes-2022-03-03]]
-* [[Meeting-minutes-2022-02-03]]
-
 ## Template
 
 See [[Meeting-minutes-template]].
