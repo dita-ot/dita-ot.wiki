@@ -1,4 +1,4 @@
-Attendance: 
+Attendance: Radu Coravu, Eliot Kimber, Jarno Elovirta, Robert Anderson, John Pashley, John Kirkilis, Brianna Stevens-Russell, Roger Sheen, 
 
 ## Item 1: Any updates about prior releases?
 
