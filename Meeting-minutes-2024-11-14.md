@@ -12,13 +12,14 @@ Radu notes that there are a couple of items we could include fixes for -- Julian
 https://github.com/dita-ot/dita-ot/issues/4525
 https://github.com/dita-ot/dita-ot/issues/4528
 
-Chris also working on a fix for html5 metadata attribute groups
+Chris also working on a fix for html5 metadata attribute groups. Mostly working
 https://github.com/dita-ot/dita-ot/issues/4488#issuecomment-2470722669
 
-Radu also describes a Xerces bug with too many entities (billions?) that eats up CPU. Problem that can be fixed with a security manager on Xerces parser. Details: https://github.com/dita-ot/dita-ot/issues/4542
+Radu also describes a Xerces bug with too many entities (billions of laughs) that eats up CPU. Problem that can be fixed with a security manager on Xerces parser. Details: https://github.com/dita-ot/dita-ot/issues/4542
 
 Chris asks about:
 https://github.com/dita-ot/dita-ot/issues/4493
+Fair bit of discussion, but does not seem like it's really a bug in DITA-OT
 
 ## Item 2: DITA-OT Next Development status and updates
 
