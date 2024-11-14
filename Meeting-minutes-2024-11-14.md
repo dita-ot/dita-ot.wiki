@@ -2,7 +2,7 @@ Attendance: a, b, c
 
 ## Item 1: Any updates about prior releases?
 
-4.2.x project board...
+Have one security patch possible
 
 ## Item 2: DITA-OT Next Development status and updates
 
