@@ -15,7 +15,10 @@ https://github.com/dita-ot/dita-ot/issues/4528
 Chris also working on a fix for html5 metadata attribute groups
 https://github.com/dita-ot/dita-ot/issues/4488#issuecomment-2470722669
 
-Radu also describes a Xerces bug with too many entities (billions?) that eats up CPU. Problem that can be fixed with a security manager on Xerces parser.
+Radu also describes a Xerces bug with too many entities (billions?) that eats up CPU. Problem that can be fixed with a security manager on Xerces parser. Details: https://github.com/dita-ot/dita-ot/issues/4542
+
+Chris asks about:
+https://github.com/dita-ot/dita-ot/issues/4493
 
 ## Item 2: DITA-OT Next Development status and updates
 
