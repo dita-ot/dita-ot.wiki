@@ -25,17 +25,23 @@ Fair bit of discussion, but does not seem like it's really a bug in DITA-OT
 
 Project board for next release: https://github.com/orgs/dita-ot/projects/46
 
+Jarno has been working on Bookmap support for PDF templates. Using Chicago Manual of Style as a reference.
+
+Continued discussion from several earlier meetings about templates / setup -- the `dita init` idea.
+
 Ops board: https://github.com/orgs/dita-ot/projects/39
 
 ## Item 3: Doc updates and plans
 
-If not covered above...
+Not too many updates. Looking at PDF theme updates for bookmap, to see how we can use that in the PDF we generate. This may also lead to continued looks at the top-level organization of our docs.
 
 <!-- From Feb: knowledge graph / FAQ -->
 
 ## Item 4: DITA-OT Day 2025
 
-...
+Have several presentation submissions, though not as many as last year. Would like to see more people registering. Should be posting a preliminary agenda soon, hoping this will drive up interest.
+
+Considering a panel / discussion session about how people use the toolkit. Could also build on discussion of `dita init` for common patterns. 
 
 ## Item 5: Other discussion
 
