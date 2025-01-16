@@ -42,6 +42,7 @@ Eric Sirois, asking about project files: the project processing is in Java code,
 Jarno - when talking about new features, the `dita init` command, we have a separate repo with init projects. Has anyone any interest in looking at it, seeing if examples make any sense? 
 * Discussion with background: https://github.com/orgs/dita-ot/discussions/4523
 * Github repo: https://github.com/dita-ot/org.dita.init/tree/main
+Do we ship that repo, with a single example? Do we expect other examples to come? We have created a foundation people can build on, what do we expect them to do with it?
 
 ## Item 5: Other discussion
 
