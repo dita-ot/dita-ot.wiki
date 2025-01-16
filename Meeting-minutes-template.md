@@ -2,7 +2,7 @@ Attendance: a, b, c
 
 ## Item 1: Any updates about prior releases?
 
-4.2.x project board...
+Latest and probably last 4.2 release is 4.2.4
 
 ## Item 2: DITA-OT Next Development status and updates
 
@@ -14,11 +14,9 @@ Ops board: https://github.com/orgs/dita-ot/projects/39
 
 If not covered above...
 
-<!-- From Feb: knowledge graph / FAQ -->
-
 ## Item 4: DITA-OT Day 2025
 
-...
+Next month in Copenhagen
 
 ## Item 5: Other discussion
 
