@@ -33,7 +33,15 @@ Discussion of whether to continue documenting the PDF theme in MD, or use DITA. 
 
 Next month in Copenhagen
 
+Have 55 registered at the moment. All of us attending should be working on our presentations.
 
+Justyna's question: for existing support, there are some people who have lot of DITA-OT experience, is there a way to pair up people with experience together with people who need support? Existing support channels may not get much response, and Radu cannot answer _everything_. Main issue is probably the hesitation that experts cannot commit much time to that sort of support, even if they are happy to help when available. Maybe we need a refresher on designated support paths? Current preferred place to ask questions is Github discussions, in the dita-ot organization. A lot still come in on dita-users, which has way more people following it. So questions go to both.
+
+Eric Sirois, asking about project files: the project processing is in Java code, correct? And the part that actually copies content so you can start building underlying temp directories, is that code which is somewhat standalone that could be reused, or is it tied closely into project code? Question doesn't quite match the setup. Project code reads the project, which results in creating a list of jobs, and reads files in place - much like if you created all of those jobs as independent DITA-OT calls, at the same time. 
+
+Jarno - when talking about new features, the `dita init` command, we have a separate repo with init projects. Has anyone any interest in looking at it, seeing if examples make any sense? 
+* Discussion with background: https://github.com/orgs/dita-ot/discussions/4523
+* Github repo: https://github.com/dita-ot/org.dita.init/tree/main
 
 ## Item 5: Other discussion
 
