@@ -1,4 +1,4 @@
-Attendance: ...
+Attendance: Robert Anderson, Radu Coravu, John Pashley, Eric Sirois, Sean Hocum, Jason Coleman, Justyna Hietala, John Kirkilis, Jarno Elovirta, Lief Erickson 
 
 ## Item 1: Any updates about prior releases?
 
