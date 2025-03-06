@@ -2,11 +2,11 @@ Attendance: ...
 
 ## Item 1: Any updates about prior releases?
 
-Latest and probably last 4.2 release is 4.2.4
+...
 
-## Item 2: DITA-OT 4.3 Development status and updates
+## Item 2: DITA-OT Next Development status and updates
 
-Project board for next release: https://github.com/orgs/dita-ot/projects/46
+Project board for next release: https://github.com/orgs/dita-ot/projects/51
 
 Ops board: https://github.com/orgs/dita-ot/projects/39
 
