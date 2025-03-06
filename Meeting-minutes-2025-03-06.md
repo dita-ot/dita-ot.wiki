@@ -2,7 +2,7 @@ Attendance: Robert Anderson, John Pashley, Lief Erickson, Radu Coravu, Jarno Elo
 
 ## Item 0: Change to regular meeting date?
 
-OK to switch to fourth Thursday of the month, rather than first?
+OK to switch to fourth Thursday of the month, rather than first? Will plan on that - next meeting is April 24th
 
 ## Item 1: Any updates about prior releases?
 
