@@ -50,6 +50,8 @@ Amit suggests that it would be good to have a DITA focused conference in India; 
 
 ## Item 5: Other discussion
 
+Discussion of what characters are allowed in conditional attributes. Thoughts: a lot of folks use subject schemes to control values, in which case you'd have the same limitations on characters (has to be a valid key to be in the scheme). Conditional values also can be grouped with parenthesis so should not use those as part of a value.
+
 Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
 
 Time to go through pull requests, issues tracker, determine how to handle open issues.
