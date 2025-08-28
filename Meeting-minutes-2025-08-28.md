@@ -22,4 +22,6 @@ Brussels...
 
 Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
 
+Update on DITA specification...?
+
 Time to go through pull requests, issues tracker, determine how to handle open issues.
