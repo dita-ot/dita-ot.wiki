@@ -24,7 +24,7 @@ Coming to Brussels in February: https://www.oxygenxml.com/events/2026/dita-ot_da
 
 The tenth iteration of every DITA Developer's favorite event. That can probably give an angle for some presentations, such as retrospectives, what has changed over the 10 years in our tools, our docs, etc
 
-A couple of interesting ideas already - MathML related update from Jason, "DITA as guardrails for AI" idea from Amit, John K mentions an idea about generating 
+A couple of interesting ideas already - MathML related update from Jason, "DITA as guardrails for AI" idea from Amit, John K mentions an idea about gating GenAI content in docs until it is reviewed by humans.
 
 ## Item 5: Other discussion
 
