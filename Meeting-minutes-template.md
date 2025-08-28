@@ -14,9 +14,9 @@ Ops board: https://github.com/orgs/dita-ot/projects/39
 
 If not covered above
 
-## Item 4: DITA-OT Day 2025
+## Item 4: DITA-OT Day 2026
 
-Copenhagen...
+Brussels...
 
 ## Item 5: Other discussion
 
