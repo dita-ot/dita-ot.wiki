@@ -16,7 +16,8 @@ If not covered above
 
 ## Item 4: DITA-OT Day 2026
 
-Brussels...
+Several sessions already planned, but still room for more submissions:
+https://www.oxygenxml.com/events/2026/dita-ot_day.html#dita-ot2026_agenda
 
 ## Item 5: Other discussion
 
