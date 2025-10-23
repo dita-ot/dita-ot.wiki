@@ -14,7 +14,7 @@ Ops board: https://github.com/orgs/dita-ot/projects/39
 
 If not covered above
 
-## Item 4: DITA-OT Day 2026 Brussells
+## Item 4: DITA-OT Day 2026 Brussels
 
 Latest on plans...
 
