@@ -1,8 +1,8 @@
-Attendance: ...
+Attendance: Roger Sheen, Lief Erickson, Josh Johnson, John Pashley, Amit Siddhartha, Julien Lacour, Eric Sirois, John Kirkilis, Guillaume Delory, Brianna Stevens-Russell, Peter Shepton,
 
 ## Item 1: Any updates about prior releases?
 
-...
+No patches planned, prepping new release
 
 ## Item 2: DITA-OT 4.4 Development status and updates
 
