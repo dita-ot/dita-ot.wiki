@@ -12,6 +12,7 @@ Project board for next release: https://github.com/orgs/dita-ot/projects/51
 
 Ops board: https://github.com/orgs/dita-ot/projects/39
 
+* Focus of release currently seems to be DITA 2.0 related updates, does that seem correct?
 * Continue discussion of `@importance`:
 
 ## Item 3: Doc updates and plans
