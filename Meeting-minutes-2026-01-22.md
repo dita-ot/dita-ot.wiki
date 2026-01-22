@@ -30,6 +30,8 @@ Recently merged an older PR from Chris about adding a comment to SASS file for C
 
 Had discussion recently about `@importance` to mark deprecated items (parameters, extension points). Had some spec ambiguity about whether that's allowed, but Robert thinks clearly allowed. Would be small change in code to get this into our output. Can't think of any way it would cause a problem, so would like to put the change in for HTML5. Jarno will create PR for this.
 
+Other topic - thanks to Lief for getting our docs page about last year's conference updated, we have summaries / links to each event but did not get that added for last year's DITA-OT Day. Docs are now updated.
+
 ## Item 4: DITA-OT Day 2026 Brussels
 
 Coming up a week from Sunday: https://www.oxygenxml.com/events/2026/dita-ot_day.html
@@ -47,6 +49,10 @@ Text transform donation: https://github.com/dita-ot/registry/pull/169
 ** First one - will not plan to bundle with core dita-ot
 ** Could host with a repo at dita-community
 ** Guillaume will reach out to Eliot before donating there
+
+John Kirkilis has a question about json log format -- does it have examples of what is going to be in the entries, compared to the regular text? Also, is it just plain JSON? (Jarno answers: yes, plain JSON)
+* There is no specific schema for the JSON log output
+* Jarno submitted a draft PR to the docs repo back in May 2025. In draft state so never got merged. Had some discussion there, could we merge that? Should take another look but might be ready to go there
 
 Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
 
