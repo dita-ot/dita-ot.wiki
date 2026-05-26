@@ -1,4 +1,4 @@
-Attendance: ...
+Attendance: Robert Anderson, John Pashley, Bob Johnson, Radu Coravu, Julian Lacour, Justyna Heitala, Peter Shepton, Frank Wegmann, Jarno Elovirta, Suchitra S, Roger Sheen, Amit Siddhartha, 
 
 ## Item 1: Any updates about prior releases?
 
