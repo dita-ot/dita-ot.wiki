@@ -9,7 +9,7 @@ Project board for 4.4.1: https://github.com/orgs/dita-ot/projects/58
 
 ## Item 2: DITA-OT Next Development status and updates
 
-Project board for next release: https://github.com/orgs/dita-ot/projects/51
+Project board for next release: https://github.com/orgs/dita-ot/projects/59
 
 Ops board: https://github.com/orgs/dita-ot/projects/39
 
