@@ -6,7 +6,7 @@ Attendance: ...
 
 ## Item 2: DITA-OT Next Development status and updates
 
-Project board for next release: https://github.com/orgs/dita-ot/projects/51
+Project board for next release: https://github.com/orgs/dita-ot/projects/59
 
 Ops board: https://github.com/orgs/dita-ot/projects/39
 
