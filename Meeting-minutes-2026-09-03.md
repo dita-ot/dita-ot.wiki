@@ -2,7 +2,7 @@ Attendance: ...
 
 ## Item 1: Any updates about prior releases?
 
-...
+DITA-OT 4.4.1 patch is out
 
 ## Item 2: DITA-OT Next Development status and updates
 
@@ -22,7 +22,9 @@ Announcement about upcoming community relations work
 
 Plans and discussion
 
-## Item 6: Other discussion
+## Item 6: Update on DITA 2.0 from OASIS
+
+## Item 7: Other discussion
 
 Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
 
