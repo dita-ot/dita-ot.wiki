@@ -20,7 +20,7 @@ Announcement about upcoming community relations work
 
 ## Item 5: DITA-OT Day 2027 Helsinki
 
-Plans and discussion
+Plans and discussion: https://www.oxygenxml.com/events/2027/dita-ot_day.html
 
 ## Item 6: Update on DITA 2.0 from OASIS
 
