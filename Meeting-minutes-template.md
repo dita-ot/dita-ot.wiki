@@ -16,7 +16,7 @@ If not covered above
 
 ## Item 4: DITA-OT Day 2027 Helsinki
 
-Plans and discussion
+Plans and discussion: https://www.oxygenxml.com/events/2027/dita-ot_day.html
 
 ## Item 5: Other discussion
 
