@@ -14,11 +14,15 @@ Ops board: https://github.com/orgs/dita-ot/projects/39
 
 If not covered above
 
-## Item 4: DITA-OT Day 2027 Helsinki
+## Item 4: Community activities
+
+If not covered above
+
+## Item 5: DITA-OT Day 2027 Helsinki
 
 Plans and discussion: https://www.oxygenxml.com/events/2027/dita-ot_day.html
 
-## Item 5: Other discussion
+## Item 6: Other discussion
 
 Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
 
