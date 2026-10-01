@@ -17,13 +17,16 @@ https://dita-lang.org/2.0/dita/resources/oasis-cover
 
 ## Item 3: Doc updates and plans
 
-Roger has been playing around with MDX, have talked with some others like the folks at Mintlify about this. Roger got access to their tools to play with, as part of their open source license program. Using it to play and see how well MDX output from the toolkit can be consumed by Mintlify. 
+Roger is interested in testing the initial MDX output from the LwDITA plug-in that Jarno implemented in [org.lwdita#250](https://github.com/jelovirt/org.lwdita/pull/250). He spoke to the folks at Mintlify about testing the MDX output with their docs platform and got access as part of their open source license program. Using it to play and see how well MDX output from the toolkit can be consumed by Mintlify. Wondering if they would be interested in collaborating on plug-in code to render additional DITA elements as Mintlify MDX components, or write the map hierarchy to their navigation property.
 
 Discussion about plans for LwDITA plugin. Roger's made a couple of requests there but not sure if they are on the agenda for implementation. Jarno mostly is not sure about configuration questions, how should it work? We've got some proof of configuration to work with tools like Docusaurus, should we doc things like that to explain "this is how you would extend for tools like this"?
 
 Related issues:
-* https://github.com/jelovirt/org.lwdita/issues/212
-* https://github.com/jelovirt/org.lwdita/issues/213
+
+* Export metadata to YAML frontmatter
+  https://github.com/jelovirt/org.lwdita/issues/212
+* Export custom ToC formats
+  https://github.com/jelovirt/org.lwdita/issues/213
 
 ## Item 4: Community activities
 
