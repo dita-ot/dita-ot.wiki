@@ -51,6 +51,10 @@ Justyna has also recently been added as a moderator in DITA-Users group, and is 
 
 Plans and discussion: https://www.oxygenxml.com/events/2027/dita-ot_day.html
 
+Have 25 registrations, 5 talk proposals (2 of those from this group, expecting 2 or 3 more from this contributor group). Once we have 8+ proposals we can put together a draft agenda and promote that way.
+
+Jarno has a 3-minute lightning talk he would like to consider, if that is acceptable. Would like to talk about features coming in next release.
+
 ## Item 6: Other discussion
 
 Project boards: Project boards: https://github.com/orgs/dita-ot/projects/
