@@ -1,5 +1,7 @@
 Attendance: ...
 
+To start - introductions / welcome new people
+
 ## Item 1: Any updates about prior releases?
 
 ...
