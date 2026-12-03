@@ -2,7 +2,7 @@ Attendance: ...
 
 ## Item 1: Any updates about prior releases?
 
-...
+4.4.2 was released in November.
 
 ## Item 2: DITA-OT Next Development status and updates
 
