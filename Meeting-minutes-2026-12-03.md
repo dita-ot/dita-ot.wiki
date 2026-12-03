@@ -26,15 +26,23 @@ Frank suggests maybe the DITA-OT Day event should have a session about agents / 
 
 ## Item 3: Doc updates and plans
 
-If not covered above
+Nothing urgent for today.
+
+Roger has been testing with Mintlify and noticed some things that should be reported to Jarno. What's the best format for reporting those - issues in the plugin repo? A bundled report? This covers a lot of trivial items. Issue is good, enhancement proposals are also welcome.
+
+Jarno started refactoring of the preprocessing wiki page. Have talked about replacing it with some other word, not "preprocess". Used something like "common processing". Is that something we might be able to change in docs for next major version? Official rebranding? Could then do something like - document the output from the common processing, so people (/agents) know what is coming out from that. Roger thinks this is a reasonable idea. Jarno is thinking about this for the next major release (5.0), not for the upcoming 4.5.
+
+Similar topic - we've been moving away from the obscure `transtype` in favor of `format`. Jarno realizes we don't use `format` in project files, but should probably allow that.
 
 ## Item 4: Community activities
 
-If not covered above
+Comtech included the DITA-OT survey in their latest monthly newsletter, which has brought in more responses; should give us enough data to present something useful. 
 
 ## Item 5: DITA-OT Day 2027 Helsinki
 
 Plans and discussion: https://www.oxygenxml.com/events/2027/dita-ot_day.html
+
+30 registrations, and 13 presentations. Could still fit lightning talk(s) and maybe one larger talk if we compress some of the others. 
 
 ## Item 6: Other discussion
 
